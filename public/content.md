@@ -102,6 +102,7 @@ Aureole Pharma Tech provides comprehensive post-sales and installation services,
 - **Maintenance & Technical Support**: AMC / CAMC plans; temperature and humidity calibration (NABL-traceable); multi-point calibration with certification.
 - **Validation & Requalification**: IQ, OQ and PQ execution, thermal mapping, and re-validation after repair, relocation or upgrade.
 - **Troubleshooting & Warranty Support**: Prompt technical support and components replacement.
+- **AMC, spares and remote support**: Annual Maintenance Contract (AMC) services, spare parts support after the warranty period (subject to availability), and remote technical support wherever technically feasible. Warranty terms are as stated in the approved quotation or purchase order; delivery time is confirmed during order processing.
 
 ---
 

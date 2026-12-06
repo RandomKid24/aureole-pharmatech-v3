@@ -1,3 +1,4 @@
+import DirectAnswers from '../components/DirectAnswers';
 import React, { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import SEO from '../components/SEO';
@@ -99,6 +100,7 @@ const ProductDetail: React.FC = () => {
               decodedName === "Walk In Deep Freezer") && (
                 <ServiceCentersGrid productName={decodedName} />
             )}
+            <DirectAnswers />
             <RelatedProducts productName={decodedName} />
             <ProductEnquiry />
         </div>

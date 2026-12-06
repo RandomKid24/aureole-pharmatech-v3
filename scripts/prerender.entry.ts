@@ -31,12 +31,15 @@ const nav = `<nav aria-label="Main"><ul>${[
   ["/service/", "Service"], ["/software/", "Software"], ["/about/", "About"], ["/careers/", "Careers"],
 ].map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></nav>`;
 
+const qaHtml = (da?: { heading: string; items: { q: string; a: string; link?: { href: string; label: string } }[] }) =>
+  da ? `<h2>${esc(da.heading)}</h2>${da.items.map((i) => `<h3>${esc(i.q)}</h3><p>${esc(i.a)}${i.link ? ` <a href="${i.link.href}">${esc(i.link.label)}</a>` : ""}</p>`).join("")}` : "";
+
 for (const [p, s] of Object.entries(PAGE_SEO)) {
   const links = p === "/" || p === "/products"
     ? `<h2>Products</h2><ul>${Object.keys(PRODUCT_DETAILS).filter((n) => LISTED_PRODUCT_NAMES.has(n)).map((n) => `<li><a href="/products/${slugify(n)}/">${esc(n)}</a></li>`).join("")}</ul>`
     : "";
   const da = DIRECT_ANSWERS[p];
-  const qa = da ? `<h2>${esc(da.heading)}</h2>${da.items.map((i) => `<h3>${esc(i.q)}</h3><p>${esc(i.a)}${i.link ? ` <a href="${i.link.href}">${esc(i.link.label)}</a>` : ""}</p>`).join("")}` : "";
+  const qa = qaHtml(da);
   const details = (PAGE_DETAILS[p] || []).map((d) => `<h2>${esc(d.h)}</h2>${(d.p || []).map((x) => `<p>${esc(x)}</p>`).join("")}${d.ul ? `<ul>${d.ul.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}`).join("");
   routes.push({
     path: p, title: s.title, description: s.description, h1: s.h1,
@@ -61,8 +64,9 @@ for (const [name, d] of Object.entries(PRODUCT_DETAILS)) {
     body: d.description.split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("") +
       (d.keyFeatures?.length ? `<h2>Key features</h2><ul>${d.keyFeatures.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : "") +
       (specs ? `<h2>Specifications</h2><table>${specs}</table>` : "") +
+      qaHtml(DIRECT_ANSWERS[`/products/${slug}`]) +
       relatedHtml(name),
-    ld: [productLd(name, seo?.description || d.description, url, imgs)],
+    ld: [productLd(name, seo?.description || d.description, url, imgs), ...(DIRECT_ANSWERS[`/products/${slug}`] ? [faqLd(DIRECT_ANSWERS[`/products/${slug}`].items.map((i) => ({ q: i.q, a: i.a })))] : [])],
   });
 }
 

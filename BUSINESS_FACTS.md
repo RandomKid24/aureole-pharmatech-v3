@@ -413,3 +413,7 @@ Aureole Biosafety Cabinets provide advanced biological containment with HEPA-fil
 
 Options/add-ons: Programmable UV timer; Data logging system; Remote monitoring; Custom sizes available; Validation documentation (DQ/IQ/OQ); Service port for equipment; Gas/vacuum connections; 21 CFR Part 11 Support
 
+
+## FAQ batch (owner-supplied, 2026-12-06)
+
+Source: owner's FAQ document pasted in chat. Now in `data/directAnswers.ts` (Service, Software, Stability Chambers pages and per-product pages for cold chamber, deep freezers, BOD incubator, hot air oven, vacuum oven, walk-in humidity chamber). Claims: AMC services; spare parts after warranty (subject to availability); remote technical support (where feasible); delivery, warranty and calibration frequency are not fixed (set per quotation or by the customer); SISAPP supports 21 CFR Part 11 requirements, never "compliant". Owner's text said deep freezers are "-15°C and -80°C"; product data lists -20°C / -40°C / -80°C, so the FAQ says "from the standard deep freezers to the -80°C ultra low model". Owner to confirm.
