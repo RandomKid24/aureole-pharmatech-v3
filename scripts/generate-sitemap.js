@@ -185,6 +185,23 @@ const PRODUCT_CITY_MAPPING = {
 };
 
 const VCARDS = [
+  "vrushali-ugalmugale",
+  "vasudha-kshirsagar",
+  "vaishnavi-vavdhane",
+  "shubhangi-chatur",
+  "shashikant-khalkar",
+  "sejal-badgujar",
+  "sagar-tanvar",
+  "ritika-sanap",
+  "renuka-khairnar",
+  "priyanka-karmarkar",
+  "prerana-shinde",
+  "pratiksha-nikam",
+  "prasad-pandit",
+  "nisha-nilkanth",
+  "namrata-sirsat",
+  "mansi-thakkar",
+  "asutosh-mohanty",
   "aarti-avhad",
   "akshada-shinde",
   "altaf-shaikh",
