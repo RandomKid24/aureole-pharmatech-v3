@@ -135,6 +135,11 @@ Whenever new assets/images (`.png`, `.jpg`, `.jpeg`, etc.) are added to `public/
 ---
 
 ### 📄 Page & Component Creation Workflow:
+- **`design.md` is mandatory.** Read it before any UI change and follow it for colours, fonts, type sizes, spacing, radius, buttons, motion and everything else visual.
+  - Colours: only the `aureole-*` tokens. No invented hex values or off-brand shades.
+  - Fonts: `Manrope` for body, `Inter` for headings, `Bebas Neue` for big numbers. No other fonts.
+  - Reuse existing classes and components (`btn-g`, `btn-g-o`, `slant-mark`, `g-left`, `g-top`) before making new styles. Do not add new gradients, large solid dark blocks or one-off button styles.
+  - If `design.md` does not cover something, ask first; do not invent a new style.
 - **Strictly Consult `design.md`**: Whenever adding or modifying pages, layouts, or UI components, always reference [design.md](design.md) for color tokens (`bg-aureole-blue`, `bg-aureole-cyan`, `bg-aureole-deep`, `bg-aureole-slate`, `bg-aureole-soft`, `bg-aureole-pearl`), typography scale (`Manrope`, `Inter`, `Bebas Neue`), border radius, container widths, and animation standards (`animate-float`, `animate-pulse-slow`, `border-beam`).
 
 ---

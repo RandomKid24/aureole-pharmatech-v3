@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-24: New standard sizes and walk-in images
+
+**Size tables**
+- Updated from the standard sizes Excel: Humidity, Cold, BOD, Deep Freezer (-20 and -80), Photostability (600 L added), Dual-Zone, Hot Air Oven and the walk-ins. Combined cells (such as Power Supply) now show as one cell.
+- Removed models not in the Excel: the old -80 freezer and hot air oven ranges, and the Dual-Zone 200 + 400 L model.
+- Walk-in Humidity, Cold and BOD list sizes up to 14,000 L, with a note that larger sizes are fully customised. Their Tray columns sit after Outer Dimension.
+- Walk-in Deep Freezer has no size table now, only a customised-size box with an Enquire button.
+- Walk-in 4,000 L models now show Three Phase power.
+
+**Notes and layout**
+- Products with a size table have a bold "Customised sizes" line with the product name.
+- Removed the power supply line from notes where the table has a Power Supply column.
+- Tables are more compact so they fit on desktop screens.
+
+**Images**
+- New Front, Left and Right pictures for Walk-in BOD, Cold, Humidity and Deep Freezer.
+
+**Docs**
+- `AGENTS.md` now requires following `design.md` for all visual changes.
+
 ## 2026-11-22: SEO overhaul, product page redesign, content fixes
 
 21 commits (`9f8fe50` to `eaa96dc`), 107 files changed. Nothing here is live until `git push origin main` is run.

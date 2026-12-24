@@ -90,6 +90,6 @@ export const stabilityChamber: ProductDetail = {
                 ]
             }
         ],
-        remark: "• Power Supply: Single Phase 230 V. Above are standard sizes and we can offer other (customised) sizes also V** = variant based upon construction & body."
+        remark: "• Customised sizes: every stability chamber is handcrafted to your space and specification.\n• Power supply: Single Phase 230 V.\n• V** denotes the variant, based on construction and body."
     }
 };

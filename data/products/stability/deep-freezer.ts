@@ -32,78 +32,78 @@ export const deepFreezer: ProductDetail = {
                 cells: [
                     { content: "Model", rowSpan: 2, isHeader: true },
                     { content: "Capacity\n(In Liters)", rowSpan: 2, isHeader: true },
-                    { content: "Tray", colSpan: 2, isHeader: true },
                     { content: "Inner Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true },
-                    { content: "Outer Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true }
+                    { content: "Outer Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true },
+                    { content: "Tray Qty", rowSpan: 2, isHeader: true },
+                    { content: "Tray Dim (mm)", rowSpan: 2, isHeader: true },
+                    { content: "Power Supply", rowSpan: 2, isHeader: true }
                 ]
             },
             {
-                cells: [
-                    { content: "Quantity", isHeader: true },
-                    { content: "Dimension", isHeader: true }
-                ]
+                cells: []
             },
             {
                 cells: [
                     { content: "AP_SA_DF-1.25_V**" },
                     { content: "125", align: 'center' },
-                    { content: "2", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "625 x 400 x 500", align: 'center' },
-                    { content: "810 x 725 x 1260", align: 'center' }
+                    { content: "810 x 700 x 1260", align: 'center' },
+                    { content: "2", align: 'center' },
+                    { content: "535 x 400 x 30", align: 'center' },
+                    { content: "Single Phase, 230V, 50 Hz", rowSpan: 6, align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_DF-2.0_V**" },
                     { content: "200", align: 'center' },
-                    { content: "2", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "650 x 500 x 625", align: 'center' },
-                    { content: "835 x 825 x 1385", align: 'center' }
+                    { content: "835 x 800 x 1385", align: 'center' },
+                    { content: "2", align: 'center' },
+                    { content: "560 x 500 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_DF-4.0_V**" },
                     { content: "400", align: 'center' },
-                    { content: "3", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "700 x 650 x 900", align: 'center' },
-                    { content: "885 x 975 x 1660", align: 'center' }
+                    { content: "885 x 950 x 1660", align: 'center' },
+                    { content: "3", align: 'center' },
+                    { content: "610 x 650 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_DF-6.0_V**" },
                     { content: "600", align: 'center' },
-                    { content: "3", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "750 x 800 x 1000", align: 'center' },
-                    { content: "935 x 1125 x 1760", align: 'center' }
+                    { content: "935 x 1100 x 1760", align: 'center' },
+                    { content: "3", align: 'center' },
+                    { content: "660 x 800 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_DF-8.0_V**" },
                     { content: "800", align: 'center' },
-                    { content: "4", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "750 x 800 x 1350", align: 'center' },
-                    { content: "935 x 1125 x 2110", align: 'center' }
+                    { content: "935 x 1100 x 2110", align: 'center' },
+                    { content: "4", align: 'center' },
+                    { content: "660 x 800 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_DF-1.0K_V**" },
                     { content: "1000", align: 'center' },
-                    { content: "4", align: 'center' },
-                    { content: "-", align: 'center' },
                     { content: "825 x 825 x 1500", align: 'center' },
-                    { content: "1010 x 1150 x 2260", align: 'center' }
+                    { content: "1010 x 1125 x 2260", align: 'center' },
+                    { content: "4", align: 'center' },
+                    { content: "735 x 825 x 30", align: 'center' }
                 ]
             }
         ],
-        remark: "• Power Supply: Single Phase 230 V. Above are standard sizes and we can offer other (customised) sizes also V** = variant based upon construction & body."
+        remark: "• Customised sizes: every deep freezer is handcrafted to your space and specification.\n• V** denotes the variant, based on construction and body."
     }
 };

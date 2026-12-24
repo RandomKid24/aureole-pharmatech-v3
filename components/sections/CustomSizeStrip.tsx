@@ -7,7 +7,7 @@ export const offersCustomSize = (product: any): boolean => {
 };
 
 const CustomSizeStrip: React.FC<{ product: any }> = ({ product }) => {
-    if (!offersCustomSize(product)) return null;
+    if (product?.sizeNote || /handcrafted/.test(product?.complexTable?.remark ?? '') || !offersCustomSize(product)) return null; // already said above
     return (
         <section className="py-10 bg-transparent">
             <div className="container mx-auto px-6 lg:px-24">

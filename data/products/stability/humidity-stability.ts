@@ -40,9 +40,9 @@ export const humidityStabilityChamber: ProductDetail = {
                 cells: [
                     { content: "Model", rowSpan: 2, isHeader: true },
                     { content: "Capacity\nIn Liters", rowSpan: 2, isHeader: true },
-                    { content: "Interior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "Exterior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "No of Trays", rowSpan: 2, isHeader: true },
+                    { content: "Interior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Exterior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Number of Trays", colSpan: 2, isHeader: true },
                     { content: "Power Supply", rowSpan: 2, isHeader: true }
                 ]
             },
@@ -53,7 +53,9 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "Height", isHeader: true },
                     { content: "Width", isHeader: true },
                     { content: "Depth", isHeader: true },
-                    { content: "Height", isHeader: true }
+                    { content: "Height", isHeader: true },
+                    { content: "Qty", isHeader: true },
+                    { content: "Tray Dim (mm)", isHeader: true }
                 ]
             },
             {
@@ -64,10 +66,11 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "450", align: 'center' },
                     { content: "700", align: 'center' },
                     { content: "785", align: 'center' },
-                    { content: "780", align: 'center' },
+                    { content: "785", align: 'center' },
                     { content: "1350", align: 'center' },
                     { content: "2", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "570 x 450 x 30", align: 'center' },
+                    { content: "Single Phase, 230V, 50 Hz", rowSpan: 5, align: 'center' }
                 ]
             },
             {
@@ -79,9 +82,9 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "900", align: 'center' },
                     { content: "825", align: 'center' },
                     { content: "985", align: 'center' },
-                    { content: "1725", align: 'center' },
+                    { content: "1550", align: 'center' },
                     { content: "3", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "610 x 650 x 30", align: 'center' }
                 ]
             },
             {
@@ -93,9 +96,9 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "1075", align: 'center' },
                     { content: "875", align: 'center' },
                     { content: "1085", align: 'center' },
-                    { content: "2075", align: 'center' },
+                    { content: "1725", align: 'center' },
                     { content: "3", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "660 x 750 x 30", align: 'center' }
                 ]
             },
             {
@@ -109,7 +112,7 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "1085", align: 'center' },
                     { content: "2075", align: 'center' },
                     { content: "4", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "660 x 750 x 30", align: 'center' }
                 ]
             },
             {
@@ -117,16 +120,16 @@ export const humidityStabilityChamber: ProductDetail = {
                     { content: "AP_SA_HC-1.0K_V**" },
                     { content: "1000", align: 'center' },
                     { content: "850", align: 'center' },
-                    { content: "750", align: 'center' },
-                    { content: "1575", align: 'center' },
+                    { content: "800", align: 'center' },
+                    { content: "1475", align: 'center' },
                     { content: "975", align: 'center' },
-                    { content: "1085", align: 'center' },
-                    { content: "2225", align: 'center' },
+                    { content: "1135", align: 'center' },
+                    { content: "2125", align: 'center' },
                     { content: "4", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "760 x 800 x 30", align: 'center' }
                 ]
             }
         ],
-        remark: "Above are standard sizes and we can offer other (customised) sizes also V** = variant based upon construction of body"
+        remark: "• Customised sizes: every humidity chamber is handcrafted to your space and specification.\n• V** denotes the variant, based on construction and body."
     }
 };

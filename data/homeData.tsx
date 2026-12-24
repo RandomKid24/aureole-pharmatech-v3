@@ -73,7 +73,7 @@ export const PRODUCTS = [
         id: 'walk-in-bod-incubator',
         name: 'WALK IN BOD INCUBATOR',
         category: 'WALK-IN',
-        image: '/Aureole Product 3D/Front Angle/Walk in BOD Chamber Final Front.webp',
+        image: '/Aureole Product 3D/Front Angle/Walk in BOD Chamber Final Front v2.webp',
         description: 'Premium walk-in Incubators for precise and uniform temperature conditions inside the chamber.',
         specs: { 'Range': '10°C to 60°C', 'Accuracy': '± 0.2°C' }
     },

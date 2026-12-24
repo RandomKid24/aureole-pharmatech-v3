@@ -36,9 +36,9 @@ export const bodIncubator: ProductDetail = {
                 cells: [
                     { content: "Model", rowSpan: 2, isHeader: true },
                     { content: "Capacity\nIn Liters", rowSpan: 2, isHeader: true },
-                    { content: "Interior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "Exterior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "No of Trays", rowSpan: 2, isHeader: true },
+                    { content: "Interior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Exterior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Number of Trays", colSpan: 2, isHeader: true },
                     { content: "Power Supply", rowSpan: 2, isHeader: true }
                 ]
             },
@@ -49,21 +49,24 @@ export const bodIncubator: ProductDetail = {
                     { content: "Height", isHeader: true },
                     { content: "Width", isHeader: true },
                     { content: "Depth", isHeader: true },
-                    { content: "Height", isHeader: true }
+                    { content: "Height", isHeader: true },
+                    { content: "Qty", isHeader: true },
+                    { content: "Tray Dim (mm)", isHeader: true }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_BO/BI-1.25_V**" },
                     { content: "125", align: 'center' },
-                    { content: "600", align: 'center' },
-                    { content: "350", align: 'center' },
-                    { content: "600", align: 'center' },
-                    { content: "725", align: 'center' },
-                    { content: "685", align: 'center' },
-                    { content: "1250", align: 'center' },
+                    { content: "500", align: 'center' },
+                    { content: "400", align: 'center' },
+                    { content: "625", align: 'center' },
+                    { content: "625", align: 'center' },
+                    { content: "735", align: 'center' },
+                    { content: "1275", align: 'center' },
                     { content: "2", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "410 x 400 x 30", align: 'center' },
+                    { content: "Single Phase, 230V, 50 Hz", rowSpan: 6, align: 'center' }
                 ]
             },
             {
@@ -74,10 +77,10 @@ export const bodIncubator: ProductDetail = {
                     { content: "450", align: 'center' },
                     { content: "700", align: 'center' },
                     { content: "785", align: 'center' },
-                    { content: "780", align: 'center' },
+                    { content: "785", align: 'center' },
                     { content: "1350", align: 'center' },
                     { content: "2", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "570 x 450 x 30", align: 'center' }
                 ]
             },
             {
@@ -91,7 +94,7 @@ export const bodIncubator: ProductDetail = {
                     { content: "985", align: 'center' },
                     { content: "1550", align: 'center' },
                     { content: "3", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "610 x 650 x 30", align: 'center' }
                 ]
             },
             {
@@ -105,7 +108,7 @@ export const bodIncubator: ProductDetail = {
                     { content: "1085", align: 'center' },
                     { content: "1725", align: 'center' },
                     { content: "3", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "660 x 750 x 30", align: 'center' }
                 ]
             },
             {
@@ -119,24 +122,24 @@ export const bodIncubator: ProductDetail = {
                     { content: "1085", align: 'center' },
                     { content: "2075", align: 'center' },
                     { content: "4", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "660 x 750 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_SA_BO/BI-1.0K_V**" },
                     { content: "1000", align: 'center' },
-                    { content: "850", align: 'center' },
-                    { content: "750", align: 'center' },
-                    { content: "1575", align: 'center' },
-                    { content: "975", align: 'center' },
-                    { content: "1085", align: 'center' },
-                    { content: "2225", align: 'center' },
+                    { content: "800", align: 'center' },
+                    { content: "855", align: 'center' },
+                    { content: "1475", align: 'center' },
+                    { content: "925", align: 'center' },
+                    { content: "1190", align: 'center' },
+                    { content: "2125", align: 'center' },
                     { content: "4", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "710 x 855 x 30", align: 'center' }
                 ]
             }
         ],
-        remark: "Above are standard sizes and we can offer other (customised) sizes also V** = variant based upon construction of body"
+        remark: "• Customised sizes: every BOD incubator is handcrafted to your space and specification.\n• V** denotes the variant, based on construction and body."
     }
 };

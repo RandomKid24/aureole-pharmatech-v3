@@ -51,6 +51,7 @@ export interface ProductDetail {
         remark?: string | null; // null hides the remark box
     };
     complexTable?: ComplexTable;
+    sizeNote?: string; // shown as a large banner when there is no size table
     variantsHeading?: string; // set to show variants as one tabbed "types" section
     variants?: Array<{
         name: string;

@@ -4,7 +4,7 @@ import HighlightFrame from '@/components/ui/HighlightFrame';
 import {
     Box, Thermometer, Droplets, Target, Layers,
     Maximize, Zap, Gauge, FileCheck, HeartPulse,
-    Shield, Clock, Waves, Cpu, Settings, Package
+    Shield, Clock, Waves, Cpu, Settings, Package, ArrowRight
 } from 'lucide-react';
 
 interface ProductTablesProps {
@@ -179,26 +179,26 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
             {/* Complex Multi-level Table */}
             {product.complexTable && (
                 <section className="py-8 bg-transparent">
-                    <div className="container mx-auto px-6 lg:px-24">
+                    <div className="container mx-auto px-3 lg:px-10">
                         <div className="flex items-center gap-3 mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
                             <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Technical Specifications & Models</h3>
                         </div>
 
                         <HighlightFrame className="border border-slate-200 shadow-md g-top">
-                            <table className="w-full text-left min-w-[1000px] border-collapse">
+                            <table className="w-full text-left border-collapse">
                                 <tbody className="divide-y divide-slate-200 text-aureole-slate">
                                     {product.complexTable.rows.map((row: any, i: number) => (
                                         <tr key={i}>
                                             {row.cells.map((cell: any, j: number) => {
-                                                const isFirstCol = j === 0 && !cell.isHeader && typeof cell.content === 'string';
+                                                const isFirstCol = j === 0 && !cell.isHeader && typeof cell.content === 'string' && !/^(Upper|Lower) /.test(cell.content);
                                                 return cell.isHeader ? (
                                                     <th
                                                         key={j}
                                                         colSpan={cell.colSpan || 1}
                                                         rowSpan={cell.rowSpan || 1}
                                                         className={`
-                                                        py-6 px-6 text-xs tracking-normal border border-slate-200
+                                                        py-3 px-1 lg:px-2 text-[10px] lg:text-xs tracking-normal border border-slate-200
                                                         bg-slate-50 font-bold text-aureole-slate text-center
                                                     `}
                                                     >
@@ -218,14 +218,16 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                                                 ) : (
                                                     <td
                                                         key={j}
+                                                        colSpan={cell.colSpan || 1}
+                                                        rowSpan={cell.rowSpan || 1}
                                                         className={`
-                                                        py-5 px-6 text-xs border border-slate-200 font-bold
-                                                        ${j === 0 ? 'bg-slate-50 text-aureole-slate' : 'text-aureole-slate text-center'}
+                                                        py-3 px-1 lg:px-2 text-[10px] lg:text-xs border border-slate-200 font-bold lg:whitespace-nowrap
+                                                        ${isFirstCol ? 'bg-slate-50 text-aureole-slate' : 'text-aureole-slate text-center'}
                                                     `}
                                                     >
                                                         {isFirstCol ? (
-                                                            <div className="flex items-center gap-3">
-                                                                <span className="text-aureole-blue opacity-50">
+                                                            <div className="flex items-center gap-2 break-all lg:break-normal">
+                                                                <span className="hidden lg:inline text-aureole-blue opacity-50">
                                                                     {getRowIcon(cell.content)}
                                                                 </span>
                                                                 <span className="capitalize">{cell.content}</span>
@@ -247,7 +249,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                                 <p className="text-[11px] font-bold tracking-widest text-aureole-cyan mb-4">NOTES</p>
                                 <ul className="space-y-3">
                                     {product.complexTable.remark.split('\n').map((line, i) => (
-                                        <li key={i} className="flex gap-3 text-[14px] leading-relaxed text-aureole-slate">
+                                        <li key={i} className={`flex gap-3 leading-relaxed text-aureole-slate ${line.includes('Customised sizes:') ? 'text-base font-black' : 'text-[14px]'}`}>
                                             <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-aureole-cyan" />
                                             <span>
                                                 {line.replace(/^•\s*/, '').split(/(Single Phase 230 V|Three Phase 415 V)/).map((part, j) =>
@@ -259,6 +261,23 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                                 </ul>
                             </div>
                         )}
+                    </div>
+                </section>
+            )}
+            {product.sizeNote && (
+                <section className="py-8">
+                    <div className="container mx-auto px-6 lg:px-24">
+                        <div className="flex items-center gap-3 mb-8">
+                            <span className="slant-mark" aria-hidden="true"></span>
+                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Sizes</h3>
+                        </div>
+                        <div className="g-left bg-slate-50 border border-slate-200 p-8 lg:p-10">
+                            <p className="max-w-3xl text-xl lg:text-3xl font-black font-heading leading-snug tracking-tight text-aureole-slate">{product.sizeNote}</p>
+                            <a href="#enquiry" onClick={(e) => { e.preventDefault(); document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="btn-g group mt-6 inline-flex items-center justify-center gap-3 px-8 py-4 text-[10px] font-black uppercase tracking-widest transition duration-200 motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aureole-blue">
+                                Enquire now
+                                <ArrowRight size={14} aria-hidden="true" className="transition-transform duration-200 motion-safe:group-hover:translate-x-1.5 motion-safe:group-focus-visible:translate-x-1.5" />
+                            </a>
+                        </div>
                     </div>
                 </section>
             )}

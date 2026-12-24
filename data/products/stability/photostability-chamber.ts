@@ -40,9 +40,9 @@ export const photostabilityChamber: ProductDetail = {
                 cells: [
                     { content: "Model", rowSpan: 2, isHeader: true },
                     { content: "Capacity\nIn Liters", rowSpan: 2, isHeader: true },
-                    { content: "Interior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "Exterior Dimension in MM", colSpan: 3, isHeader: true },
-                    { content: "No of Trays", rowSpan: 2, isHeader: true },
+                    { content: "Interior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Exterior Dimensions (mm)", colSpan: 3, isHeader: true },
+                    { content: "Number of Trays", colSpan: 2, isHeader: true },
                     { content: "Power Supply", rowSpan: 2, isHeader: true }
                 ]
             },
@@ -53,7 +53,9 @@ export const photostabilityChamber: ProductDetail = {
                     { content: "Height", isHeader: true },
                     { content: "Width", isHeader: true },
                     { content: "Depth", isHeader: true },
-                    { content: "Height", isHeader: true }
+                    { content: "Height", isHeader: true },
+                    { content: "Qty", isHeader: true },
+                    { content: "Tray Dim (mm)", isHeader: true }
                 ]
             },
             {
@@ -67,7 +69,8 @@ export const photostabilityChamber: ProductDetail = {
                     { content: "850", align: 'center' },
                     { content: "1300", align: 'center' },
                     { content: "1", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "725 x 500 x 30", align: 'center' },
+                    { content: "Single Phase, 230V, 50 Hz", rowSpan: 3, align: 'center' }
                 ]
             },
             {
@@ -81,10 +84,24 @@ export const photostabilityChamber: ProductDetail = {
                     { content: "1050", align: 'center' },
                     { content: "1400", align: 'center' },
                     { content: "2", align: 'center' },
-                    { content: "Single Phase 230 V", align: 'center' }
+                    { content: "725 x 700 x 30", align: 'center' }
+                ]
+            },
+            {
+                cells: [
+                    { content: "AP_SA_PH-6.0_V**" },
+                    { content: "600", align: 'center' },
+                    { content: "900", align: 'center' },
+                    { content: "800", align: 'center' },
+                    { content: "850", align: 'center' },
+                    { content: "1025", align: 'center' },
+                    { content: "1150", align: 'center' },
+                    { content: "1550", align: 'center' },
+                    { content: "-", align: 'center' },
+                    { content: "825 x 800 x 30", align: 'center' }
                 ]
             }
         ],
-        remark: "• Above are standard sizes and we can offer other (customised) sizes also V** = variant based upon construction & body."
+        remark: "• Customised sizes: every photostability chamber is handcrafted to your space and specification.\n• V** denotes the variant, based on construction and body."
     }
 };

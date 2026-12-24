@@ -28,11 +28,11 @@ export const walkInHumidityChamber: ProductDetail = {
         "Door Access System (Biometric)",
         "Extra Trays"
     ],
-    image: "/Aureole Product 3D/Front Angle/Walk in Humidity Chamber Final Front.webp",
+    image: "/Aureole Product 3D/Front Angle/Walk in Humidity Chamber Final Front v2.webp",
     images: [
-        "/Aureole Product 3D/Front Angle/Walk in Humidity Chamber Final Front.webp",
-        "/Aureole Product 3D/Left Angle/Walk in Humidity Chamber Final Left Angle 2.webp",
-        "/Aureole Product 3D/Right Angle/Walk in Humidity Chamber Final Right.webp"
+        "/Aureole Product 3D/Front Angle/Walk in Humidity Chamber Final Front v2.webp",
+        "/Aureole Product 3D/Left Angle/Walk in Humidity Chamber Final Left Angle 2 v2.webp",
+        "/Aureole Product 3D/Right Angle/Walk in Humidity Chamber Final Right v2.webp"
     ],
     imageCaptions: ["Front View", "Left View", "Right View"],
     complexTable: {
@@ -41,9 +41,10 @@ export const walkInHumidityChamber: ProductDetail = {
                 cells: [
                     { content: "Model", rowSpan: 2, isHeader: true },
                     { content: "Capacity\n(In Liters)", rowSpan: 2, isHeader: true },
-                    { content: "Tray", colSpan: 2, isHeader: true },
                     { content: "Inner Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true },
-                    { content: "Outer Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true }
+                    { content: "Outer Dimension\n(W x D x H) mm", rowSpan: 2, isHeader: true },
+                    { content: "Tray", colSpan: 2, isHeader: true },
+                    { content: "Power Supply", rowSpan: 2, isHeader: true }
                 ]
             },
             {
@@ -56,73 +57,75 @@ export const walkInHumidityChamber: ProductDetail = {
                 cells: [
                     { content: "AP_WC_HC-2.0K_V**" },
                     { content: "2000", align: 'center' },
+                    { content: "1700 x 800 x 1900", align: 'center' },
+                    { content: "1860 x 960 x 2060", align: 'center' },
                     { content: "10", align: 'center' },
                     { content: "600 x 525 x 30", align: 'center' },
-                    { content: "1700 x 800 x 1900", align: 'center' },
-                    { content: "1860 x 960 x 2060", align: 'center' }
+                    { content: "Single Phase, 230V, 50 Hz", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-4.0K_V**" },
                     { content: "4000", align: 'center' },
+                    { content: "2000 x 1000 x 2000", align: 'center' },
+                    { content: "2160 x 1160 x 2160", align: 'center' },
                     { content: "10", align: 'center' },
                     { content: "800 x 650 x 30", align: 'center' },
-                    { content: "2000 x 1000 x 2000", align: 'center' },
-                    { content: "2160 x 1160 x 2160", align: 'center' }
+                    { content: "Three Phase, 415V, 50 Hz", rowSpan: 6, align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-6.0K_V**" },
                     { content: "6000", align: 'center' },
-                    { content: "20", align: 'center' },
-                    { content: "650 x 625 x 30", align: 'center' },
                     { content: "2000 x 1500 x 2000", align: 'center' },
-                    { content: "2160 x 1660 x 2160", align: 'center' }
+                    { content: "2160 x 1660 x 2160", align: 'center' },
+                    { content: "20", align: 'center' },
+                    { content: "650 x 625 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-8.0K_V**" },
                     { content: "8000", align: 'center' },
-                    { content: "20", align: 'center' },
-                    { content: "900 x 625 x 30", align: 'center' },
                     { content: "2000 x 2000 x 2000", align: 'center' },
-                    { content: "2160 x 2160 x 2160", align: 'center' }
+                    { content: "2160 x 2160 x 2160", align: 'center' },
+                    { content: "20", align: 'center' },
+                    { content: "900 x 625 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-10.0K_V**" },
                     { content: "10000", align: 'center' },
-                    { content: "30", align: 'center' },
-                    { content: "725 x 625 x 30", align: 'center' },
                     { content: "2000 x 2500 x 2000", align: 'center' },
-                    { content: "2160 x 2660 x 2160", align: 'center' }
+                    { content: "2160 x 2660 x 2160", align: 'center' },
+                    { content: "30", align: 'center' },
+                    { content: "725 x 625 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-12.0K_V**" },
                     { content: "12000", align: 'center' },
-                    { content: "40", align: 'center' },
-                    { content: "650 x 625 x 30", align: 'center' },
                     { content: "2000 x 3000 x 2000", align: 'center' },
-                    { content: "2160 x 3160 x 2160", align: 'center' }
+                    { content: "2160 x 3160 x 2160", align: 'center' },
+                    { content: "40", align: 'center' },
+                    { content: "650 x 625 x 30", align: 'center' }
                 ]
             },
             {
                 cells: [
                     { content: "AP_WC_HC-14.0K_V**" },
                     { content: "14000", align: 'center' },
-                    { content: "56", align: 'center' },
-                    { content: "675 x 625 x 30", align: 'center' },
                     { content: "2000 x 3000 x 2350", align: 'center' },
-                    { content: "2160 x 3160 x 2510", align: 'center' }
+                    { content: "2160 x 3160 x 2510", align: 'center' },
+                    { content: "56", align: 'center' },
+                    { content: "675 x 625 x 30", align: 'center' }
                 ]
             }
         ],
-        remark: "• Power supply: Single Phase 230 V for 2,000 L and 4,000 L models; Three Phase 415 V for 6,000 L and above.\n• Sizes shown are standard. Customised sizes are available on request.\n• V** denotes the variant, based on construction and body."
+        remark: "• Customised sizes: beyond 14,000 L, your Walk-in Humidity Chamber is fully customised, tailored to your space and specification.\n• V** denotes the variant, based on construction and body."
     }
 };
