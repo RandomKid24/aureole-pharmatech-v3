@@ -46,10 +46,10 @@ const Hero: React.FC = () => {
           <div>
             <motion.div variants={subtitle} initial="hidden" animate="show" className="flex items-center gap-3 mb-5">
               <span className="slant-mark" aria-hidden="true"></span>
-              <span className="text-xs font-black uppercase tracking-widest text-aureole-blue">Pharma Engineering</span>
+              <span className="font-sans text-base font-black  text-aureole-blue">Pharma Engineering</span>
             </motion.div>
 
-            <h1 className="text-[2.4rem] sm:text-5xl md:text-6xl 2xl:text-7xl font-black leading-none tracking-tighter text-aureole-slate uppercase mb-8 flex flex-col gap-1 md:gap-2">
+            <h1 className="text-[2.4rem] sm:text-5xl md:text-6xl 2xl:text-7xl font-black leading-none tracking-tighter text-aureole-slate mb-8 flex flex-col gap-1 md:gap-2">
               <span className="overflow-hidden pb-1"><motion.span variants={line} custom={0} initial="hidden" animate="show" className="block">Precision</motion.span></span>
               <span className="overflow-hidden pb-1"><motion.span variants={line} custom={1} initial="hidden" animate="show" className="block">Temperature &</motion.span></span>
               <span className="overflow-hidden pb-1"><motion.span variants={line} custom={2} initial="hidden" animate="show" className="block">Humidity <span className="gt">Control.</span></motion.span></span>
@@ -59,14 +59,14 @@ const Hero: React.FC = () => {
               <Link
                 to="/contact"
                 onClick={() => track('hero_quote_click')}
-                className="btn-g group relative overflow-hidden px-8 py-4 text-[10px] font-black uppercase tracking-widest transition-all duration-300 hover:-translate-y-0.5"
+                className="btn-g group relative overflow-hidden px-8 py-4 text-sm font-bold transition-all duration-300 hover:-translate-y-0.5"
               >
                 <span className="relative z-10">Get a quote</span>
                 <div className="absolute inset-x-0 top-0 h-full w-full bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-[150%] skew-x-[-25deg] transition-transform duration-700 group-hover:translate-x-[150%]" />
               </Link>
               <Link
                 to="/products/stability-chambers"
-                className="btn-g-o group relative overflow-hidden px-8 py-4 text-[10px] font-black uppercase tracking-widest transition-all duration-300 hover:-translate-y-0.5"
+                className="btn-g-o group relative overflow-hidden px-8 py-4 text-sm font-bold transition-all duration-300 hover:-translate-y-0.5"
               >
                 <span className="relative z-10">Explore stability chambers</span>
                 <div className="absolute inset-x-0 top-0 h-full w-full bg-gradient-to-r from-transparent via-slate-400/10 to-transparent -translate-x-[150%] skew-x-[-25deg] transition-transform duration-700 group-hover:translate-x-[150%]" />

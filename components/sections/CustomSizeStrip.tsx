@@ -16,7 +16,7 @@ const CustomSizeStrip: React.FC<{ product: any }> = ({ product }) => {
                         <h3 className="text-xl font-black font-heading tracking-tight text-aureole-slate">Need a different size?</h3>
                         <p className="mt-1 text-sm text-slate-600 leading-relaxed">The sizes above are standard. Customised sizes can also be offered; tell us your capacity and conditions.</p>
                     </div>
-                    <a href="#enquiry" onClick={(e) => { e.preventDefault(); document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="btn-g inline-flex items-center justify-center px-8 py-4 text-[10px] font-black uppercase tracking-widest shrink-0">
+                    <a href="#enquiry" onClick={(e) => { e.preventDefault(); document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="btn-g inline-flex items-center justify-center px-8 py-4 text-[10px] font-black shrink-0">
                         Request a custom size
                     </a>
                 </div>

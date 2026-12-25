@@ -48,8 +48,8 @@ const ScrollToTop: React.FC = () => {
 
         {/* Dynamic Label */}
         <div className="absolute right-full mr-4 opacity-0 group-hover:opacity-100 translate-x-4 group-hover:translate-x-0 transition-all pointer-events-none hidden md:block">
-          <div className="bg-aureole-blue text-[9px] font-black text-white px-4 py-2 uppercase tracking-[0.3em] whitespace-nowrap shadow-xl">
-            BACK TO TOP
+          <div className="bg-aureole-blue text-[9px] font-black text-white px-4 py-2 whitespace-nowrap shadow-xl">
+            Back to top
           </div>
         </div>
       </button>

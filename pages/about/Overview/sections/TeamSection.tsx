@@ -21,15 +21,15 @@ const TeamSection: React.FC = () => {
                             <Users2 className="text-slate-400 group-hover:text-aureole-blue transition-colors" size={24} />
                         </div>
 
-                        <h2 className="text-4xl lg:text-7xl font-black font-heading text-[#001529] uppercase tracking-tighter leading-none mb-10 group-hover:scale-[1.02] transition-transform duration-700">
-                            CHECK OUR <span className="text-aureole-blue">TEAM.</span>
+                        <h2 className="text-4xl lg:text-7xl font-black font-heading text-[#001529] tracking-tighter leading-none mb-10 group-hover:scale-[1.02] transition-transform duration-700">
+                            Check our <span className="text-aureole-blue">TEAM.</span>
                         </h2>
 
                         <button
                             className="inline-flex items-center gap-6 group/btn"
                         >
-                            <span className="text-[11px] font-black uppercase tracking-[0.5em] text-slate-400 group-hover/btn:text-aureole-cyan transition-colors">
-                                EXPLORE HIERARCHY
+                            <span className="text-[11px] font-black text-slate-400 group-hover/btn:text-aureole-cyan transition-colors">
+                                Explore hierarchy
                             </span>
                             <div className="w-16 h-16 rounded-full border border-slate-200 flex items-center justify-center group-hover/btn:bg-aureole-blue group-hover/btn:border-aureole-blue transition-all duration-500">
                                 <ArrowRight className="text-slate-300 group-hover/btn:text-white group-hover/btn:translate-x-1 transition-all" size={20} />
@@ -50,7 +50,7 @@ const TeamSection: React.FC = () => {
                             }}
                             className="flex items-center gap-3 px-6 py-2 rounded-full border border-slate-200 hover:border-aureole-blue transition-all group"
                         >
-                            <span className="text-[9px] font-black uppercase tracking-widest text-slate-400 group-hover:text-aureole-blue">Close Team View</span>
+                            <span className="text-[9px] font-black text-slate-400 group-hover:text-aureole-blue">Close Team View</span>
                             <ChevronDown className="text-slate-300 group-hover:text-aureole-blue rotate-180 transition-transform" size={14} />
                         </button>
                     </div>

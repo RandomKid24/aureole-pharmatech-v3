@@ -12,7 +12,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "Analytica Lab Expo Mumbai 2025",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Presenting future-ready laboratory solutions at the premier trade fair for laboratory technology.",
         "thumbnail": "/events/exhibitions/Analytica Lab Expo Mumbai 2025/WhatsApp Image 2025-09-10 at 2.13.36 PM.webp",
         "folderPath": "/events/exhibitions/Analytica Lab Expo Mumbai 2025",
@@ -21,7 +21,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "Analytica Lab India Mumbai-Apr 2026",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/exhibitions/Analytica Lab India Mumbai-Apr 2026/WhatsApp Image 2026-06-07 at 12.37.57 PM.webp",
         "folderPath": "/events/exhibitions/Analytica Lab India Mumbai-Apr 2026",
@@ -30,7 +30,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "Pharmac South Chennai 2026",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/exhibitions/Pharmac South Chennai 2026/WhatsApp Image 2026-06-07 at 12.35.28 PM.webp",
         "folderPath": "/events/exhibitions/Pharmac South Chennai 2026",
@@ -39,7 +39,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "PharmaTech Expo - Gujarat (2025)",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/exhibitions/PharmaTech Expo - Gujarat (2025)/WhatsApp Image 2025-09-10 at 1.44.13 PM.webp",
         "folderPath": "/events/exhibitions/PharmaTech Expo - Gujarat (2025)",
@@ -48,7 +48,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "PharmaTech Expo Chandigarh 2025",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/exhibitions/PharmaTech Expo Chandigarh 2025/WhatsApp Image 2025-09-10 at 2.24.19 PM.webp",
         "folderPath": "/events/exhibitions/PharmaTech Expo Chandigarh 2025",
@@ -57,7 +57,7 @@ export const EXHIBITIONS: EventMedia[] = [
     {
         "title": "PharmaTech Expo Chandigarh 2026",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/exhibitions/PharmaTech Expo Chandigarh 2026/WhatsApp Image 2026-06-07 at 2.42.46 PM.webp",
         "folderPath": "/events/exhibitions/PharmaTech Expo Chandigarh 2026",
@@ -69,7 +69,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Diwali 2025",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/company-events/Diwali 2025/WhatsApp Image 2026-06-07 at 3.46.33 PM.webp",
         "folderPath": "/events/company-events/Diwali 2025",
@@ -78,7 +78,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Ganesh Utsav 2026",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/company-events/Ganesh Utsav 2026/WhatsApp Image 2026-06-07 at 4.23.39 PM.webp",
         "folderPath": "/events/company-events/Ganesh Utsav 2026",
@@ -87,7 +87,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Head Office Opening Nashik",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/company-events/Head Office Opening Nashik/WhatsApp Image 2026-06-07 at 3.34.39 PM.webp",
         "folderPath": "/events/company-events/Head Office Opening Nashik",
@@ -96,7 +96,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Independence Day Celebration 2025",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Celebrating our nation's spirit and reaffirming our commitment to 'Make in India' for the global pharma industry.",
         "thumbnail": "/events/company-events/Independence Day Celebration 2025/WhatsApp-Image-2025-08-20-at-1.01.46-PM.webp",
         "folderPath": "/events/company-events/Independence Day Celebration 2025",
@@ -105,7 +105,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Women's Day Celebration 2025",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Honoring the incredible women who drive innovation and excellence across all departments at Aureole PharmaTech.",
         "thumbnail": "/events/company-events/Women's Day Celebration 2025/WhatsApp-Image-2025-08-20-at-1.00.30-PM.webp",
         "folderPath": "/events/company-events/Women's Day Celebration 2025",
@@ -114,7 +114,7 @@ export const COMPANY_EVENTS: EventMedia[] = [
     {
         "title": "Womens Day Celebration 2026",
         "date": "2024/2025/2026",
-        "location": "VARIOUS LOCATIONS",
+        "location": "Various locations",
         "description": "Description pending.",
         "thumbnail": "/events/company-events/Womens Day Celebration 2026/WhatsApp Image 2026-06-07 at 2.44.09 PM.webp",
         "folderPath": "/events/company-events/Womens Day Celebration 2026",

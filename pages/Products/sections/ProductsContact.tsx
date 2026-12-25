@@ -170,7 +170,7 @@ const ProductsContact: React.FC = () => {
                     <div>
                         <div className="flex items-center gap-4 mb-6">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h2 className="text-[11px] font-black tracking-[0.4em] text-aureole-blue">TECHNICAL ENQUIRY</h2>
+                            <h2 className="font-sans text-base font-black text-aureole-blue">Technical enquiry</h2>
                         </div>
                         <h3 className="text-4xl lg:text-5xl font-[950] font-heading text-slate-900 tracking-tighter leading-none mb-6">
                             Precision is just a <br /> <span className="gt">Message</span> away.
@@ -185,7 +185,7 @@ const ProductsContact: React.FC = () => {
                                     <Mail size={18} />
                                 </div>
                                 <div>
-                                    <p className="text-slate-400 text-[10px] font-black tracking-widest mb-0.5">Email Us</p>
+                                    <p className="text-slate-400 text-[10px] font-black mb-0.5">Email Us</p>
                                     <a href="mailto:enquiry@aureolepharmatech.com" className="text-slate-900 text-[13px] font-bold tracking-wide hover:text-aureole-blue transition-colors">
                                         enquiry@aureolepharmatech.com
                                     </a>
@@ -196,7 +196,7 @@ const ProductsContact: React.FC = () => {
                                     <Phone size={18} />
                                 </div>
                                 <div>
-                                    <p className="text-slate-400 text-[10px] font-black tracking-widest mb-0.5">Call Us</p>
+                                    <p className="text-slate-400 text-[10px] font-black mb-0.5">Call Us</p>
                                     <a href="tel:+918600522240" className="text-slate-900 text-[13px] font-bold tracking-wide hover:text-aureole-blue transition-colors">
                                         +91 86005 22240
                                     </a>
@@ -208,7 +208,7 @@ const ProductsContact: React.FC = () => {
                     <div className="bg-white shadow-xl rounded-sm p-6 sm:p-10 lg:p-14 border border-slate-100 g-top relative overflow-hidden">
                         <div className="relative z-10">
                             <h4 className="text-3xl font-black text-[#001529] mb-3 tracking-tighter">Contact <span className="gt">Us.</span></h4>
-                            <p className="text-slate-500 text-[10px] font-bold mb-10 tracking-widest">Request a technical consultation.</p>
+                            <p className="text-slate-500 text-[10px] font-bold mb-10">Request a technical consultation.</p>
 
                             {status === 'success' ? (
                                 <div className="py-12 text-center space-y-4">
@@ -219,7 +219,7 @@ const ProductsContact: React.FC = () => {
                                     <p className="text-slate-600 font-medium">Thank you for your interest. Our technical team will contact you shortly.</p>
                                     <button 
                                         onClick={() => setStatus('idle')}
-                                        className="mt-6 text-[10px] font-black text-aureole-blue tracking-widest hover:text-aureole-cyan"
+                                        className="mt-6 text-[10px] font-black text-aureole-blue hover:text-aureole-cyan"
                                     >
                                         Send another enquiry
                                     </button>
@@ -227,14 +227,14 @@ const ProductsContact: React.FC = () => {
                             ) : (
                                 <form className="space-y-8 relative z-10" onSubmit={handleSubmit} noValidate>
                                     {status === 'error' && (
-                                        <div className="bg-red-50 border border-red-100 p-4 flex items-center gap-3 text-red-600 text-[10px] font-black tracking-widest mb-8 animate-in fade-in slide-in-from-top-2 duration-300">
+                                        <div className="bg-red-50 border border-red-100 p-4 flex items-center gap-3 text-red-600 text-[10px] font-black mb-8 animate-in fade-in slide-in-from-top-2 duration-300">
                                             <AlertCircle size={16} />
                                             <span>Submission failed. Please verify fields.</span>
                                         </div>
                                     )}
                                     <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
                                         <div className="relative group">
-                                            <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Full Name</label>
+                                            <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Full Name</label>
                                             <div className={`flex items-center h-11 relative border-b-2 ${errors.fullName ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                                 <input
                                                     type="text"
@@ -242,13 +242,13 @@ const ProductsContact: React.FC = () => {
                                                     value={formData.fullName}
                                                     onChange={handleChange}
                                                     placeholder="John Doe"
-                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all"
+                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all"
                                                 />
                                             </div>
-                                            {errors.fullName && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.fullName}</div>}
+                                            {errors.fullName && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.fullName}</div>}
                                         </div>
                                         <div className="relative group">
-                                            <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Your Organization</label>
+                                            <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Your Organization</label>
                                             <div className={`flex items-center h-11 relative border-b-2 ${errors.companyName ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                                 <input
                                                     type="text"
@@ -256,15 +256,15 @@ const ProductsContact: React.FC = () => {
                                                     value={formData.companyName}
                                                     onChange={handleChange}
                                                     placeholder="Your Organization"
-                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all"
+                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all"
                                                 />
                                             </div>
-                                            {errors.companyName && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.companyName}</div>}
+                                            {errors.companyName && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.companyName}</div>}
                                         </div>
                                     </div>
                                     <div className="grid md:grid-cols-2 gap-x-12 gap-y-10">
                                         <div className="relative group" ref={dropdownRef}>
-                                            <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Phone Number</label>
+                                            <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Phone Number</label>
                                             <div className={`flex items-center h-11 gap-4 relative border-b-2 ${errors.phone ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                                 <div className="relative shrink-0">
                                                     <button
@@ -281,7 +281,7 @@ const ProductsContact: React.FC = () => {
                                                         <div className="absolute left-0 top-full mt-3 w-80 max-h-80 overflow-y-auto bg-white/98 backdrop-blur-2xl border border-slate-100 shadow-[0_20px_50px_rgba(0,0,0,0.15)] rounded-2xl z-[100] py-3 animate-in fade-in slide-in-from-top-3 duration-500 scrollbar-thin scrollbar-thumb-slate-200">
                                                             <div className="px-4 pb-2 mb-2 border-b border-slate-100 flex items-center gap-2">
                                                                 <Search size={12} className="text-slate-400" />
-                                                                <span className="text-[9px] font-black text-slate-400 tracking-widest">Select Country Code</span>
+                                                                <span className="text-[9px] font-black text-slate-400">Select Country Code</span>
                                                             </div>
                                                             {COUNTRY_CODES.map((c, idx) => (
                                                                 <button
@@ -310,13 +310,13 @@ const ProductsContact: React.FC = () => {
                                                     value={formData.phone}
                                                     onChange={handleChange}
                                                     placeholder="00000 00000"
-                                                    className="flex-1 bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all"
+                                                    className="flex-1 bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all"
                                                 />
                                             </div>
-                                            {errors.phone && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.phone}</div>}
+                                            {errors.phone && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.phone}</div>}
                                         </div>
                                         <div className="relative group">
-                                            <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Official Email</label>
+                                            <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Official Email</label>
                                             <div className={`flex items-center h-11 relative border-b-2 ${errors.email ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                                 <input
                                                     type="email"
@@ -324,15 +324,15 @@ const ProductsContact: React.FC = () => {
                                                     value={formData.email}
                                                     onChange={handleChange}
                                                     placeholder="john@company.com"
-                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all"
+                                                    className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all"
                                                 />
                                             </div>
-                                            {errors.email && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.email}</div>}
+                                            {errors.email && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.email}</div>}
                                         </div>
                                     </div>
 
                                     <div className="relative group">
-                                        <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Address / City</label>
+                                        <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Address / City</label>
                                         <div className={`flex items-center h-11 relative border-b-2 ${errors.address ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                             <input
                                                 type="text"
@@ -340,14 +340,14 @@ const ProductsContact: React.FC = () => {
                                                 value={formData.address}
                                                 onChange={handleChange}
                                                 placeholder="City, State"
-                                                className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all"
+                                                className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all"
                                             />
                                         </div>
-                                        {errors.address && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.address}</div>}
+                                        {errors.address && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.address}</div>}
                                     </div>
 
                                     <div className="relative group">
-                                        <label className="text-[10px] font-black text-slate-400 tracking-[0.2em] block mb-2 transition-colors group-focus-within:text-aureole-blue">Message / Requirements</label>
+                                        <label className="text-[10px] font-black text-slate-400 block mb-2 transition-colors group-focus-within:text-aureole-blue">Message / Requirements</label>
                                         <div className={`relative border-b-2 ${errors.message ? 'border-red-400' : 'border-slate-200'} transition-all group-focus-within:border-aureole-cyan`}>
                                             <textarea
                                                 name="message"
@@ -355,10 +355,10 @@ const ProductsContact: React.FC = () => {
                                                 onChange={handleChange}
                                                 rows={3}
                                                 placeholder="Tell us about your requirements..."
-                                                className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder:tracking-widest focus:outline-none transition-all resize-none"
+                                                className="w-full bg-transparent py-2 text-[15px] font-bold text-[#001529] font-body placeholder:text-slate-300 placeholder:text-[10px] placeholder:font-black placeholder: focus:outline-none transition-all resize-none"
                                             ></textarea>
                                         </div>
-                                        {errors.message && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black tracking-widest animate-in fade-in slide-in-from-top-1 duration-200">{errors.message}</div>}
+                                        {errors.message && <div className="absolute top-full left-0 mt-1 text-red-500 text-[9px] font-black animate-in fade-in slide-in-from-top-1 duration-200">{errors.message}</div>}
                                     </div>
 
                                     <button 
@@ -373,7 +373,7 @@ const ProductsContact: React.FC = () => {
                                             )}
                                         </div>
                                         <div className="text-left">
-                                            <div className="text-[9px] font-black text-slate-500 tracking-[0.2em] mb-1">
+                                            <div className="text-[9px] font-black text-slate-500 mb-1">
                                                 {status === 'loading' ? 'Processing' : 'Review'}
                                             </div>
                                             <div className="text-[12px] font-black text-[#001529] tracking-[0.3em]">

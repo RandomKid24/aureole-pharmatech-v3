@@ -20,11 +20,11 @@ const WhyChooseUs: React.FC = () => {
                     <div>
                         <div className="flex items-center gap-4 mb-8 group">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h6 className="text-[10px] font-black uppercase tracking-[0.4em] text-aureole-cyan">Service Excellence</h6>
+                            <h6 className="font-sans text-base font-black text-aureole-blue">Service Excellence</h6>
                         </div>
-                        <h2 className="text-5xl font-black font-heading tracking-tighter text-aureole-slate uppercase mb-10 leading-[0.85]">
-                            WHY CHOOSE <br />
-                            <span className="gt">AUREOLE PHARMATECH SERVICES?</span>
+                        <h2 className="text-5xl font-black font-heading tracking-tighter text-aureole-slate mb-10 leading-[0.85]">
+                            Why choose <br />
+                            <span className="gt">Aureole PharmaTech services?</span>
                         </h2>
                         <div className="space-y-4">
                             {reasons.map((reason, index) => (
@@ -42,7 +42,7 @@ const WhyChooseUs: React.FC = () => {
 
                     <div className="relative">
                         <div className="bg-white p-12 lg:p-16 g-top shadow-lg">
-                            <h3 className="text-3xl font-black font-heading text-aureole-slate uppercase mb-8 tracking-tight leading-none">TECHNICAL <br /><span className="gt">COMMITMENT</span></h3>
+                            <h3 className="text-3xl font-black font-heading text-aureole-slate mb-8 tracking-tight leading-none">TECHNICAL <br /><span className="gt">COMMITMENT</span></h3>
                             <p className="text-slate-500 font-sans font-medium leading-relaxed text-base text-left">
                                 Ensuring accurate performance, regulatory compliance, and long-term reliability for all pharmaceutical environmental control systems.
                             </p>

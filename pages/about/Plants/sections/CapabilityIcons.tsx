@@ -11,14 +11,14 @@ const CapabilityIcons: React.FC = () => {
                         { icon: Microscope, label: "R&D HUB", val: "Applied" },
                         { icon: Boxes, label: "ASSEMBLY", val: "Precision" },
                         { icon: Zap, label: "ENERGY", val: "Optimized" },
-                        { icon: Cpu, label: "CONTROL", val: "Digital" }
+                        { icon: Cpu, label: "Control", val: "Digital" }
                     ].map((item, i) => {
                         const Icon = item.icon;
                         return (
                             <div key={i} className="bg-white p-12 flex flex-col items-center text-center group hover:bg-slate-50 transition-colors">
                                 <Icon className="text-slate-200 group-hover:text-aureole-cyan transition-colors mb-6" size={40} />
-                                <p className="text-[9px] font-black text-slate-300 uppercase tracking-widest mb-3">{item.label}</p>
-                                <p className="text-sm font-[950] text-aureole-slate uppercase tracking-tight">{item.val}</p>
+                                <p className="text-[9px] font-black text-slate-300 mb-3">{item.label}</p>
+                                <p className="text-sm font-[950] text-aureole-slate tracking-tight">{item.val}</p>
                             </div>
                         )
                     })}

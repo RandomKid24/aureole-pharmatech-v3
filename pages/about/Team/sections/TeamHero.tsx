@@ -10,10 +10,10 @@ const TeamHero: React.FC = () => {
                 <div className="max-w-4xl">
                     <div className="flex items-center gap-4 mb-8">
                         <span className="w-12 h-[2px] bg-aureole-blue"></span>
-                        <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-aureole-blue">ORGANIZATIONAL TALENT</h2>
+                        <h2 className="text-[10px] font-black text-aureole-blue">Organizational talent</h2>
                     </div>
-                    <h1 className="text-5xl sm:text-7xl lg:text-8xl font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-[0.85] mb-12">
-                        PRECISION <br /> MINDSET, <span className="text-aureole-cyan">COLLECTIVE IMPACT.</span>
+                    <h1 className="text-5xl sm:text-7xl lg:text-8xl font-[950] font-heading text-[#001529] tracking-tighter leading-[0.85] mb-12">
+                        Precision <br /> mindset, <span className="text-aureole-cyan">Collective impact.</span>
                     </h1>
                     <p className="text-slate-500 text-[12px] font-medium tracking-[0.2em] leading-relaxed max-w-sm">
                         The driving force behind our precision engineering <br /> and global innovation excellence.

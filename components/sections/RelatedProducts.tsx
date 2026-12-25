@@ -17,7 +17,7 @@ const RelatedProducts: React.FC<Props> = ({ productName, includeSelf }) => {
             <div className="container mx-auto px-6 lg:px-24">
                 <div className="flex items-center gap-3 mb-8">
                     <span className="slant-mark" aria-hidden="true"></span>
-                    <h2 id="related-products" className="text-xs font-black font-heading tracking-widest text-aureole-cyan uppercase">Related products</h2>
+                    <h2 id="related-products" className="font-sans text-base font-black text-aureole-blue">Related products</h2>
                 </div>
                 <ul className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                     {links.map((l) => (

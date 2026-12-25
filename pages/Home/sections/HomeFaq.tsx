@@ -34,10 +34,10 @@ const HomeFaq: React.FC = () => {
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-4">
               <span className="w-12 h-[2px] bg-aureole-blue"></span>
-              <h2 className="text-[11px] font-black uppercase tracking-[0.4em] text-aureole-blue">FAQ</h2>
+              <h2 className="text-[11px] font-black text-aureole-blue">FAQ</h2>
             </div>
-            <h3 className="text-4xl lg:text-6xl font-[950] text-slate-800 uppercase tracking-tighter leading-none">
-              FREQUENTLY ASKED <span className="text-aureole-cyan">QUESTIONS.</span>
+            <h3 className="text-4xl lg:text-6xl font-[950] text-slate-800 tracking-tighter leading-none">
+              Frequently asked <span className="text-aureole-cyan">questions.</span>
             </h3>
           </div>
           <p className="text-slate-500 font-medium text-sm max-w-sm text-right hidden md:block">

@@ -70,13 +70,13 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                             >
                         {link.name === 'Products' ? (
                             <div className="flex flex-col gap-4">
-                                <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400 mb-2 border-b border-slate-100 pb-2">{link.name}</span>
+                                <span className="text-[10px] font-black text-slate-400 mb-2 border-b border-slate-100 pb-2">{link.name}</span>
                                 <div className="pl-4 flex flex-col gap-4">
                                     {PRODUCT_CATALOG.map((cat) => (
                                         <Link
                                             key={cat.id}
                                             to={cat.id === 'stability' ? '/products/stability-chambers' : cat.id === 'cleanroom' ? '/products/cleanroom-equipment' : cat.id === 'tabletop' ? '/products/table-top-instruments' : '/products/laboratory-furniture'}
-                                            className="text-lg font-black text-aureole-slate uppercase tracking-tighter hover:text-aureole-cyan transition-colors"
+                                            className="text-lg font-black text-aureole-slate tracking-tighter hover:text-aureole-cyan transition-colors"
                                             onClick={() => {
                                                 onClose();
                                                 window.scrollTo(0, 0);
@@ -89,13 +89,13 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                             </div>
                         ) : link.name === 'About' ? (
                             <div className="flex flex-col gap-4">
-                                <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-400 mb-2 border-b border-slate-100 pb-2">{link.name}</span>
+                                <span className="text-[10px] font-black text-slate-400 mb-2 border-b border-slate-100 pb-2">{link.name}</span>
                                 <div className="pl-4 flex flex-col gap-4">
                                     {link.dropdown?.map((item: any) => (
                                         <Link
                                             key={item.name}
                                             to={item.href}
-                                            className="flex items-center gap-3 text-lg font-black text-aureole-slate uppercase tracking-tighter hover:text-aureole-cyan transition-colors"
+                                            className="flex items-center gap-3 text-lg font-black text-aureole-slate tracking-tighter hover:text-aureole-cyan transition-colors"
                                             onClick={onClose}
                                         >
                                             <span className="text-slate-400">{item.icon}</span>
@@ -107,7 +107,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({
                         ) : (
                             <Link
                                 to={link.href}
-                                className={`text-2xl font-black text-aureole-slate uppercase tracking-tighter border-b border-slate-50 pb-4 transition-all duration-500`}
+                                className={`text-2xl font-black text-aureole-slate tracking-tighter border-b border-slate-50 pb-4 transition-all duration-500`}
                                 onClick={(e) => {
                                     onClose();
                                     if (link.href.includes('#')) {

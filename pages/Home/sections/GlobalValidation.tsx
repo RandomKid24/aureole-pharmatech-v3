@@ -57,7 +57,7 @@ const GlobalValidation: React.FC = () => {
                 className="w-full h-full object-contain"
               />
             </div>
-            <span className="text-[10px] sm:text-xs font-black tracking-[0.15em] text-slate-300 group-hover:text-aureole-cyan uppercase transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
+            <span className="text-[10px] sm:text-xs font-black text-slate-300 group-hover:text-aureole-cyan transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
               {client.name}
             </span>
           </div>
@@ -74,9 +74,9 @@ const GlobalValidation: React.FC = () => {
         <div className="max-w-4xl">
           <div className="flex items-center gap-4 mb-6">
             <span className="slant-mark" aria-hidden="true"></span>
-            <h2 className="text-[11px] font-black uppercase tracking-[0.4em] text-aureole-blue">PARTNERS</h2>
+            <h2 className="font-sans text-base font-black text-aureole-blue">Partners</h2>
           </div>
-          <h3 className="text-4xl sm:text-6xl lg:text-7xl font-[950] text-aureole-slate uppercase tracking-tighter leading-[0.9] mb-8">
+          <h3 className="text-4xl sm:text-6xl lg:text-7xl font-[950] text-aureole-slate tracking-tighter leading-[0.9] mb-8">
             GLOBAL <br /> <span className="gt">VALIDATION.</span>
           </h3>
           <p className="text-slate-500 font-medium text-[14px] sm:text-[15px] tracking-tight max-w-2xl leading-relaxed">
@@ -91,19 +91,19 @@ const GlobalValidation: React.FC = () => {
               <p className="text-3xl font-black gt tracking-tighter">
                 <AnimatedCounter end={15} suffix="+" />
               </p>
-              <p className="text-[9px] font-black tracking-widest text-slate-400 uppercase mt-1">Countries Covered</p>
+              <p className="text-[9px] font-black text-slate-400 mt-1">Countries Covered</p>
             </div>
             <div>
               <p className="text-3xl font-black gt tracking-tighter">
                 <AnimatedCounter end={20} suffix="+" />
               </p>
-              <p className="text-[9px] font-black tracking-widest text-slate-400 uppercase mt-1">Years Experience</p>
+              <p className="text-[9px] font-black text-slate-400 mt-1">Years Experience</p>
             </div>
             <div>
               <p className="text-3xl font-black gt tracking-tighter">
                 <AnimatedCounter end={3} suffix=" Certs" />
               </p>
-              <p className="text-[9px] font-black tracking-widest text-slate-400 uppercase mt-1">ISO / CE / ZED</p>
+              <p className="text-[9px] font-black text-slate-400 mt-1">ISO / CE / ZED</p>
             </div>
           </div>
 

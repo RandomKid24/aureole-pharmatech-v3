@@ -11,32 +11,32 @@ import {
 
 const industries = [
   {
-    name: "PHARMACEUTICAL MANUFACTURING",
+    name: "Pharmaceutical manufacturing",
     icon: FlaskConical,
     description: "Complete technical support for stability chambers in Large-scale GMP production facilities."
   },
   {
-    name: "BIOTECHNOLOGY COMPANIES",
+    name: "Biotechnology companies",
     icon: Dna,
     description: "Specialized services for sensitive biological sample storage and environmental control."
   },
   {
-    name: "CRO & R&D LABORATORIES",
+    name: "CRO & R&D laboratories",
     icon: Microscope,
     description: "Precision calibration and validation for research-driven pharmaceutical laboratories."
   },
   {
-    name: "VACCINE & LIFE SCIENCE FACILITIES",
+    name: "Vaccine & life science facilities",
     icon: ShieldCheck,
     description: "Maintaining critical temperature and humidity profiles for vaccine stability and life sciences."
   },
   {
-    name: "FOOD & NUTRACEUTICAL INDUSTRIES",
+    name: "Food & nutraceutical industries",
     icon: Thermometer,
     description: "Supporting environmental testing chambers for food safety and nutraceutical shelf-life studies."
   },
   {
-    name: "HOSPITALS & RESEARCH INSTITUTES",
+    name: "Hospitals & research institutes",
     icon: Building2,
     description: "Reliable maintenance for medical-grade cold rooms and specialized storage equipment."
   }
@@ -50,10 +50,10 @@ const IndustriesServed: React.FC = () => {
                     <div className="max-w-2xl">
                         <div className="flex items-center gap-4 mb-6">
                             <span className="w-12 h-[2px] bg-aureole-cyan"></span>
-                            <h6 className="text-[10px] font-black uppercase tracking-[0.4em] text-aureole-cyan">Industrial Reach</h6>
+                            <h6 className="text-[10px] font-black text-aureole-cyan">Industrial Reach</h6>
                         </div>
-                        <h2 className="text-4xl lg:text-5xl font-black font-heading tracking-tighter text-aureole-slate uppercase leading-[0.85]">
-                            INDUSTRIES <span className="text-aureole-blue">WE SERVE</span>
+                        <h2 className="text-4xl lg:text-5xl font-black font-heading tracking-tighter text-aureole-slate leading-[0.85]">
+                            Industries <span className="text-aureole-blue">we serve</span>
                         </h2>
                     </div>
                     <p className="text-sm font-sans font-medium text-slate-500 max-w-xs leading-relaxed">
@@ -74,7 +74,7 @@ const IndustriesServed: React.FC = () => {
                                 <div className="p-3 bg-slate-50 border border-slate-100 group-hover:bg-white group-hover:border-aureole-cyan/30 transition-all">
                                     <industry.icon className="w-6 h-6 text-slate-400 group-hover:text-aureole-cyan transition-colors" />
                                 </div>
-                                <h3 className="text-sm font-black font-heading text-aureole-slate uppercase tracking-tight group-hover:text-aureole-blue transition-colors">
+                                <h3 className="text-sm font-black font-heading text-aureole-slate tracking-tight group-hover:text-aureole-blue transition-colors">
                                     {industry.name}
                                 </h3>
                             </div>

@@ -20,10 +20,10 @@ const About: React.FC = () => {
           <div className="lg:w-1/2 flex flex-col justify-center">
             <div className="flex items-center gap-4 mb-6">
               <span className="slant-mark" aria-hidden="true"></span>
-              <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-aureole-blue">ABOUT</h2>
+              <h2 className="font-sans text-base font-black text-aureole-blue">About</h2>
             </div>
-            <h3 className="text-4xl lg:text-6xl font-[950] text-aureole-slate uppercase tracking-tighter leading-[0.85] mb-6">
-              {founderYears()}+ YEARS OF <br /> <span className="gt">FOUNDER EXPERTISE.</span>
+            <h3 className="text-4xl lg:text-6xl font-[950] text-aureole-slate tracking-tighter leading-[0.85] mb-6">
+              {founderYears()}+ years of <br /> <span className="gt">founder expertise.</span>
             </h3>
             <div className="g-left p-8 pl-10 bg-white shadow-sm">
               <p className="text-lg lg:text-xl text-slate-700 font-bold leading-relaxed mb-6">
@@ -56,20 +56,16 @@ const About: React.FC = () => {
                 key={idx}
                 className="group p-6 border border-slate-100 bg-white transition-all duration-500 hover:border-aureole-cyan/30 hover:shadow-[0_20px_40px_rgba(0,166,214,0.08)] flex flex-col min-h-[220px] lg:min-h-[240px] relative overflow-hidden rounded-sm cursor-default g-top"
               >
-                {/* Background Letter - Highlighting in Cyan on Hover */}
-                <div className="text-8xl font-[950] font-heading text-slate-100 group-hover:text-aureole-cyan/10 transition-all duration-700 absolute -right-4 -top-4 select-none pointer-events-none group-hover:-translate-y-2 group-hover:-rotate-6">
+                {/* Background Letter */}
+                <div aria-hidden="true" className="text-8xl font-[950] font-heading leading-none text-aureole-primary/20 group-hover:text-aureole-primary/40 transition-colors duration-500 mb-4 select-none">
                   {val.letter}
                 </div>
 
-                <div className="g-ico mb-6 relative z-10">
-                  {React.cloneElement(val.icon as React.ReactElement<any>, { size: 20 })}
-                </div>
-
-                <h5 className="text-[11px] font-black text-aureole-slate uppercase tracking-[0.15em] mb-2 group-hover:text-aureole-cyan transition-colors relative z-10">
+                <h5 className="text-[11px] font-black text-aureole-slate mb-2 group-hover:text-aureole-cyan transition-colors relative z-10">
                   {val.title}
                 </h5>
 
-                <p className="text-slate-400 font-medium text-[11px] leading-relaxed tracking-wide group-hover:text-slate-500 transition-colors relative z-10">
+                <p className="text-slate-600 font-medium text-xs leading-relaxed tracking-wide transition-colors relative z-10">
                   {val.desc}
                 </p>
 

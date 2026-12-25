@@ -21,10 +21,10 @@ const ManagingDirectorProfile: React.FC = () => {
                         </div>
                      </div>
                      <div className="mt-8">
-                        <h4 className="text-3xl font-black text-[#001529] uppercase tracking-tighter">Dr. Kiran Badgujar</h4>
+                        <h4 className="text-3xl font-black text-[#001529] tracking-tighter">Dr. Kiran Badgujar</h4>
                         <div className="flex items-center gap-4 mt-2">
                            <span className="slant-mark" aria-hidden="true"></span>
-                           <span className="text-[11px] font-black uppercase tracking-[0.4em] text-aureole-blue">Managing Director</span>
+                           <span className="font-sans text-base font-black text-aureole-blue">Managing Director</span>
                         </div>
                      </div>
                   </div>
@@ -36,7 +36,7 @@ const ManagingDirectorProfile: React.FC = () => {
                   <meta itemProp="jobTitle" content="Managing Director" />
                   <meta itemProp="worksFor" content="Aureole PharmaTech" />
                   <Quote className="w-16 h-16 text-aureole-cyan/25 mb-6" />
-                  <h3 className="text-4xl lg:text-5xl font-black text-[#001529] uppercase tracking-tighter leading-[0.9] mb-8">
+                  <h3 className="text-4xl lg:text-5xl font-black text-[#001529] tracking-tighter leading-[0.9] mb-8">
                      "We engineer <span className="gt">trust</span> through thermal precision."
                   </h3>
                   <p className="text-lg text-slate-600 font-medium leading-relaxed mb-8" itemProp="disambiguatingDescription">
@@ -53,7 +53,7 @@ const ManagingDirectorProfile: React.FC = () => {
                         href="https://youtu.be/ZC_m3WGb6uA?si=JFy3CCZlqBs9oclF"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group relative overflow-hidden btn-g text-white px-8 py-4 text-[10px] font-black uppercase tracking-widest flex items-center gap-4 transition-all duration-300 hover:-translate-y-0.5"
+                        className="group relative overflow-hidden btn-g text-white px-8 py-4 text-[10px] font-black flex items-center gap-4 transition-all duration-300 hover:-translate-y-0.5"
                      >
                         <span className="relative z-10 flex items-center gap-4">
                            See Our Journey <PlayCircle className="w-4 h-4" />
@@ -65,7 +65,7 @@ const ManagingDirectorProfile: React.FC = () => {
                         href="https://in.linkedin.com/in/dr-kiran-badgujar-385a3367"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group relative overflow-hidden btn-g-o px-8 py-4 text-[10px] font-black uppercase tracking-widest flex items-center gap-4 transition-all duration-300 hover:-translate-y-0.5"
+                        className="group relative overflow-hidden btn-g-o px-8 py-4 text-[10px] font-black flex items-center gap-4 transition-all duration-300 hover:-translate-y-0.5"
                      >
                         <span className="relative z-10 flex items-center gap-4">
                            <Linkedin className="w-4 h-4" />
@@ -78,7 +78,7 @@ const ManagingDirectorProfile: React.FC = () => {
                         href="/vcards/dr-kiran-badgujar"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group hidden sm:flex relative overflow-hidden bg-white border border-slate-200 text-[#001529] px-8 py-4 text-[10px] font-black uppercase tracking-widest items-center gap-4 hover:bg-slate-50 transition-all duration-300"
+                        className="group hidden sm:flex relative overflow-hidden bg-white border border-slate-200 text-[#001529] px-8 py-4 text-[10px] font-black items-center gap-4 hover:bg-slate-50 transition-all duration-300"
                      >
                         <span className="relative z-10 flex items-center gap-4">
                            <IdCard className="w-4 h-4" />

@@ -87,13 +87,13 @@ const PrecisionEngineeredSystems: React.FC = () => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 sm:gap-4 mb-6">
               <span className="slant-mark" aria-hidden="true"></span>
-              <h2 className="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.3em] sm:tracking-[0.4em] text-aureole-blue">
-                CORE CATALOG / <span className="text-aureole-cyan">QUALITY STANDARDS</span>
+              <h2 className="font-sans text-base font-black text-aureole-blue">
+                Core catalog / <span className="text-aureole-cyan">Quality standards</span>
               </h2>
             </div>
 
-            <h3 className="text-5xl sm:text-6xl lg:text-7xl font-black text-[#001529] uppercase tracking-tighter leading-[0.85] mb-8">
-              PRECISION <br /> ENGINEERED <span className="gt">SYSTEMS.</span>
+            <h3 className="text-5xl sm:text-6xl lg:text-7xl font-black text-[#001529] tracking-tighter leading-[0.85] mb-8">
+              Precision <br /> Engineered <span className="gt">systems.</span>
             </h3>
 
             <p className="text-slate-500 text-[14px] sm:text-[15px] font-medium tracking-tight leading-relaxed max-w-sm">
@@ -112,10 +112,10 @@ const PrecisionEngineeredSystems: React.FC = () => {
                     {React.cloneElement(item.icon as React.ReactElement, { size: 22 })}
                   </div>
                   <div className="flex flex-col gap-1">
-                    <span className="text-[10px] sm:text-[11px] font-black text-slate-400 uppercase tracking-widest">
+                    <span className="text-[10px] sm:text-[11px] font-black text-slate-400">
                       {item.label}
                     </span>
-                    <span className="text-sm sm:text-lg font-black text-aureole-slate uppercase tracking-tight leading-tight">
+                    <span className="text-sm sm:text-lg font-black text-aureole-slate tracking-tight leading-tight">
                       {item.value}
                     </span>
                   </div>
@@ -174,11 +174,11 @@ const PrecisionEngineeredSystems: React.FC = () => {
                 <div className="mb-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 rounded-full bg-gradient-to-br from-aureole-accent to-aureole-primary animate-pulse"></div>
-                    <span className="text-[8px] font-black text-slate-400 uppercase tracking-widest">{product.category}</span>
+                    <span className="text-[8px] font-black text-slate-400">{product.category}</span>
                   </div>
                 </div>
 
-                <h4 className="text-2xl sm:text-2xl font-[900] text-[#001529] mb-4 uppercase tracking-tighter leading-[0.9] transition-colors whitespace-normal">
+                <h4 className="text-2xl sm:text-2xl font-[900] text-[#001529] mb-4 tracking-tighter leading-[0.9] transition-colors whitespace-normal">
                   {product.name}
                 </h4>
 
@@ -189,8 +189,8 @@ const PrecisionEngineeredSystems: React.FC = () => {
                 <div className="mt-auto grid grid-cols-2 gap-4 pb-8 border-b border-slate-100 mb-6">
                   {Object.entries(product.specs).slice(0, 2).map(([key, val]) => (
                     <div key={key}>
-                      <div className="text-[10px] font-black text-slate-300 uppercase tracking-wide mb-1">{key}</div>
-                      <div className="text-[12px] font-bold text-aureole-slate uppercase tracking-tight">{val}</div>
+                      <div className="text-[10px] font-black text-slate-300 mb-1">{key}</div>
+                      <div className="text-[12px] font-bold text-aureole-slate tracking-tight">{val}</div>
                     </div>
                   ))}
                 </div>

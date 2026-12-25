@@ -23,7 +23,7 @@ const ExpandableDescription: React.FC<ExpandableDescriptionProps> = ({ text }) =
             {isLongText && (
                 <button
                     onClick={() => setIsExpanded(!isExpanded)}
-                    className="mt-4 flex items-center gap-2 text-[10px] font-black text-aureole-blue hover:text-aureole-cyan transition-colors uppercase tracking-[0.2em]"
+                    className="mt-4 flex items-center gap-2 text-[10px] font-black text-aureole-blue hover:text-aureole-cyan transition-colors"
                 >
                     {isExpanded ? (
                         <>Show Less <X size={12} /></>

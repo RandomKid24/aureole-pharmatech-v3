@@ -54,7 +54,7 @@ const ProductGallery: React.FC<ProductGalleryProps> = ({ images, name, captions 
 
             {captions && captions[activeIndex] && (
                 <div className="g-left p-4 pl-6 bg-slate-50">
-                    <p className="text-[12px] font-medium text-slate-500 tracking-widest leading-relaxed uppercase">
+                    <p className="text-[12px] font-medium text-slate-500 leading-relaxed">
                         {captions[activeIndex]}
                     </p>
                 </div>

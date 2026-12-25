@@ -17,14 +17,14 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                 <div className="container mx-auto px-6 lg:px-24">
                     <div className="flex items-center gap-3 mb-8">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h2 className="text-[11px] font-black uppercase tracking-[0.3em] text-aureole-cyan">{product.variantsHeading}</h2>
+                        <h2 className="font-sans text-base font-black text-aureole-blue">{product.variantsHeading}</h2>
                     </div>
                     <div className="flex flex-wrap gap-px bg-slate-200 border border-slate-200 mb-8">
                         {product.variants.map((x: any, i: number) => (
                             <button
                                 key={i}
                                 onClick={() => setActive(i)}
-                                className={`flex-1 min-w-[200px] px-6 py-4 text-[11px] font-bold tracking-wider transition-colors ${i === active ? 'bg-white text-aureole-blue' : 'bg-slate-50 text-slate-400 hover:text-aureole-slate'}`}
+                                className={`flex-1 min-w-[200px] px-6 py-4 text-[11px] font-bold transition-colors ${i === active ? 'bg-white text-aureole-blue' : 'bg-slate-50 text-slate-400 hover:text-aureole-slate'}`}
                             >
                                 {x.name}
                             </button>
@@ -48,7 +48,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                     {v.features && (
                         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-3 mb-8">
                             {v.features.map((f: string, i: number) => (
-                                <div key={i} className="flex items-center gap-3 text-[11px] font-bold tracking-wider text-slate-500">
+                                <div key={i} className="flex items-center gap-3 text-[11px] font-bold text-slate-500">
                                     <CheckCircle2 size={14} className="text-aureole-cyan shrink-0" />{f}
                                 </div>
                             ))}
@@ -102,11 +102,11 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                             className="max-h-full max-w-full object-contain filter drop-shadow-md transition-transform duration-700 group-hover:scale-105 z-10"
                                         />
                                         {/* Decorative Rank */}
-                                        <div className="absolute top-6 left-6 bg-white/90 backdrop-blur-md px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-aureole-blue border border-slate-100 shadow-sm z-20">
+                                        <div className="absolute top-6 left-6 bg-white/90 backdrop-blur-md px-4 py-2 text-[10px] font-black text-aureole-blue border border-slate-100 shadow-sm z-20">
                                             VARIANT 0{idx + 1}
                                         </div>
                                         <div className="absolute -bottom-10 -right-10 opacity-[0.03] select-none pointer-events-none transform rotate-12">
-                                            <span className="text-[120px] font-black text-aureole-slate uppercase tracking-tighter leading-none">
+                                            <span className="text-[120px] font-black text-aureole-slate tracking-tighter leading-none">
                                                 {variant.name.split(' ').pop()}
                                             </span>
                                         </div>
@@ -117,7 +117,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                         <div className="grid grid-cols-2 gap-px bg-slate-200 border border-slate-200 mt-6 shadow-sm overflow-hidden rounded-sm">
                                             {variant.specifications.map((spec: any, sIdx: number) => (
                                                 <div key={sIdx} className="bg-white p-4 flex flex-col gap-1">
-                                                    <span className="text-[8px] font-black tracking-widest text-slate-400">{spec.parameter}</span>
+                                                    <span className="text-[8px] font-black text-slate-400">{spec.parameter}</span>
                                                     <span className="text-[10px] font-bold text-aureole-slate truncate">{spec.details}</span>
                                                 </div>
                                             ))}
@@ -141,9 +141,9 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                 <div className="relative z-10 space-y-6">
                                     <div className="flex items-center gap-3">
                                         <span className="slant-mark" aria-hidden="true"></span>
-                                        <span className="text-[11px] font-black uppercase tracking-[0.3em] text-aureole-cyan">Professional Model</span>
+                                        <span className="font-sans text-base font-black text-aureole-blue">Professional Model</span>
                                     </div>
-                                    <h2 className="text-4xl lg:text-5xl font-[950] text-[#001529] uppercase tracking-tighter leading-[0.9] pt-2">
+                                    <h2 className="text-4xl lg:text-5xl font-[950] text-[#001529] tracking-tighter leading-[0.9] pt-2">
                                         {variant.name}
                                     </h2>
                                     <p className="text-slate-600 text-lg leading-relaxed font-medium max-w-3xl">
@@ -159,7 +159,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                                 <div className="w-6 h-6 rounded-full bg-slate-50 flex items-center justify-center group-hover/f:bg-aureole-cyan/10 transition-colors">
                                                     <CheckCircle2 size={12} className="text-aureole-cyan" />
                                                 </div>
-                                                <span className="text-[11px] font-black uppercase tracking-wider text-slate-500 group-hover/f:text-aureole-slate transition-colors">
+                                                <span className="text-[11px] font-black text-slate-500 group-hover/f:text-aureole-slate transition-colors">
                                                     {feature}
                                                 </span>
                                             </div>
@@ -172,7 +172,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                     <div className="space-y-6">
                                         <div className="flex items-center gap-3">
                                             <Settings size={16} className="text-aureole-blue" />
-                                            <h4 className="text-[12px] font-black uppercase tracking-widest text-slate-900">Technical Parameters</h4>
+                                            <h4 className="text-[12px] font-black text-slate-900">Technical Parameters</h4>
                                         </div>
                                         <HighlightFrame className="border border-slate-300 rounded-sm shadow-sm group/table hover:shadow-md transition-shadow duration-500">
                                             <table className="w-full text-left border-collapse">
@@ -182,7 +182,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                                             {row.cells.map((cell: any, cIdx: number) => (
                                                                 <td
                                                                     key={cIdx}
-                                                                    className={`py-4 px-6 text-xs font-bold ${rIdx === 0 ? 'text-aureole-blue uppercase tracking-normal' : 'text-aureole-slate'}`}
+                                                                    className={`py-4 px-6 text-xs font-bold ${rIdx === 0 ? 'text-aureole-blue tracking-normal' : 'text-aureole-slate'}`}
                                                                 >
                                                                     {cell.content}
                                                                 </td>
@@ -196,7 +196,7 @@ const VariantSections: React.FC<VariantSectionsProps> = ({ product }) => {
                                 )}
 
                                 <div className="mt-8">
-                                    <button className="px-12 py-5 btn-g text-white text-[10px] font-black uppercase tracking-[0.2em] transition-all shadow-xl shadow-slate-200 inline-flex items-center gap-3 rounded-sm group">
+                                    <button className="px-12 py-5 btn-g text-white text-[10px] font-black transition-all shadow-xl shadow-slate-200 inline-flex items-center gap-3 rounded-sm group">
                                         Request Model Quote
                                         <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
                                     </button>

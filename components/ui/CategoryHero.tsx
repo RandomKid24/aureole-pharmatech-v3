@@ -37,13 +37,13 @@ const CategoryHero: React.FC<CategoryHeroProps> = ({ title, subtitle, descriptio
                     {showAccent && (
                         <div className="flex items-center gap-4 mb-6 sm:mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h2 className="text-[10px] sm:text-xs font-black uppercase tracking-[0.5em] text-aureole-blue">ENVIRONMENTAL CONTROL</h2>
+                            <h2 className="font-sans text-base font-black text-aureole-blue">Environmental control</h2>
                         </div>
                     )}
 
                     {/* Title */}
-                    <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black font-heading text-aureole-slate uppercase tracking-tighter leading-none mb-6 sm:mb-10">
-                        {title} <br /> <span className="uppercase tracking-normal">{subtitle}.</span>
+                    <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black font-heading text-aureole-slate tracking-tighter leading-none mb-6 sm:mb-10">
+                        {title} <br /> <span className=" tracking-normal">{subtitle}.</span>
                     </h1>
 
                     {description && (

@@ -9,15 +9,15 @@ const ServiceHero: React.FC = () => {
                     <div className="max-w-5xl mx-auto lg:mx-0 text-center lg:text-left order-2 lg:order-1">
                         <div className="flex items-center justify-center lg:justify-start gap-4 mb-6">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h6 className="text-[10px] font-black uppercase tracking-[0.4em] text-aureole-blue">Stability Lifecycle & Technical Support</h6>
+                            <h6 className="font-sans text-base font-black text-aureole-blue">Stability Lifecycle & Technical Support</h6>
                         </div>
 
-                        <h1 className="text-5xl lg:text-8xl font-black font-heading text-aureole-slate uppercase tracking-tighter leading-[0.85] mb-12">
-                            SERVICE & <br/><span className="gt">SUPPORT</span>
+                        <h1 className="text-5xl lg:text-8xl font-black font-heading text-aureole-slate tracking-tighter leading-[0.85] mb-12">
+                            Service & <br/><span className="gt">Support</span>
                         </h1>
 
                         <div className="max-w-4xl g-left bg-white p-12 pl-14 shadow-2xl shadow-slate-200/50">
-                            <h3 className="text-xl lg:text-2xl text-aureole-slate font-black font-heading leading-tight mb-8 uppercase tracking-tight">
+                            <h3 className="text-xl lg:text-2xl text-aureole-slate font-black font-heading leading-tight mb-8 tracking-tight">
                                 Engineering Compliance. <br/>
                                 <span className="gt">Optimizing Reliability.</span>
                             </h3>

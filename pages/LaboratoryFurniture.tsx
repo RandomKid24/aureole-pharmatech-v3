@@ -18,9 +18,9 @@ const LaboratoryFurniture: React.FC = () => {
             <SEO />
             <CategoryHero
                 title="LABORATORY"
-                subtitle={<span className="gt">FURNITURE</span>}
+                subtitle={<span className="gt">Furniture</span>}
                 description={furnitureCategory.description}
-                watermark="FURNITURE"
+                watermark="Furniture"
                 image="/assets/sketches/lab-furniture-sketch.webp"
                 showAccent={false}
             />

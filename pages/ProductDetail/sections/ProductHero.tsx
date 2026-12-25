@@ -136,7 +136,7 @@ const ProductHero: React.FC<ProductHeroProps> = ({ product, decodedName }) => {
                 <div className="flex flex-col items-center text-center gap-4 mb-10 lg:mb-6">
                     <div className="flex items-center gap-4">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h2 className="text-xs font-black font-heading tracking-widest text-aureole-cyan">Product Overview</h2>
+                        <h2 className="font-sans text-base font-black tracking-widest text-aureole-blue">Product Overview</h2>
                     </div>
                     <h1 className="text-4xl lg:text-7xl font-black font-heading text-aureole-slate tracking-tighter leading-none">
                         {decodedName.split(' ').slice(0, -1).join(' ')} <span className="gt">{decodedName.split(' ').slice(-1)}</span>
@@ -171,7 +171,7 @@ const ProductHero: React.FC<ProductHeroProps> = ({ product, decodedName }) => {
                         />
                         {typeSpecs.length > 0 && (
                             <div className="mt-12">
-                                <h3 className="text-center text-xs font-black tracking-widest uppercase text-aureole-cyan mb-8">{types[typeIdx].name} specifications</h3>
+                                <h3 className="text-center text-xs font-black text-aureole-cyan mb-8">{types[typeIdx].name} specifications</h3>
                                 <div key={types[typeIdx].name} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-8" style={{ animation: 'typeIn 550ms cubic-bezier(0.22,1,0.36,1)' }}>
                                     {typeSpecs.map((sp, i) => <SpecItem key={i} spec={sp} align="left" />)}
                                 </div>
@@ -191,7 +191,7 @@ const ProductHero: React.FC<ProductHeroProps> = ({ product, decodedName }) => {
                         {hasDescription && product.description.split(/\n+/).map((para: string, i: number) => (
                             <p key={i} className="text-slate-500 text-sm lg:text-base font-medium leading-relaxed">{para}</p>
                         ))}
-                        <a href="#enquiry" className="inline-flex items-center gap-3 px-8 py-4 btn-g text-[10px] font-black uppercase tracking-widest mt-2">
+                        <a href="#enquiry" className="inline-flex items-center gap-3 px-8 py-4 btn-g text-[10px] font-black mt-2">
                             Request a quote
                         </a>
                     </div>

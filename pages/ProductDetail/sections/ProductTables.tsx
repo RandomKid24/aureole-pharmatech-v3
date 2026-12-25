@@ -46,7 +46,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                     <div className="container mx-auto px-6 lg:px-24">
                         <div className="flex items-center gap-3 mb-5">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">{product.featureTable.heading}</h3>
+                            <h3 className="font-sans text-base font-black text-aureole-blue">{product.featureTable.heading}</h3>
                         </div>
                         <HighlightFrame className="border border-slate-200 shadow-sm max-w-3xl">
                             <table className="w-full text-left">
@@ -70,7 +70,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                     <div className="container mx-auto px-6 lg:px-24">
                         <div className="flex items-center gap-3 mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Models & Dimensions</h3>
+                            <h3 className="font-sans text-base font-black text-aureole-blue">Models & Dimensions</h3>
                         </div>
 
                         <HighlightFrame className="border border-slate-200 shadow-md g-top">
@@ -125,7 +125,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                     <div className="container mx-auto px-6 lg:px-24">
                         <div className="flex items-center gap-3 mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Technical Specifications & Models</h3>
+                            <h3 className="font-sans text-base font-black text-aureole-blue">Technical Specifications & Models</h3>
                         </div>
 
                         <HighlightFrame className="border border-slate-200 shadow-md g-top">
@@ -182,7 +182,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                     <div className="container mx-auto px-3 lg:px-10">
                         <div className="flex items-center gap-3 mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Technical Specifications & Models</h3>
+                            <h3 className="font-sans text-base font-black text-aureole-blue">Technical Specifications & Models</h3>
                         </div>
 
                         <HighlightFrame className="border border-slate-200 shadow-md g-top">
@@ -246,7 +246,7 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
 
                         {product.complexTable.remark && (
                             <div className="mt-8 g-left py-7 px-8 bg-slate-50 border border-slate-100">
-                                <p className="text-[11px] font-bold tracking-widest text-aureole-cyan mb-4">NOTES</p>
+                                <p className="text-[11px] font-bold text-aureole-cyan mb-4">NOTES</p>
                                 <ul className="space-y-3">
                                     {product.complexTable.remark.split('\n').map((line, i) => (
                                         <li key={i} className={`flex gap-3 leading-relaxed text-aureole-slate ${line.includes('Customised sizes:') ? 'text-base font-black' : 'text-[14px]'}`}>
@@ -269,11 +269,11 @@ const ProductTables: React.FC<ProductTablesProps> = ({ product, productName }) =
                     <div className="container mx-auto px-6 lg:px-24">
                         <div className="flex items-center gap-3 mb-8">
                             <span className="slant-mark" aria-hidden="true"></span>
-                            <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">Sizes</h3>
+                            <h3 className="font-sans text-base font-black text-aureole-blue">Sizes</h3>
                         </div>
                         <div className="g-left bg-slate-50 border border-slate-200 p-8 lg:p-10">
                             <p className="max-w-3xl text-xl lg:text-3xl font-black font-heading leading-snug tracking-tight text-aureole-slate">{product.sizeNote}</p>
-                            <a href="#enquiry" onClick={(e) => { e.preventDefault(); document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="btn-g group mt-6 inline-flex items-center justify-center gap-3 px-8 py-4 text-[10px] font-black uppercase tracking-widest transition duration-200 motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aureole-blue">
+                            <a href="#enquiry" onClick={(e) => { e.preventDefault(); document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="btn-g group mt-6 inline-flex items-center justify-center gap-3 px-8 py-4 text-[10px] font-black transition duration-200 motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-aureole-blue">
                                 Enquire now
                                 <ArrowRight size={14} aria-hidden="true" className="transition-transform duration-200 motion-safe:group-hover:translate-x-1.5 motion-safe:group-focus-visible:translate-x-1.5" />
                             </a>

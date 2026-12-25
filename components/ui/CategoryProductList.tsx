@@ -39,7 +39,7 @@ const MODEL_LIST_CSS = `
 .ml-name { transition: color .25s, transform .3s cubic-bezier(.2,.7,.2,1); }
 .ml-row:hover .ml-name, .ml-row:focus-visible .ml-name { color: #0079ac; transform: translateX(3px); }
 .ml-go { display: flex; align-items: center; gap: 8px; color: #cbd5e1; transition: color .25s; }
-.ml-view { font: 800 11px/1 Manrope, sans-serif; letter-spacing: .16em; text-transform: uppercase; opacity: 0; transform: translateX(-6px); transition: opacity .25s, transform .3s cubic-bezier(.2,.7,.2,1); }
+.ml-view { font: 800 11px/1 Manrope, sans-serif; text-transform: ; opacity: 0; transform: translateX(-6px); transition: opacity .25s, transform .3s cubic-bezier(.2,.7,.2,1); }
 .ml-go svg { transition: transform .3s cubic-bezier(.2,.7,.2,1); }
 .ml-row:hover .ml-go, .ml-row:focus-visible .ml-go { color: #0079ac; }
 .ml-row:hover .ml-view, .ml-row:focus-visible .ml-view { opacity: 1; transform: none; }
@@ -87,7 +87,7 @@ const CategoryProductList: React.FC<CategoryProductListProps> = ({ subTypes }) =
                                 <h3 className="text-2xl lg:text-3xl font-bold text-[#001529] tracking-tight">
                                     {sub.name}
                                 </h3>
-                                <span className="text-slate-400 text-xs font-black uppercase tracking-widest">{sub.products.length} Units</span>
+                                <span className="text-slate-400 text-xs font-black">{sub.products.length} Units</span>
                             </div>
 
                                 <ModelGrid>

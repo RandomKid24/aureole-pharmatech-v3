@@ -49,7 +49,7 @@ const ExecutiveHierarchy: React.FC = () => {
 
             <div className="container mx-auto px-4 sm:px-8 lg:px-16 relative z-10">
                 <SectionHeading
-                    label="STRATEGIC HIERARCHY"
+                    label="Strategic hierarchy"
                     title="EXECUTIVE"
                     accentTitle="ARCHITECTURE"
                     description="A tiered leadership structure driving global vision through specialized functional expertise."
@@ -84,11 +84,11 @@ const ExecutiveHierarchy: React.FC = () => {
                                     </div>
                                     <div className="w-2/3 flex flex-col pt-6">
                                         <div className="flex items-center gap-3 mb-6">
-                                            <span className="text-[10px] font-black text-aureole-cyan uppercase tracking-[0.4em]">EXECUTIVE LEADERSHIP</span>
+                                            <span className="text-[10px] font-black text-aureole-cyan">Executive leadership</span>
                                             <div className="h-px flex-grow bg-slate-100"></div>
                                         </div>
-                                        <h4 className="text-5xl font-[950] text-[#001529] uppercase tracking-tighter leading-none mb-4">{member.name}</h4>
-                                        <p className="text-sm font-medium text-slate-400 uppercase tracking-widest leading-relaxed">{member.role}</p>
+                                        <h4 className="text-5xl font-[950] text-[#001529] tracking-tighter leading-none mb-4">{member.name}</h4>
+                                        <p className="text-sm font-medium text-slate-400 leading-relaxed">{member.role}</p>
                                     </div>
                                 </div>
                             ))}
@@ -108,8 +108,8 @@ const ExecutiveHierarchy: React.FC = () => {
                                                     className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700"
                                                 />
                                             </div>
-                                            <h4 className="text-2xl font-[950] text-[#001529] uppercase tracking-tighter leading-none mb-3">{member.name}</h4>
-                                            <p className="text-[10px] font-black text-aureole-cyan uppercase tracking-widest mb-6 leading-tight min-h-[40px] opacity-80">{member.role}</p>
+                                            <h4 className="text-2xl font-[950] text-[#001529] tracking-tighter leading-none mb-3">{member.name}</h4>
+                                            <p className="text-[10px] font-black text-aureole-cyan mb-6 leading-tight min-h-[40px] opacity-80">{member.role}</p>
                                         </div>
                                         <div className="flex border-t border-slate-100 bg-white">
                                             <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="flex-1 py-5 flex items-center justify-center border-r border-slate-100 hover:bg-aureole-blue hover:text-white transition-all text-[#001529] group/link">

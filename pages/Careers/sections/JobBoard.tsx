@@ -174,7 +174,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                     )}
 
                     {/* Table Header */}
-                    <div className="hidden lg:grid grid-cols-12 gap-6 bg-gradient-to-r from-aureole-primary to-aureole-deep p-6 text-[10px] font-black uppercase tracking-[0.3em] text-white">
+                    <div className="hidden lg:grid grid-cols-12 gap-6 bg-gradient-to-r from-aureole-primary to-aureole-deep p-6 text-[10px] font-black text-white">
                         <div className="col-span-2">Job Code</div>
                         <div className="col-span-4">Position / Department</div>
                         <div className="col-span-2 text-center">Experience</div>
@@ -197,34 +197,34 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                     className="grid lg:grid-cols-12 gap-6 p-6 lg:p-8 items-center cursor-pointer select-none relative z-10"
                                 >
                                     <div className="col-span-12 lg:col-span-2">
-                                        <span className="text-[10px] font-black bg-slate-100 text-[#001529] px-3 py-1 uppercase tracking-widest border border-slate-200 transition-colors group-hover:bg-[#001529] group-hover:text-white group-hover:border-[#001529]">{job.code}</span>
+                                        <span className="text-[10px] font-black bg-slate-100 text-[#001529] px-3 py-1 border border-slate-200 transition-colors group-hover:bg-[#001529] group-hover:text-white group-hover:border-[#001529]">{job.code}</span>
                                     </div>
                                     <div className="col-span-12 lg:col-span-4">
-                                        <h3 className="text-xl lg:text-2xl font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-none group-hover:text-aureole-blue transition-all duration-300 transform group-hover:translate-x-1">
+                                        <h3 className="text-xl lg:text-2xl font-[950] font-heading text-[#001529] tracking-tighter leading-none group-hover:text-aureole-blue transition-all duration-300 transform group-hover:translate-x-1">
                                             {job.department}
                                         </h3>
                                     </div>
                                     <div className="hidden lg:block lg:col-span-2 text-center">
-                                        <span className="text-[12px] font-black text-slate-500 uppercase tracking-tight">{job.experience}</span>
+                                        <span className="text-[12px] font-black text-slate-500 tracking-tight">{job.experience}</span>
                                     </div>
                                     <div className="hidden lg:block lg:col-span-1 text-center">
-                                        <span className="text-[12px] font-black text-slate-500 uppercase tracking-tight">{job.level}</span>
+                                        <span className="text-[12px] font-black text-slate-500 tracking-tight">{job.level}</span>
                                     </div>
                                     <div className="hidden lg:block lg:col-span-1 text-center">
-                                        <span className="text-[12px] font-black text-[#001529] uppercase tracking-tight">{job.vacancies}</span>
+                                        <span className="text-[12px] font-black text-[#001529] tracking-tight">{job.vacancies}</span>
                                     </div>
                                     <div className="col-span-12 lg:col-span-2 flex justify-between lg:justify-end items-center lg:gap-6">
                                         <div className="lg:hidden flex gap-4">
                                             <div className="flex flex-col">
-                                                <span className="text-[8px] font-black text-slate-400 uppercase">Exp.</span>
+                                                <span className="text-[8px] font-black text-slate-400">Exp.</span>
                                                 <span className="text-[10px] font-black text-slate-600">{job.experience}</span>
                                             </div>
                                             <div className="flex flex-col">
-                                                <span className="text-[8px] font-black text-slate-400 uppercase">Level</span>
+                                                <span className="text-[8px] font-black text-slate-400">Level</span>
                                                 <span className="text-[10px] font-black text-slate-600">{job.level}</span>
                                             </div>
                                         </div>
-                                        <div className="flex items-center gap-4 text-aureole-blue font-black text-[10px] uppercase tracking-[0.2em] transition-all duration-300">
+                                        <div className="flex items-center gap-4 text-aureole-blue font-black text-[10px] transition-all duration-300">
                                             <span className="opacity-70 group-hover:opacity-100">
                                                 {expandedJob === job.code ? 'Close' : 'Read more'}
                                             </span>
@@ -244,7 +244,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                         <div className="w-10 h-10 rounded-xl bg-aureole-cyan/10 flex items-center justify-center text-aureole-cyan">
                                                             <Zap size={18} />
                                                         </div>
-                                                        <h4 className="text-[12px] font-black text-[#001529] uppercase tracking-[0.3em]">Job Description</h4>
+                                                        <h4 className="text-[12px] font-black text-[#001529]">Job Description</h4>
                                                     </div>
                                                     {job.descriptionHtml && (
                                                         <div
@@ -264,7 +264,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                     )}
                                                     {job.requirementsHtml && (
                                                         <div className="space-y-3">
-                                                            <h5 className="text-[11px] font-black text-[#001529] uppercase tracking-[0.25em]">Requirements</h5>
+                                                            <h5 className="text-[11px] font-black text-[#001529]">Requirements</h5>
                                                             <div
                                                                 className={richTextClassName}
                                                                 dangerouslySetInnerHTML={{ __html: job.requirementsHtml }}
@@ -278,7 +278,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                         <div className="w-10 h-10 rounded-xl bg-aureole-blue/10 flex items-center justify-center text-aureole-blue">
                                                             <Target size={18} />
                                                         </div>
-                                                        <h4 className="text-[12px] font-black text-[#001529] uppercase tracking-[0.3em]">Skills Required</h4>
+                                                        <h4 className="text-[12px] font-black text-[#001529]">Skills Required</h4>
                                                     </div>
                                                     {job.skills.length > 0 && (
                                                         <ul className="flex flex-wrap gap-2">
@@ -294,7 +294,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                     )}
                                                     {job.responsibilitiesHtml && (
                                                         <div className="space-y-3">
-                                                            <h5 className="text-[11px] font-black text-[#001529] uppercase tracking-[0.25em]">Responsibilities</h5>
+                                                            <h5 className="text-[11px] font-black text-[#001529]">Responsibilities</h5>
                                                             <div
                                                                 className={richTextClassName}
                                                                 dangerouslySetInnerHTML={{ __html: job.responsibilitiesHtml }}
@@ -303,7 +303,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                     )}
                                                     {job.benefitsHtml && (
                                                         <div className="space-y-3">
-                                                            <h5 className="text-[11px] font-black text-[#001529] uppercase tracking-[0.25em]">Benefits</h5>
+                                                            <h5 className="text-[11px] font-black text-[#001529]">Benefits</h5>
                                                             <div
                                                                 className={richTextClassName}
                                                                 dangerouslySetInnerHTML={{ __html: job.benefitsHtml }}
@@ -316,7 +316,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                             </div>
 
                                             <div className={`mt-12 transition-all duration-700 delay-300 ${expandedJob === job.code ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
-                                                <h4 className="text-[12px] font-black text-[#001529] uppercase tracking-[0.3em] mb-6">Apply For This Role</h4>
+                                                <h4 className="text-[12px] font-black text-[#001529] mb-6">Apply For This Role</h4>
                                                 <form onSubmit={(event) => handleApply(event, job.id)} className="grid lg:grid-cols-3 gap-4">
                                                     <input type="hidden" name="education_count" value={getRowCount(educationRows, job.id)} />
                                                     <input type="hidden" name="certification_count" value={getRowCount(certificationRows, job.id)} />
@@ -338,7 +338,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                     <textarea name="education" placeholder="Education" className="border border-slate-200 px-4 py-3 text-sm lg:col-span-3 min-h-24" />
                                                     <textarea name="certifications" placeholder="Certifications" className="border border-slate-200 px-4 py-3 text-sm lg:col-span-3 min-h-24" />
                                                     <div className="lg:col-span-3 flex items-center justify-between">
-                                                        <label className="text-xs font-black text-slate-500 uppercase tracking-wider">Education Entries</label>
+                                                        <label className="text-xs font-black text-slate-500">Education Entries</label>
                                                         <div className="flex gap-2">
                                                             <button type="button" onClick={() => addEducationRow(job.id)} className="inline-flex items-center gap-1 px-3 py-2 border border-slate-300 text-xs font-bold">
                                                                 <Plus size={14} /> Add
@@ -358,7 +358,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                         </div>
                                                     ))}
                                                     <div className="lg:col-span-3 flex items-center justify-between">
-                                                        <label className="text-xs font-black text-slate-500 uppercase tracking-wider">Certification Entries</label>
+                                                        <label className="text-xs font-black text-slate-500">Certification Entries</label>
                                                         <div className="flex gap-2">
                                                             <button type="button" onClick={() => addCertificationRow(job.id)} className="inline-flex items-center gap-1 px-3 py-2 border border-slate-300 text-xs font-bold">
                                                                 <Plus size={14} /> Add
@@ -377,11 +377,11 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                     ))}
                                                     <textarea name="cover_letter" placeholder="Cover Letter" className="border border-slate-200 px-4 py-3 text-sm lg:col-span-3 min-h-32" />
                                                     <div className="lg:col-span-3 flex flex-col gap-2">
-                                                        <label className="text-xs font-black text-slate-500 uppercase tracking-wider">Resume</label>
+                                                        <label className="text-xs font-black text-slate-500">Resume</label>
                                                         <div className="flex flex-col sm:flex-row sm:items-center gap-3">
                                                             <label
                                                                 htmlFor={`resume-${job.id}`}
-                                                                className="inline-flex items-center justify-center px-4 py-2.5 btn-g text-white text-xs font-black uppercase tracking-[0.16em] cursor-pointer transition-all hover:-translate-y-0.5"
+                                                                className="inline-flex items-center justify-center px-4 py-2.5 btn-g text-white text-xs font-black cursor-pointer transition-all hover:-translate-y-0.5"
                                                             >
                                                                 Upload Resume
                                                             </label>
@@ -407,7 +407,7 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                                                         <button
                                                             type="submit"
                                                             disabled={submittingFor === job.id}
-                                                            className="px-6 py-3 btn-g text-white text-xs font-black uppercase tracking-[0.2em] disabled:opacity-60"
+                                                            className="px-6 py-3 btn-g text-white text-xs font-black disabled:opacity-60"
                                                         >
                                                             {submittingFor === job.id ? 'Submitting...' : 'Submit Application'}
                                                         </button>
@@ -432,18 +432,18 @@ const JobBoard: React.FC<JobBoardProps> = ({ listings, onApply, isLoading = fals
                         <div className="absolute top-0 right-0 w-64 h-64 bg-aureole-blue/5 rounded-full -translate-y-1/3 translate-x-1/3 blur-3xl"></div>
                         <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
                             <div>
-                                <h3 className="text-2xl font-[950] text-[#001529] uppercase tracking-tighter mb-4">How to <span className="gt">Apply</span></h3>
+                                <h3 className="text-2xl font-[950] text-[#001529] tracking-tighter mb-4">How to <span className="gt">Apply</span></h3>
                                 <p className="text-slate-500 text-sm max-w-xl leading-relaxed">
                                     Interested candidates can reach out to us directly through the following channels. Please mention the Job Code in your application.
                                 </p>
                             </div>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4 w-full lg:w-auto">
                                 <div className="flex flex-col gap-1">
-                                    <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Email</span>
+                                    <span className="text-[10px] font-black text-slate-400">Email</span>
                                     <a href="mailto:careers@aureolepharmatech.com" className="text-sm font-bold text-aureole-blue hover:text-[#001529] transition-colors">careers@aureolepharmatech.com</a>
                                 </div>
                                 <div className="flex flex-col gap-1">
-                                    <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest">HR Contact</span>
+                                    <span className="text-[10px] font-black text-slate-400">HR Contact</span>
                                     <a href="tel:+918600522230" className="text-sm font-bold text-aureole-blue hover:text-[#001529] transition-colors bg-trasnparent">+91 86005 22230</a>
                                 </div>
                             </div>

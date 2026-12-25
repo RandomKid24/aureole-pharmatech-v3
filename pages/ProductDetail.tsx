@@ -15,7 +15,6 @@ import ProductEnquiry from './ProductDetail/sections/ProductEnquiry';
 import InfrasArchitecture from '../components/sections/InfrasArchitecture';
 import ServiceCentersGrid from '../components/sections/ServiceCentersGrid';
 import RelatedProducts from '../components/sections/RelatedProducts';
-import ProductSectionNav from '../components/ui/ProductSectionNav';
 import CustomSizeStrip from '../components/sections/CustomSizeStrip';
 import ChamberAnatomy from '../components/sections/ChamberAnatomy';
 
@@ -41,8 +40,8 @@ const ProductDetail: React.FC = () => {
             <div className="pt-40 min-h-screen bg-transparent container mx-auto px-6 lg:px-24">
                 <SEO title="Product not found | Aureole Pharma Tech" description="This product page could not be found." noindex />
                 <div className="max-w-4xl mx-auto text-center">
-                    <h1 className="text-4xl font-[950] text-[#001529] uppercase tracking-tighter mb-8">Specification Pending.</h1>
-                    <Link to="/products" className="inline-flex items-center gap-4 px-10 py-5 btn-g text-white text-[10px] font-black uppercase tracking-widest transition-all">
+                    <h1 className="text-4xl font-[950] text-[#001529] tracking-tighter mb-8">Specification Pending.</h1>
+                    <Link to="/products" className="inline-flex items-center gap-4 px-10 py-5 btn-g text-white text-[10px] font-black transition-all">
                         <ArrowLeft size={16} /> Back to Catalog
                     </Link>
                 </div>
@@ -85,7 +84,6 @@ const ProductDetail: React.FC = () => {
                     jsonLd={[productLd(decodedName, seoData?.description || product.description, `${SITE_URL}/products/${productName}/`, product.images || (product.image ? [product.image] : []))]}
             />
             <ProductHero product={product} decodedName={decodedName} />
-            <ProductSectionNav />
             <TechnicalDashboard product={product} decodedName={decodedName} />
             {showInfras && <InfrasArchitecture />}
             {decodedName === "Walk In Humidity Chamber" && <ChamberAnatomy variant="humidity" />}

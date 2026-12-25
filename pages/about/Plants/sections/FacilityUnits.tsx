@@ -60,10 +60,10 @@ const FacilityUnits: React.FC<FacilityUnitsProps> = ({ onImageClick }) => {
                             {/* Content Column */}
                             <div className="w-full lg:w-1/2">
                                 <div className="flex items-center gap-4 mb-6 justify-center lg:justify-start">
-                                    <span className="text-[10px] font-black text-aureole-blue uppercase tracking-[0.3em]">{facility.unit}</span>
+                                    <span className="text-[10px] font-black text-aureole-blue">{facility.unit}</span>
                                     <span className="slant-mark" aria-hidden="true"></span>
                                 </div>
-                                <h3 className="text-4xl lg:text-5xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter leading-tight mb-8">
+                                <h3 className="text-4xl lg:text-5xl font-[950] font-heading text-aureole-slate tracking-tighter leading-tight mb-8">
                                     {facility.title}
                                 </h3>
                                 <div className="flex items-center gap-3 text-slate-400 mb-8 pb-6 border-b border-slate-50 justify-center lg:justify-start">

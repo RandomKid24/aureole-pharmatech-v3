@@ -17,7 +17,7 @@ const TableTopInstruments: React.FC = () => {
         <div className="pt-24 min-h-screen bg-transparent">
             <SEO />
             <CategoryHero
-                title="TABLE TOP"
+                title="Table top"
                 subtitle={<span className="gt">Instruments</span>}
                 watermark="INSTRUMENTS"
                 image="/assets/sketches/table-top-sketch.webp"

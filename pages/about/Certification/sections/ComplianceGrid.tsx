@@ -36,8 +36,8 @@ const ComplianceGrid: React.FC = () => {
                     <div className="g-top bg-white p-6 sm:p-10 lg:p-14 relative overflow-hidden group border-b lg:border-b-0 lg:border-r border-slate-100">
                         <div className="flex flex-col 2xl:flex-row justify-between items-start gap-6 2xl:gap-0 mb-8 sm:mb-10">
                             <div>
-                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading tracking-[0.3em] text-aureole-cyan mb-2 uppercase min-h-0 sm:min-h-[34px]">TECHNICAL COMPLIANCE</h3>
-                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter">CE CERTIFICATION</h2>
+                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading text-aureole-cyan mb-2 min-h-0 sm:min-h-[34px]">Technical compliance</h3>
+                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate tracking-tighter">CE CERTIFICATION</h2>
                             </div>
                             <div className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 flex items-center justify-center">
                                 <img
@@ -50,12 +50,12 @@ const ComplianceGrid: React.FC = () => {
 
                         <div className="space-y-6 mb-12 relative z-10">
                             <div className="g-left p-5 pl-7 bg-slate-50 flex items-center gap-6">
-                                <span className="text-[9px] font-black text-slate-400 tracking-widest min-w-max">Directive</span>
-                                <p className="text-sm font-black text-aureole-slate uppercase tracking-tighter">2007/47/EC (MDR)</p>
+                                <span className="text-[9px] font-black text-slate-400 min-w-max">Directive</span>
+                                <p className="text-sm font-black text-aureole-slate tracking-tighter">2007/47/EC (MDR)</p>
                             </div>
                         </div>
 
-                        <a href={ceDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-cyan text-[10px] font-black tracking-widest hover:text-aureole-blue transition-all group/link whitespace-nowrap">
+                        <a href={ceDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-cyan text-[10px] font-black hover:text-aureole-blue transition-all group/link whitespace-nowrap">
                             <Download size={14} className="group-hover/link:-translate-y-1 transition-transform" /> Download CE Documentation
                         </a>
                     </div>
@@ -64,8 +64,8 @@ const ComplianceGrid: React.FC = () => {
                     <div className="g-top bg-white p-6 sm:p-10 lg:p-14 relative overflow-hidden group border-b lg:border-b-0 lg:border-r border-slate-100">
                         <div className="flex flex-col 2xl:flex-row justify-between items-start gap-6 2xl:gap-0 mb-8 sm:mb-10">
                             <div>
-                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading tracking-[0.3em] text-aureole-blue mb-2 uppercase min-h-0 sm:min-h-[34px]">QUALITY SYSTEM</h3>
-                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter">ISO 9001:2015</h2>
+                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading text-aureole-blue mb-2 min-h-0 sm:min-h-[34px]">Quality system</h3>
+                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate tracking-tighter">ISO 9001:2015</h2>
                             </div>
                             <div className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 flex items-center justify-center">
                                 <img
@@ -78,12 +78,12 @@ const ComplianceGrid: React.FC = () => {
 
                         <div className="space-y-6 mb-12 relative z-10">
                             <div className="g-left p-5 pl-7 bg-slate-50 flex items-center gap-6">
-                                <span className="text-[9px] font-black text-slate-400 tracking-widest min-w-max">Registration No.</span>
-                                <p className="text-sm font-black text-aureole-slate uppercase tracking-tighter">{isoDetails.id}</p>
+                                <span className="text-[9px] font-black text-slate-400 min-w-max">Registration No.</span>
+                                <p className="text-sm font-black text-aureole-slate tracking-tighter">{isoDetails.id}</p>
                             </div>
                         </div>
 
-                        <a href={isoDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-blue text-[10px] font-black tracking-widest hover:text-aureole-cyan transition-all group/link whitespace-nowrap">
+                        <a href={isoDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-blue text-[10px] font-black hover:text-aureole-cyan transition-all group/link whitespace-nowrap">
                             <ScrollText size={14} className="group-hover/link:rotate-12 transition-transform" /> View ISO Registration
                         </a>
                     </div>
@@ -92,8 +92,8 @@ const ComplianceGrid: React.FC = () => {
                     <div className="g-top bg-white p-6 sm:p-10 lg:p-14 relative overflow-hidden group">
                         <div className="flex flex-col 2xl:flex-row justify-between items-start gap-6 2xl:gap-0 mb-8 sm:mb-10">
                             <div>
-                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading tracking-[0.3em] text-aureole-blue mb-2 uppercase min-h-0 sm:min-h-[34px]">SUSTAINABLE MANUFACTURING</h3>
-                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter">ZED GOLD</h2>
+                                <h3 className="text-[10px] sm:text-[11px] font-black font-heading text-aureole-blue mb-2 min-h-0 sm:min-h-[34px]">Sustainable manufacturing</h3>
+                                <h2 className="text-2xl sm:text-3xl font-[950] font-heading text-aureole-slate tracking-tighter">ZED GOLD</h2>
                             </div>
                             <div className="w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0 flex items-center justify-center">
                                 <img
@@ -106,12 +106,12 @@ const ComplianceGrid: React.FC = () => {
 
                         <div className="space-y-6 mb-12 relative z-10">
                             <div className="g-left p-5 pl-7 bg-slate-50 flex items-center gap-6">
-                                <span className="text-[9px] font-black text-slate-400 tracking-widest min-w-max">Certificate No.</span>
-                                <p className="text-sm font-black text-aureole-slate uppercase tracking-tighter">{zedDetails.certNo}</p>
+                                <span className="text-[9px] font-black text-slate-400 min-w-max">Certificate No.</span>
+                                <p className="text-sm font-black text-aureole-slate tracking-tighter">{zedDetails.certNo}</p>
                             </div>
                         </div>
 
-                        <a href={zedDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-blue text-[10px] font-black tracking-widest hover:text-aureole-cyan transition-all group/link whitespace-nowrap">
+                        <a href={zedDetails.file} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-aureole-blue text-[10px] font-black hover:text-aureole-cyan transition-all group/link whitespace-nowrap">
                             <Download size={14} className="group-hover/link:-translate-y-1 transition-transform" /> View ZED Gold Certificate
                         </a>
                     </div>

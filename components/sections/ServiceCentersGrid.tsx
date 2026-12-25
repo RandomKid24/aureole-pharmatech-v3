@@ -19,8 +19,8 @@ const ServiceCentersGrid: React.FC<ServiceCentersGridProps> = ({ productName }) 
         <section className="py-20 bg-transparent border-t border-slate-200/50">
             <div className="container mx-auto px-6 lg:px-24">
                 <div className="mb-12">
-                    <p className="text-[10px] font-black uppercase tracking-[0.2em] text-aureole-blue mb-4">Regional Presence</p>
-                    <h2 className="text-4xl lg:text-5xl font-[950] text-aureole-slate uppercase tracking-tighter mb-4">
+                    <p className="text-[10px] font-black text-aureole-blue mb-4">Regional Presence</p>
+                    <h2 className="text-4xl lg:text-5xl font-[950] text-aureole-slate tracking-tighter mb-4">
                         Service <span className="text-aureole-blue">Centers</span>
                     </h2>
                     <p className="text-slate-500 max-w-2xl text-sm lg:text-base font-medium leading-relaxed">
@@ -35,7 +35,7 @@ const ServiceCentersGrid: React.FC<ServiceCentersGridProps> = ({ productName }) 
                             to={`/${productInfo.slugPart}-manufacturers-and-suppliers-in-${city.toLowerCase()}`}
                             className="group flex items-center justify-between border-b border-slate-100/50 pb-2 transition-all duration-300 hover:border-aureole-blue"
                         >
-                            <span className="text-[10px] font-black uppercase tracking-wider text-aureole-slate group-hover:text-aureole-blue transition-colors">
+                            <span className="text-[10px] font-black text-aureole-slate group-hover:text-aureole-blue transition-colors">
                                 {city}
                             </span>
                             <div className="w-1 h-1 rounded-full bg-slate-200 group-hover:bg-aureole-blue transition-all duration-300" />

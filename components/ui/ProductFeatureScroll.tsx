@@ -51,7 +51,7 @@ const ProductFeatureScroll: React.FC<Props> = ({ product }) => {
                         <div className="lg:sticky lg:top-28">
                             <div className="flex items-center gap-3 mb-2">
                                 <span className="slant-mark" aria-hidden="true"></span>
-                                <h3 className="text-xs font-black tracking-widest text-aureole-cyan uppercase">{g.kind === 'optional' ? 'On request' : 'Included'}</h3>
+                                <h3 className="font-sans text-base font-black text-aureole-blue">{g.kind === 'optional' ? 'On request' : 'Included'}</h3>
                             </div>
                             <h2 className="text-2xl lg:text-3xl font-black font-heading tracking-tight text-aureole-slate leading-tight">{g.label}</h2>
                             <p className="mt-2 text-xs font-bold tracking-wider text-slate-400">{String(g.items.length).padStart(2, '0')} items</p>

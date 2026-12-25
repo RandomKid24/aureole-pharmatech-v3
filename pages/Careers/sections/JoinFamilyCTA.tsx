@@ -10,13 +10,13 @@ const JoinFamilyCTA: React.FC = () => {
             </div>
 
             <div className="relative z-10 max-w-3xl">
-                <h3 className="text-4xl lg:text-6xl font-[950] font-heading text-[#001529] uppercase tracking-tighter mb-6 leading-none">
-                    JOIN THE <span className="gt">FAMILY.</span>
+                <h3 className="text-4xl lg:text-6xl font-[950] font-heading text-[#001529] tracking-tighter mb-6 leading-none">
+                    Join the <span className="gt">family.</span>
                 </h3>
                 <p className="text-slate-500 text-lg lg:text-2xl font-medium leading-relaxed">
                     Join our team of experts. Send your resumes to <span className="text-aureole-cyan font-bold">hr@aureolepharmatech.com</span>.
                     <br className="hidden lg:block" />
-                    Please mention the <span className="text-[#001529] font-black uppercase">JOB CODE</span> in the subject line for processing.
+                    Please mention the <span className="text-[#001529] font-black">job code</span> in the subject line for processing.
                 </p>
             </div>
         </div>

@@ -15,10 +15,10 @@ const PlantGallery: React.FC<PlantGalleryProps> = ({ onImageClick, images }) => 
                     <div>
                         <div className="flex items-center gap-4 mb-6 justify-center lg:justify-start">
                             <span className="w-12 h-[2px] bg-aureole-blue"></span>
-                            <h3 className="text-[10px] font-black font-heading uppercase tracking-[0.5em] text-aureole-blue">FACILITY DOCUMENTATION</h3>
+                            <h3 className="text-[10px] font-black font-heading text-aureole-blue">Facility documentation</h3>
                         </div>
-                        <h2 className="text-4xl lg:text-6xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter leading-none">
-                            INFRASTRUCTURE <br /> <span className="text-aureole-cyan uppercase tracking-normal">Gallery.</span>
+                        <h2 className="text-4xl lg:text-6xl font-[950] font-heading text-aureole-slate tracking-tighter leading-none">
+                            INFRASTRUCTURE <br /> <span className="text-aureole-cyan tracking-normal">Gallery.</span>
                         </h2>
                     </div>
                 </div>
@@ -39,7 +39,7 @@ const PlantGallery: React.FC<PlantGalleryProps> = ({ onImageClick, images }) => 
                             />
                             <div className="absolute inset-0 bg-aureole-slate/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
                                 <div className="p-4 border border-white/20 backdrop-blur-sm">
-                                    <span className="text-[10px] font-black text-white uppercase tracking-[0.3em]">VIEW FULLSCREEN</span>
+                                    <span className="text-[10px] font-black text-white">View fullscreen</span>
                                 </div>
                             </div>
                         </div>

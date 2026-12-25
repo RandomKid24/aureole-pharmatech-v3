@@ -82,7 +82,7 @@ const MegaMenu: React.FC<MegaMenuProps> = ({
                                         <div className="flex-shrink-0 text-slate-400 group-hover:text-aureole-blue transition-all duration-300 group-hover:scale-110">
                                             {cat.icon}
                                         </div>
-                                        <span className="text-[10px] font-black uppercase tracking-widest text-aureole-slate group-hover:text-aureole-blue transition-colors">
+                                        <span className="text-[10px] font-black text-aureole-slate group-hover:text-aureole-blue transition-colors">
                                             {cat.title}
                                         </span>
                                     </Link>
@@ -94,7 +94,7 @@ const MegaMenu: React.FC<MegaMenuProps> = ({
                             <Link
                                 to="/products"
                                 onClick={onClose}
-                                className="group flex items-center justify-center gap-2 w-full py-3 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 hover:text-aureole-blue transition-all duration-300"
+                                className="group flex items-center justify-center gap-2 w-full py-3 text-[10px] font-black text-slate-400 hover:text-aureole-blue transition-all duration-300"
                             >
                                 <span>View All</span>
                                 <ArrowRight

@@ -6,7 +6,7 @@ const offerings = [
   {
     id: "maintenance",
     icon: Settings,
-    title: "1. MAINTENANCE & TECHNICAL SUPPORT (AMC / CAMC)",
+    title: "1. Maintenance & technical support (AMC / CAMC)",
     description: "Comprehensive maintenance programs designed to ensure continuous performance and regulatory readiness.",
     items: [
       "Scheduled preventive maintenance",
@@ -21,7 +21,7 @@ const offerings = [
   {
     id: "validation",
     icon: ShieldCheck,
-    title: "2. CALIBRATION, VALIDATION & REQUALIFICATION",
+    title: "2. Calibration, validation & requalification",
     description: "GMP-aligned qualification services for stability chambers and controlled environments.",
     items: [
       "Temperature & humidity calibration (NABL-traceable)",
@@ -34,7 +34,7 @@ const offerings = [
   {
     id: "software",
     icon: Cpu,
-    title: "3. SOFTWARE & DATA INTEGRITY SOLUTIONS",
+    title: "3. Software & data integrity solutions",
     description: "Secure and compliant monitoring systems for regulated facilities.",
     items: [
       "Software support for 21 CFR Part 11 requirements",
@@ -48,7 +48,7 @@ const offerings = [
   {
     id: "modernization",
     icon: RefreshCw,
-    title: "4. SYSTEM UPGRADATION & MODERNIZATION",
+    title: "4. System upgradation & modernization",
     description: "Performance enhancement and technology upgrades for existing chambers.",
     items: [
       "PLC / HMI control system upgrades",
@@ -62,7 +62,7 @@ const offerings = [
   {
     id: "regulatory",
     icon: ClipboardList,
-    title: "5. RELOCATION, DOCUMENTATION & REGULATORY SUPPORT",
+    title: "5. Relocation, documentation & regulatory support",
     description: "End-to-end support to maintain compliance during transitions and audits.",
     items: [
       "Safe dismantling & reinstallation",
@@ -82,10 +82,10 @@ const CoreServices: React.FC = () => {
                 <div className="mb-20">
                     <div className="flex items-center gap-4 mb-6">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h6 className="text-[10px] font-black uppercase tracking-[0.4em] text-aureole-blue">Technical Register</h6>
+                        <h6 className="font-sans text-base font-black text-aureole-blue">Technical Register</h6>
                     </div>
-                    <h2 className="text-4xl lg:text-5xl font-black font-heading tracking-tighter text-aureole-slate uppercase leading-[0.85]">
-                        OUR CORE <span className="gt">SERVICE OFFERINGS</span>
+                    <h2 className="text-4xl lg:text-5xl font-black font-heading tracking-tighter text-aureole-slate leading-[0.85]">
+                        Our core <span className="gt">service offerings</span>
                     </h2>
                 </div>
 
@@ -102,7 +102,7 @@ const CoreServices: React.FC = () => {
                                      <div className="g-ico mb-6 shrink-0">
                                          <offering.icon className="w-5 h-5" />
                                      </div>
-                                     <h3 className="text-base lg:text-lg font-black font-heading text-aureole-slate uppercase leading-tight tracking-tight mb-4 min-h-[5rem] shrink-0">
+                                     <h3 className="text-base lg:text-lg font-black font-heading text-aureole-slate leading-tight tracking-tight mb-4 min-h-[5rem] shrink-0">
                                          {offering.title}
                                      </h3>
                                      <p className="text-xs font-sans font-medium text-slate-500 leading-relaxed shrink-0">

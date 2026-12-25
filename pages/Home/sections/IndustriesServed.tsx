@@ -75,10 +75,10 @@ const IndustriesServed: React.FC = () => {
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-4">
               <span className="slant-mark" aria-hidden="true"></span>
-              <h2 className="text-[11px] font-black uppercase tracking-[0.4em] text-aureole-blue">MARKETS</h2>
+              <h2 className="font-sans text-base font-black text-aureole-blue">Markets</h2>
             </div>
-            <h3 className="text-4xl lg:text-6xl font-[900] text-slate-800 uppercase tracking-tighter leading-none">
-              INDUSTRIES <span className="gt">SERVED.</span>
+            <h3 className="text-4xl lg:text-6xl font-[900] text-slate-800 tracking-tighter leading-none">
+              Industries <span className="gt">SERVED.</span>
             </h3>
           </div>
           <p className="text-slate-500 font-medium text-sm max-w-sm text-right hidden md:block">
@@ -108,7 +108,7 @@ const IndustriesServed: React.FC = () => {
               </div>
 
               <div className="p-6 flex flex-col flex-1 relative">
-                <h3 className="text-xl font-[900] font-heading text-slate-800 uppercase tracking-tight mb-3 group-hover:text-aureole-cyan transition-colors">
+                <h3 className="text-xl font-[900] font-heading text-slate-800 tracking-tight mb-3 group-hover:text-aureole-cyan transition-colors">
                   {sector.name}
                 </h3>
 
@@ -119,7 +119,7 @@ const IndustriesServed: React.FC = () => {
                 <div className="mt-auto space-y-4">
                   <div className="flex flex-wrap gap-2">
                     {sector.capabilities.map((cap, i) => (
-                      <span key={i} className="flex items-center gap-1.5 text-[8px] font-black text-slate-400 bg-slate-50 border border-slate-100 px-2.5 py-1.5 uppercase tracking-wider rounded-sm transition-colors group-hover:text-aureole-blue group-hover:border-aureole-cyan/20">
+                      <span key={i} className="flex items-center gap-1.5 text-[8px] font-black text-slate-400 bg-slate-50 border border-slate-100 px-2.5 py-1.5 rounded-sm transition-colors group-hover:text-aureole-blue group-hover:border-aureole-cyan/20">
                         <span className="opacity-60">{getCapabilityIcon(cap)}</span>
                         {cap}
                       </span>

@@ -49,13 +49,13 @@ const SSAccessoriesGrid: React.FC<SSAccessoriesGridProps> = ({ product }) => {
                                                 (e.target as HTMLImageElement).src = 'https://placehold.co/800x600/f8fafc/001529?text=' + encodeURIComponent(caption);
                                             }}
                                         />
-                                        <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1.5 text-[9px] font-black uppercase tracking-widest text-[#001529] border border-slate-100 shadow-sm z-20">
+                                        <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1.5 text-[9px] font-black text-[#001529] border border-slate-100 shadow-sm z-20">
                                             ITEM 0{idx + 1}
                                         </div>
                                     </div>
 
                                     <div className="space-y-2 px-2">
-                                        <h3 className="text-xl font-[950] text-aureole-slate uppercase tracking-tighter leading-tight">
+                                        <h3 className="text-xl font-[950] text-aureole-slate tracking-tighter leading-tight">
                                             {caption}
                                         </h3>
                                     </div>

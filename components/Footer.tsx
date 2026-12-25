@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
                </div>
 
                <div>
-                  <h4 className="text-xs font-black uppercase tracking-[0.2em] mb-8 text-aureole-accent">Quick Links</h4>
+                  <h4 className="text-xs font-black mb-8 text-aureole-accent">Quick Links</h4>
                   <ul className="space-y-3">
                      {[
                         { name: 'Home', href: '/' },
@@ -84,7 +84,7 @@ const Footer: React.FC = () => {
                </div>
 
                <div>
-                  <h4 className="text-xs font-black uppercase tracking-[0.2em] mb-8 text-aureole-accent">Key Products</h4>
+                  <h4 className="text-xs font-black mb-8 text-aureole-accent">Key Products</h4>
                   <ul className="space-y-3">
                      {[
                         { name: 'Humidity Chamber', href: '/products/humidity-chamber' },
@@ -108,12 +108,12 @@ const Footer: React.FC = () => {
                </div>
 
                <div>
-                  <h4 className="text-xs font-black uppercase tracking-[0.2em] mb-8 text-aureole-accent">Corporate Offices</h4>
+                  <h4 className="text-xs font-black mb-8 text-aureole-accent">Corporate Offices</h4>
                   <div className="space-y-6 relative z-10 text-blue-50/90 font-bold tracking-[0.1em] text-xs leading-relaxed">
                      
                      {/* Thane Head Office */}
                      <div className="space-y-1.5">
-                        <div className="text-[10px] font-black uppercase tracking-widest text-white flex items-center gap-2">
+                        <div className="text-[10px] font-black text-white flex items-center gap-2">
                            <span className="w-1.5 h-1.5 rounded-full bg-aureole-accent"></span> Thane Head Office
                         </div>
                         <div className="flex gap-3">
@@ -131,7 +131,7 @@ const Footer: React.FC = () => {
 
                      {/* Nashik Corporate Office */}
                      <div className="space-y-1.5">
-                        <div className="text-[10px] font-black uppercase tracking-widest text-white flex items-center gap-2">
+                        <div className="text-[10px] font-black text-white flex items-center gap-2">
                            <span className="w-1.5 h-1.5 rounded-full bg-aureole-accent"></span> Nashik Corporate Office
                         </div>
                         <div className="flex gap-3">
@@ -174,14 +174,14 @@ const Footer: React.FC = () => {
 
             {/* Integrated Copyright Section */}
             <div className="border-t border-white/5 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
-               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-blue-100/60 flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2">
+               <div className="text-[10px] font-bold text-blue-100/60 flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2">
                   <span>© {currentYear} <span className="text-white">Aureole Pharmatech Pvt Ltd.</span></span>
                   <span className="hidden md:inline opacity-20">|</span>
                   <span>All Rights Reserved.</span>
                   <span className="hidden md:inline opacity-20">|</span>
                   <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
                   <span className="hidden md:inline opacity-20">|</span>
-                  <button type="button" onClick={resetCookieChoice} className="uppercase tracking-[0.2em] font-bold hover:text-white transition-colors">Cookie settings</button>
+                  <button type="button" onClick={resetCookieChoice} className=" font-bold hover:text-white transition-colors">Cookie settings</button>
                </div>
             </div>
          </div>

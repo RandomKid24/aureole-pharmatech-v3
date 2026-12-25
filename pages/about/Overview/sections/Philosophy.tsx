@@ -15,7 +15,7 @@ const Philosophy: React.FC = () => {
 
             <div className="container mx-auto px-4 sm:px-8 lg:px-16">
                 <SectionHeading
-                    label="CORPORATE PHILOSOPHY"
+                    label="Corporate philosophy"
                     title="Our Core"
                     accentTitle="Ethos"
                     centered
@@ -38,7 +38,7 @@ const Philosophy: React.FC = () => {
                                 </div>
                             </div>
 
-                            <h4 className="text-2xl font-extrabold font-heading text-[#001529] uppercase tracking-tight mb-6">
+                            <h4 className="text-2xl font-extrabold font-heading text-[#001529] tracking-tight mb-6">
                                 {box.title}
                             </h4>
 

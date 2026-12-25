@@ -23,10 +23,10 @@ const LeadershipVision: React.FC = () => {
                             </div>
                         </div>
                         <div className="mt-8">
-                            <h4 className="text-4xl font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-none mb-2">Dr. Kiran Badgujar</h4>
+                            <h4 className="text-4xl font-[950] font-heading text-[#001529] tracking-tighter leading-none mb-2">Dr. Kiran Badgujar</h4>
                             <div className="flex items-center gap-4">
                                 <span className="slant-mark" aria-hidden="true"></span>
-                                <span className="text-[10px] font-black uppercase tracking-[0.4em] text-aureole-cyan">FOUNDER & DIRECTOR</span>
+                                <span className="font-sans text-base font-black text-aureole-blue">Founder & director</span>
                             </div>
                         </div>
                     </div>
@@ -35,9 +35,9 @@ const LeadershipVision: React.FC = () => {
                         <div className="flex flex-col mb-12">
                             <div className="flex items-center gap-4 mb-4">
                                 <span className="slant-mark" aria-hidden="true"></span>
-                                <h2 className="text-[11px] font-black font-heading uppercase tracking-[0.4em] text-slate-400">LEADERSHIP VISION</h2>
+                                <h2 className="font-sans text-base font-black text-aureole-blue">Leadership vision</h2>
                             </div>
-                            <h3 className="text-4xl lg:text-6xl font-[950] font-heading text-[#001529] uppercase tracking-[0.02em] leading-[0.95]">
+                            <h3 className="text-4xl lg:text-6xl font-[950] font-heading text-[#001529] leading-[0.95]">
                                 Directing <span className="gt">Excellence.</span>
                             </h3>
                         </div>
@@ -58,13 +58,13 @@ const LeadershipVision: React.FC = () => {
                             <div className="grid grid-cols-2 gap-4 mt-12">
                                 <div className="bg-white border border-slate-100 p-8 rounded-sm shadow-sm g-top">
                                     <div className="g-ico mb-4"><Award size={22} /></div>
-                                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-900">India 500 CEO</p>
-                                    <p className="text-[8px] font-black uppercase tracking-widest text-slate-500">Recognition 2022</p>
+                                    <p className="text-[10px] font-black text-slate-900">India 500 CEO</p>
+                                    <p className="text-[8px] font-black text-slate-500">Recognition 2022</p>
                                 </div>
                                 <div className="bg-white border border-slate-100 p-8 rounded-sm shadow-sm g-top">
                                     <div className="g-ico mb-4"><Award size={22} /></div>
-                                    <p className="text-[10px] font-black uppercase tracking-widest text-slate-900">Maharashtra Udyojakta</p>
-                                    <p className="text-[8px] font-black uppercase tracking-widest text-slate-500">Impact Award 2025</p>
+                                    <p className="text-[10px] font-black text-slate-900">Maharashtra Udyojakta</p>
+                                    <p className="text-[8px] font-black text-slate-500">Impact Award 2025</p>
                                 </div>
                             </div>
                         </div>

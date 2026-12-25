@@ -4,27 +4,27 @@ import React from 'react';
 const SoftwareFaq: React.FC = () => {
     const FAQ_DATA = [
         {
-            question: "WHAT TYPES OF SOFTWARE SOLUTIONS DOES AUREOLE PHARMATECH OFFER?",
+            question: "What types of software solutions does Aureole PharmaTech offer?",
             answer: "Aureole PharmaTech offers monitoring, control, data logging, and compliance-focused software solutions for pharmaceutical, laboratory, and research equipment."
         },
         {
-            question: "IS AUREOLE PHARMATECH SOFTWARE COMPLIANT WITH REGULATORY STANDARDS?",
+            question: "Is Aureole PharmaTech software compliant with regulatory standards?",
             answer: "Yes. The software is designed to support regulatory compliance, including data integrity, audit trails, secure access, and traceable records."
         },
         {
-            question: "CAN THE SOFTWARE BE INTEGRATED WITH EXISTING EQUIPMENT?",
+            question: "Can the software be integrated with existing equipment?",
             answer: "Yes. Aureole PharmaTech software is designed for seamless integration with its equipment and can be adapted to existing systems where applicable."
         },
         {
-            question: "DOES THE SOFTWARE SUPPORT ALARMS AND ALERTS?",
+            question: "Does the software support alarms and alerts?",
             answer: "Yes. Real-time alarms, notifications, and alerts are provided to ensure quick response to deviations or system events."
         },
         {
-            question: "IS TECHNICAL SUPPORT AVAILABLE FOR THE SOFTWARE?",
+            question: "Is technical support available for the software?",
             answer: "Yes. Aureole PharmaTech offers ongoing technical support, maintenance assistance, and software updates."
         },
         {
-            question: "CAN REPORTS BE GENERATED FOR AUDITS AND DOCUMENTATION?",
+            question: "Can reports be generated for audits and documentation?",
             answer: "Yes. The software provides automated reports, graphical data trends, and exportable formats suitable for audits and compliance documentation."
         }
     ];
@@ -35,10 +35,10 @@ const SoftwareFaq: React.FC = () => {
                 <div className="max-w-4xl mb-20">
                     <div className="flex items-center gap-4 mb-6">
                         <span className="w-12 h-[2px] bg-aureole-blue"></span>
-                        <h2 className="text-[11px] font-black uppercase tracking-[0.5em] text-aureole-blue">KNOWLEDGE BASE</h2>
+                        <h2 className="text-[11px] font-black text-aureole-blue">Knowledge base</h2>
                     </div>
-                    <h2 className="text-4xl lg:text-5xl font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-none">
-                        FREQUENTLY ASKED <span className="text-aureole-cyan uppercase tracking-normal">Questions.</span>
+                    <h2 className="text-4xl lg:text-5xl font-[950] font-heading text-[#001529] tracking-tighter leading-none">
+                        Frequently asked <span className="text-aureole-cyan tracking-normal">Questions.</span>
                     </h2>
                 </div>
 
@@ -58,7 +58,7 @@ const SoftwareFaq: React.FC = () => {
                                     <div className="w-8 h-8 rounded-full bg-aureole-blue/5 flex-shrink-0 flex items-center justify-center text-aureole-blue font-black text-[10px]">
                                         Q
                                     </div>
-                                    <h3 className="text-[13px] font-black uppercase tracking-wider text-[#001529] leading-snug">
+                                    <h3 className="text-[13px] font-black text-[#001529] leading-snug">
                                         {faq.question}
                                     </h3>
                                 </summary>

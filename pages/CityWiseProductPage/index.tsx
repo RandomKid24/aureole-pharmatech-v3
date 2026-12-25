@@ -15,7 +15,6 @@ import InfrasArchitecture from '../../components/sections/InfrasArchitecture';
 import ServiceCentersGrid from '../../components/sections/ServiceCentersGrid';
 import ChamberAnatomy from '../../components/sections/ChamberAnatomy';
 import RelatedProducts from '../../components/sections/RelatedProducts';
-import ProductSectionNav from '../../components/ui/ProductSectionNav';
 import CustomSizeStrip from '../../components/sections/CustomSizeStrip';
 
 const CityWiseProductPage: React.FC = () => {
@@ -70,7 +69,7 @@ const CityWiseProductPage: React.FC = () => {
             />
             {/* SEO specific content can be added here if needed, like a breadcrumb or custom title */}
             <div className="container mx-auto px-6 lg:px-24 mb-8">
-                <nav className="flex text-xs uppercase tracking-widest text-slate-400 gap-2 items-center">
+                <nav className="flex text-xs text-slate-400 gap-2 items-center">
                     <Link to="/" className="hover:text-aureole-blue transition-colors">Home</Link>
                     <span>/</span>
                     <Link to="/products" className="hover:text-aureole-blue transition-colors">Products</Link>
@@ -80,7 +79,6 @@ const CityWiseProductPage: React.FC = () => {
             </div>
 
             <ProductHero product={product} decodedName={`${productName} in ${content.label}`} />
-            <ProductSectionNav />
             
             <TechnicalDashboard product={product} decodedName={productName} />
             {showInfras && <InfrasArchitecture />}

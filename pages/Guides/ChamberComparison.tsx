@@ -28,7 +28,7 @@ const ROWS: { label: string; cells: [string, string, string] }[] = [
     { label: '21 CFR Part 11 support', cells: ['Add-on option', 'Add-on option', 'Add-on option'] },
 ];
 
-const CHOOSE: { need: string; pick: string; href: string }[] = [
+const choose: { need: string; pick: string; href: string }[] = [
     { need: 'Long-term pharmaceutical stability studies with controlled temperature and humidity', pick: 'Stability Chamber', href: '/products/stability-chambers/' },
     { need: 'Testing products against temperature and humidity conditions across industries', pick: 'Humidity Chamber', href: '/products/humidity-chamber/' },
     { need: 'Controlled temperature only, for example incubating cultures (10°C to 60°C)', pick: 'BOD Incubator', href: '/products/bod-incubator/' },
@@ -63,7 +63,7 @@ const ChamberComparison: React.FC = () => {
                         <caption className="sr-only">Comparison of the Stability Chamber, Humidity Chamber and BOD Incubator</caption>
                         <thead>
                             <tr className="bg-slate-50 border-b border-slate-200">
-                                <th scope="col" className="p-4 text-xs font-black tracking-widest uppercase text-slate-400"> </th>
+                                <th scope="col" className="p-4 text-xs font-black text-slate-400"> </th>
                                 {COLUMNS.map((c) => (
                                     <th key={c.name} scope="col" className="p-4 text-base font-black font-heading text-aureole-slate">
                                         <Link to={c.href} className="hover:text-aureole-blue hover:underline underline-offset-4">{c.name}</Link>
@@ -96,7 +96,7 @@ const ChamberComparison: React.FC = () => {
                 <section className="mt-16">
                     <h2 className="text-2xl lg:text-3xl font-black font-heading tracking-tight text-aureole-slate">Which one do I need?</h2>
                     <ul className="mt-6 border-t border-slate-200">
-                        {CHOOSE.map((c) => (
+                        {choose.map((c) => (
                             <li key={c.pick} className="py-4 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
                                 <span className="text-slate-600 sm:max-w-xl">{c.need}</span>
                                 <Link to={c.href} className="font-bold text-aureole-blue hover:underline underline-offset-4 shrink-0">{c.pick} →</Link>
@@ -119,7 +119,7 @@ const ChamberComparison: React.FC = () => {
             <div className="container mx-auto px-6 lg:px-24 max-w-5xl mt-4">
                 <div className="border border-slate-200 bg-white p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                     <p className="text-lg font-bold font-heading text-aureole-slate">Not sure which one fits your study? Tell us your conditions and capacity.</p>
-                    <a href="tel:+918600522240" className="btn-g inline-flex items-center justify-center px-8 py-4 text-[10px] font-black uppercase tracking-widest shrink-0">Call +91 86005 22240</a>
+                    <a href="tel:+918600522240" className="btn-g inline-flex items-center justify-center px-8 py-4 text-[10px] font-black shrink-0">Call +91 86005 22240</a>
                 </div>
             </div>
         </div>

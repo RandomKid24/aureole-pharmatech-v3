@@ -80,7 +80,7 @@ const LazyImage: React.FC<LazyImageProps> = ({
         <div className="absolute inset-0 bg-slate-100 flex items-center justify-center">
           <div className="text-center text-slate-400">
             <div className="text-4xl mb-2">📷</div>
-            <div className="text-xs font-medium uppercase tracking-widest">Image Unavailable</div>
+            <div className="text-xs font-medium">Image Unavailable</div>
           </div>
         </div>
       )}
@@ -101,7 +101,7 @@ const LazyImage: React.FC<LazyImageProps> = ({
       {/* Placeholder for very slow connections */}
       {placeholder && !isInView && (
         <div className="absolute inset-0 bg-slate-50 flex items-center justify-center">
-          <div className="text-slate-300 text-sm font-medium uppercase tracking-widest">
+          <div className="text-slate-300 text-sm font-medium">
             {placeholder}
           </div>
         </div>

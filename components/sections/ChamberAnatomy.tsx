@@ -33,10 +33,10 @@ const ChamberAnatomy: React.FC<{ variant?: keyof typeof FIGURES }> = ({ variant 
             <div className="container mx-auto px-6 lg:px-24 py-10">
                 <div className="flex flex-wrap items-end justify-between gap-4 mb-4">
                     <div>
-                        <h2 className="text-2xl lg:text-3xl font-black font-heading text-aureole-slate tracking-tighter leading-none mb-1 uppercase">
+                        <h2 className="text-2xl lg:text-3xl font-black font-heading text-aureole-slate tracking-tighter leading-none mb-1">
                             Inside the <span className="gt">Chamber</span>
                         </h2>
-                        <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Interactive anatomy: pick a view, then hover any part</p>
+                        <p className="text-xs font-black text-slate-400">Interactive anatomy: pick a view, then hover any part</p>
                     </div>
                     <div className="flex gap-2" role="tablist">
                         {TABS.map((name, i) => (
@@ -46,7 +46,7 @@ const ChamberAnatomy: React.FC<{ variant?: keyof typeof FIGURES }> = ({ variant 
                                 role="tab"
                                 aria-selected={tab === i}
                                 onClick={() => setTab(i)}
-                                className={`px-4 py-2 text-[10px] font-black uppercase tracking-widest border transition-colors ${tab === i ? 'bg-[#001529] text-white border-[#001529]' : 'text-slate-500 border-slate-200 hover:border-slate-400'}`}
+                                className={`px-4 py-2 text-[10px] font-black border transition-colors ${tab === i ? 'bg-[#001529] text-white border-[#001529]' : 'text-slate-500 border-slate-200 hover:border-slate-400'}`}
                             >
                                 {name}
                             </button>

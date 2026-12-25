@@ -10,10 +10,10 @@ const CertHero: React.FC = () => {
                 <div className="max-w-4xl">
                     <div className="flex items-center gap-4 mb-6">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h2 className="text-[11px] font-black font-heading tracking-[0.4em] text-aureole-blue">CERTIFICATION & COMPLIANCE</h2>
+                        <h2 className="font-sans text-base font-black text-aureole-blue">Certification & compliance</h2>
                     </div>
-                    <h1 className="text-4xl sm:text-5xl lg:text-7xl font-[950] font-heading text-aureole-slate uppercase tracking-tighter leading-[0.95] mb-6 sm:mb-8">
-                        QUALITY <br /> <span className="gt uppercase tracking-normal">Assured.</span>
+                    <h1 className="text-4xl sm:text-5xl lg:text-7xl font-[950] font-heading text-aureole-slate tracking-tighter leading-[0.95] mb-6 sm:mb-8">
+                        QUALITY <br /> <span className="gt tracking-normal">Assured.</span>
                     </h1>
                     <p className="text-slate-500 text-lg lg:text-xl font-medium tracking-tight leading-relaxed max-w-xl">
                         Authentication and regulatory compliance frameworks governing our precision engineering protocols.

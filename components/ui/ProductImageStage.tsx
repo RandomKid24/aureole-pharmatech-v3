@@ -160,7 +160,7 @@ const CoverflowStage: React.FC<Props> = ({ images, name, captions, labels: label
                                 role="tab"
                                 aria-selected={i === active}
                                 onClick={() => go(i)}
-                                className={`relative z-10 py-2 text-[11px] font-black tracking-widest uppercase transition-colors duration-300 ${i === active ? 'text-white' : 'text-slate-500 hover:text-aureole-slate'}`}
+                                className={`relative z-10 py-2 text-[11px] font-black transition-colors duration-300 ${i === active ? 'text-white' : 'text-slate-500 hover:text-aureole-slate'}`}
                             >
                                 {l}
                             </button>
@@ -177,7 +177,7 @@ const CoverflowStage: React.FC<Props> = ({ images, name, captions, labels: label
                                 aria-selected={i === active}
                                 tabIndex={i === active ? 0 : -1}
                                 onClick={() => go(i)}
-                                className={`px-5 py-2.5 rounded-full border text-[11px] font-black tracking-widest uppercase transition-all duration-300 motion-reduce:transition-none ${i === active
+                                className={`px-5 py-2.5 rounded-full border text-[11px] font-black transition-all duration-300 motion-reduce:transition-none ${i === active
                                     ? 'bg-gradient-to-r from-aureole-accent to-aureole-primary text-white border-transparent shadow-md'
                                     : 'bg-white text-slate-500 border-slate-200 hover:border-aureole-cyan hover:text-aureole-slate'}`}
                             >
@@ -188,7 +188,7 @@ const CoverflowStage: React.FC<Props> = ({ images, name, captions, labels: label
                 ) : (
                     // many pictures: caption and dots
                     <>
-                        <p className="text-[11px] font-bold tracking-widest uppercase text-slate-500 min-h-[1rem]">{caption}</p>
+                        <p className="text-[11px] font-bold text-slate-500 min-h-[1rem]">{caption}</p>
                         <div role="tablist" aria-label="Product views" className="flex gap-2 flex-wrap justify-center">
                             {labels.map((l, i) => (
                                 <button

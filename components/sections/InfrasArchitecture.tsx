@@ -34,16 +34,16 @@ const InfrasArchitecture: React.FC = () => {
                             <img src="/infras/RHS.webp" alt="RHS" className="w-full h-full object-contain" />
                         </div>
                         <div>
-                            <h2 className="text-2xl lg:text-3xl font-black font-heading text-aureole-slate tracking-tighter leading-none mb-1 uppercase">
+                            <h2 className="text-2xl lg:text-3xl font-black font-heading text-aureole-slate tracking-tighter leading-none mb-1">
                                 Introducing <span className="gt">RHS</span>
                             </h2>
-                            <p className="text-xs font-black text-slate-400 uppercase tracking-widest">Rapid Humidification by Sonification</p>
+                            <p className="text-xs font-black text-slate-400">Rapid Humidification by Sonification</p>
                         </div>
                     </div>
 
                     <button className="flex items-center gap-4 group/btn">
-                        <span className="text-xs font-black uppercase tracking-widest text-slate-400 group-hover/gate:text-aureole-blue transition-colors hidden sm:block">
-                            {isOpen ? 'COLLAPSE' : 'EXPLORE TECHNOLOGY'}
+                        <span className="text-xs font-black text-slate-400 group-hover/gate:text-aureole-blue transition-colors hidden sm:block">
+                            {isOpen ? 'Collapse' : 'Explore technology'}
                         </span>
                         <div className={`w-10 h-10 rounded-full border border-slate-200 flex items-center justify-center transition-all duration-700 ${isOpen ? 'bg-aureole-slate border-aureole-slate text-white rotate-45' : 'group-hover/gate:border-aureole-blue group-hover/gate:bg-aureole-blue group-hover/gate:text-white'}`}>
                             <Plus size={16} />
@@ -68,24 +68,24 @@ const InfrasArchitecture: React.FC = () => {
                                                 <img src="/infras/RHS.webp" alt="RHS" className="w-full h-full object-contain" />
                                             </div>
                                             <div>
-                                                <h3 className="text-2xl font-black text-aureole-slate uppercase tracking-tighter leading-none mb-1 font-heading">RHS</h3>
-                                                <p className="text-[10px] text-slate-500 font-black uppercase tracking-widest leading-tight">Rapid Humidification <br /> by Sonification</p>
+                                                <h3 className="text-2xl font-black text-aureole-slate tracking-tighter leading-none mb-1 font-heading">RHS</h3>
+                                                <p className="text-[10px] text-slate-500 font-black leading-tight">Rapid Humidification <br /> by Sonification</p>
                                             </div>
                                         </div>
 
                                         <div className="p-5 bg-white border border-slate-100 rounded-2xl shadow-sm">
-                                            <div className="text-[10px] font-black text-aureole-blue uppercase tracking-widest mb-2 flex items-center gap-2">
+                                            <div className="text-[10px] font-black text-aureole-blue mb-2 flex items-center gap-2">
                                                 <Zap size={12} />
                                                 Energy Efficiency
                                             </div>
-                                            <div className="text-2xl font-black text-aureole-slate font-heading">70 to 75% <span className="text-xs block font-bold text-slate-400 uppercase tracking-normal">Less Energy Consumption</span></div>
+                                            <div className="text-2xl font-black text-aureole-slate font-heading">70 to 75% <span className="text-xs block font-bold text-slate-400 tracking-normal">Less Energy Consumption</span></div>
                                         </div>
                                     </div>
 
                                     {/* Right Side: Original Data Content */}
                                     <div className="lg:col-span-8 space-y-10">
                                         <div>
-                                            <h4 className="text-xs font-black text-aureole-blue uppercase tracking-widest mb-4 flex items-center gap-2">
+                                            <h4 className="text-xs font-black text-aureole-blue mb-4 flex items-center gap-2">
                                                 <div className="w-1 h-2 bg-aureole-blue rounded-full"></div>
                                                 Technology
                                             </h4>
@@ -95,7 +95,7 @@ const InfrasArchitecture: React.FC = () => {
                                         </div>
 
                                         <div>
-                                            <h4 className="text-xs font-black text-aureole-blue uppercase tracking-widest mb-4 flex items-center gap-2">
+                                            <h4 className="text-xs font-black text-aureole-blue mb-4 flex items-center gap-2">
                                                 <div className="w-1 h-2 bg-aureole-blue rounded-full"></div>
                                                 Key Benefits
                                             </h4>
@@ -124,9 +124,9 @@ const InfrasArchitecture: React.FC = () => {
                                         onClick={handleClose}
                                         className="group/close relative px-8 py-3 bg-white border border-slate-200 rounded-full hover:border-aureole-blue transition-all duration-500 shadow-sm"
                                     >
-                                        <div className="relative flex items-center gap-2 text-xs font-black uppercase tracking-widest transition-colors duration-500">
+                                        <div className="relative flex items-center gap-2 text-xs font-black transition-colors duration-500">
                                             <X size={14} />
-                                            <span>CLOSE DETAILS</span>
+                                            <span>Close details</span>
                                         </div>
                                     </button>
                                 </div>

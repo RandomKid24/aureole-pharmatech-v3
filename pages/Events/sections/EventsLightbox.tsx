@@ -34,8 +34,8 @@ const EventsLightbox: React.FC<EventsLightboxProps> = ({
             {/* Header */}
             <div className="absolute top-0 left-0 w-full p-8 flex justify-between items-start z-20">
                 <div className="max-w-2xl">
-                    <h2 className="text-2xl lg:text-4xl font-black text-white uppercase tracking-tighter mb-2">{selectedEvent.title}</h2>
-                    <div className="flex items-center gap-6 text-slate-400 text-[10px] font-black uppercase tracking-widest">
+                    <h2 className="text-2xl lg:text-4xl font-black text-white tracking-tighter mb-2">{selectedEvent.title}</h2>
+                    <div className="flex items-center gap-6 text-slate-400 text-[10px] font-black">
                         <span className="flex items-center gap-2"><Calendar size={12} /> {selectedEvent.date}</span>
                         <span className="flex items-center gap-2"><MapPin size={12} /> {selectedEvent.location}</span>
                         <span className="bg-white/10 px-2 py-0.5 text-white">{lightboxIndex + 1} / {galleryItems.length}</span>

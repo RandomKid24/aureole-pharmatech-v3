@@ -18,10 +18,10 @@ const PlantsHero: React.FC = () => {
                 <div className="max-w-4xl">
                     <div className="flex items-center gap-4 mb-8">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h2 className="text-[10px] font-black font-heading uppercase tracking-[0.5em] text-aureole-cyan">AUREOLE INFRASTRUCTURE</h2>
+                        <h2 className="font-sans text-base font-black text-aureole-blue">Aureole infrastructure</h2>
                     </div>
-                    <h1 className="text-5xl sm:text-7xl lg:text-[85px] font-[950] font-heading text-white uppercase tracking-tighter leading-[0.9] mb-12">
-                        OUR <br /> <span className="text-aureole-cyan uppercase tracking-normal">Plants.</span>
+                    <h1 className="text-5xl sm:text-7xl lg:text-[85px] font-[950] font-heading text-white tracking-tighter leading-[0.9] mb-12">
+                        OUR <br /> <span className="text-aureole-cyan tracking-normal">Plants.</span>
                     </h1>
                     <p className="text-lg lg:text-xl text-slate-300 font-medium leading-relaxed max-w-xl">
                         Our manufacturing facilities are equipped with precision engineering systems to ensure global compliance and quality standards for pharmaceutical laboratory equipment.

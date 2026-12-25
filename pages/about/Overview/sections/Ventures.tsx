@@ -8,7 +8,7 @@ const Ventures: React.FC = () => {
         {
             year: "1999",
             name: "Mack Pharmatech",
-            sub: "THE FOUNDATION (LEGACY)",
+            sub: "The foundation (Legacy)",
             desc: "The initial engineering milestone that sparked a revolution in stability testing equipment technology. This foundational period laid the technical groundwork before transitioning to the specialized Aureole brand.",
             url: "http://mackpharmatech.com/",
             logo: "/ventures-logos/mack-pharmatech.webp",
@@ -63,7 +63,7 @@ const Ventures: React.FC = () => {
 
             <div className="container mx-auto px-4 sm:px-8 lg:px-16 relative z-10">
                 <SectionHeading
-                    label="GROUP ECOSYSTEM"
+                    label="Group ecosystem"
                     title="Our"
                     accentTitle="Ventures"
                     className="mb-20"
@@ -82,7 +82,7 @@ const Ventures: React.FC = () => {
                                     />
                                 ) : v.isLegacy ? (
                                     <div className="flex items-center justify-center">
-                                        <span className="text-[14px] font-[1000] text-slate-300 group-hover:text-aureole-blue tracking-tighter uppercase transition-colors leading-none">
+                                        <span className="text-[14px] font-[1000] text-slate-300 group-hover:text-aureole-blue tracking-tighter transition-colors leading-none">
                                             {v.name}
                                         </span>
                                     </div>
@@ -99,11 +99,11 @@ const Ventures: React.FC = () => {
                             </div>
 
                             <div className="flex-grow flex flex-col">
-                                <h4 className="text-lg font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-tight mb-2 transition-colors">
+                                <h4 className="text-lg font-[950] font-heading text-[#001529] tracking-tighter leading-tight mb-2 transition-colors">
                                     {v.name}
                                 </h4>
                                 {v.sub && (
-                                    <p className={`text-[10px] font-black uppercase tracking-widest mb-6 ${v.isLegacy ? 'text-slate-400' : 'text-aureole-cyan'}`}>
+                                    <p className={`text-[10px] font-black mb-6 ${v.isLegacy ? 'text-slate-400' : 'text-aureole-cyan'}`}>
                                         {v.sub}
                                     </p>
                                 )}
@@ -121,7 +121,7 @@ const Ventures: React.FC = () => {
                                             rel="noopener noreferrer"
                                             className="w-full flex items-center justify-between group/visit"
                                         >
-                                            <span className="text-[10px] font-black uppercase tracking-widest text-aureole-blue group-hover/visit:text-aureole-cyan transition-colors">
+                                            <span className="text-[10px] font-black text-aureole-blue group-hover/visit:text-aureole-cyan transition-colors">
                                                 Visit Website
                                             </span>
                                             <div className="p-2 bg-slate-50 group-hover/visit:bg-gradient-to-br group-hover/visit:from-aureole-accent group-hover/visit:to-aureole-primary transition-all">
@@ -130,8 +130,8 @@ const Ventures: React.FC = () => {
                                         </a>
                                     ) : (
                                         <div className="w-full flex items-center justify-between opacity-50">
-                                            <span className="text-[10px] font-black uppercase tracking-widest text-[#001529]">
-                                                CURRENT VENTURE
+                                            <span className="text-[10px] font-black text-[#001529]">
+                                                Current venture
                                             </span>
                                             <div className="p-2 bg-slate-50">
                                                 <Building2 size={14} className="text-slate-300" />

@@ -59,12 +59,12 @@ const TeamArchitecture: React.FC = () => {
                                 <Plus size={20} className={isOpen ? 'text-white' : 'text-slate-400 group-hover/gate:text-aureole-cyan'} />
                             </div>
                             <div>
-                                <h3 className="text-[10px] font-black text-slate-400 uppercase tracking-[0.5em] mb-1">ORGANIZATIONAL HIERARCHY</h3>
+                                <h3 className="text-[10px] font-black text-slate-400 mb-1">Organizational hierarchy</h3>
                                 <div className="flex items-center gap-3">
-                                    <span className="text-3xl lg:text-4xl font-[950] font-heading text-[#001529] uppercase tracking-tighter">
+                                    <span className="text-3xl lg:text-4xl font-[950] font-heading text-[#001529] tracking-tighter">
                                         The <span className="text-aureole-blue">Aureole</span> Team
                                     </span>
-                                    <div className={`px-3 py-1 text-[8px] font-black uppercase tracking-widest rounded-full border transition-all ${isOpen ? 'bg-aureole-cyan/10 border-aureole-cyan text-aureole-cyan' : 'bg-slate-50 border-slate-200 text-slate-400'}`}>
+                                    <div className={`px-3 py-1 text-[8px] font-black rounded-full border transition-all ${isOpen ? 'bg-aureole-cyan/10 border-aureole-cyan text-aureole-cyan' : 'bg-slate-50 border-slate-200 text-slate-400'}`}>
                                         {isOpen ? 'Expanded' : 'Hidden'}
                                     </div>
                                 </div>
@@ -93,8 +93,8 @@ const TeamArchitecture: React.FC = () => {
                                     <div className="absolute inset-0 rounded-full bg-aureole-blue animate-[ping_2.5s_cubic-bezier(0,0,0.2,1)_infinite] opacity-60 pointer-events-none group-hover/btn:opacity-0 transition-opacity"></div>
                                 )}
 
-                                <span className={`text-[10px] font-black uppercase tracking-[0.25em] relative z-10 transition-colors ${isOpen ? 'group-hover/btn:text-aureole-blue' : 'text-white'}`}>
-                                    {isOpen ? 'COLLAPSE' : 'DISCOVER TEAM'}
+                                <span className={`text-[10px] font-black relative z-10 transition-colors ${isOpen ? 'group-hover/btn:text-aureole-blue' : 'text-white'}`}>
+                                    {isOpen ? 'Collapse' : 'Discover team'}
                                 </span>
 
                                 <div className={`w-7 h-7 rounded-full flex items-center justify-center transition-all relative z-10 ${isOpen
@@ -123,10 +123,10 @@ const TeamArchitecture: React.FC = () => {
                             <div className="text-center mb-24">
                                 <div className="flex items-center justify-center gap-4 mb-6">
                                     <span className="w-12 h-[1px] bg-slate-200"></span>
-                                    <h4 className="text-[11px] font-black uppercase tracking-[0.5em] text-slate-400">EXECUTIVE ARCHITECTURE</h4>
+                                    <h4 className="text-[11px] font-black text-slate-400">Executive architecture</h4>
                                     <span className="w-12 h-[1px] bg-slate-200"></span>
                                 </div>
-                                <h2 className="text-5xl lg:text-7xl font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-none">
+                                <h2 className="text-5xl lg:text-7xl font-[950] font-heading text-[#001529] tracking-tighter leading-none">
                                     LEADERSHIP <span className="text-aureole-blue">TREE.</span>
                                 </h2>
                             </div>
@@ -158,11 +158,11 @@ const TeamArchitecture: React.FC = () => {
                                             </div>
                                             <div className="w-full sm:w-2/3 flex flex-col pt-2">
                                                 <div className="flex items-center gap-3 mb-4">
-                                                    <span className="text-[9px] font-black text-aureole-cyan uppercase tracking-[0.4em]">CHIEF EXECUTIVE</span>
+                                                    <span className="text-[9px] font-black text-aureole-cyan">Chief executive</span>
                                                     <div className="h-px flex-grow bg-slate-100"></div>
                                                 </div>
-                                                <h4 className="text-3xl lg:text-4xl font-[950] text-[#001529] uppercase tracking-tighter leading-none mb-3">{coreTeam[0].name}</h4>
-                                                <p className="text-[11px] font-bold text-slate-400 uppercase tracking-widest">{coreTeam[0].role}</p>
+                                                <h4 className="text-3xl lg:text-4xl font-[950] text-[#001529] tracking-tighter leading-none mb-3">{coreTeam[0].name}</h4>
+                                                <p className="text-[11px] font-bold text-slate-400">{coreTeam[0].role}</p>
                                             </div>
                                         </div>
                                     </div>
@@ -194,8 +194,8 @@ const TeamArchitecture: React.FC = () => {
                                                         </div>
                                                     </div>
 
-                                                    <h5 className="text-xl font-[950] text-[#001529] uppercase tracking-tighter leading-none mb-2">{member.name}</h5>
-                                                    <p className="text-[9px] font-black text-aureole-cyan uppercase tracking-widest opacity-80">{member.role}</p>
+                                                    <h5 className="text-xl font-[950] text-[#001529] tracking-tighter leading-none mb-2">{member.name}</h5>
+                                                    <p className="text-[9px] font-black text-aureole-cyan opacity-80">{member.role}</p>
                                                 </div>
                                             ))}
                                         </div>
@@ -210,7 +210,7 @@ const TeamArchitecture: React.FC = () => {
                                         <div className="absolute top-12 left-[calc(16.67%-8px)] right-[calc(16.67%-8px)] h-px bg-slate-200 hidden lg:block"></div>
 
                                         <div className="text-center mb-12 relative z-10 bg-white inline-block px-4 mx-auto left-0 right-0 lg:absolute lg:top-8 lg:-translate-y-1/2">
-                                            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 bg-white px-2">Regional & Operational Leadership</span>
+                                            <span className="text-[10px] font-black text-slate-400 bg-white px-2">Regional & Operational Leadership</span>
                                         </div>
 
                                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10 pt-8 lg:pt-16">
@@ -223,8 +223,8 @@ const TeamArchitecture: React.FC = () => {
                                                         <IdCard size={24} />
                                                     </a>
 
-                                                    <h5 className="text-sm font-bold text-[#001529] uppercase tracking-tight mb-1">{member.name}</h5>
-                                                    <p className="text-[8px] font-bold text-slate-400 uppercase tracking-wider group-hover:text-aureole-cyan transition-colors">{member.role}</p>
+                                                    <h5 className="text-sm font-bold text-[#001529] tracking-tight mb-1">{member.name}</h5>
+                                                    <p className="text-[8px] font-bold text-slate-400 group-hover:text-aureole-cyan transition-colors">{member.role}</p>
                                                 </div>
                                             ))}
                                         </div>
@@ -270,7 +270,7 @@ const TeamArchitecture: React.FC = () => {
                                             <div className="w-9 h-9 rounded-full bg-slate-50 flex items-center justify-center mb-1.5 group-hover/anchor:bg-aureole-blue group-hover/anchor:text-white transition-all duration-500">
                                                 <ChevronDown size={18} className="rotate-180 transition-transform group-hover/anchor:-translate-y-0.5" />
                                             </div>
-                                            <span className="text-[8px] font-black text-slate-400 group-hover/anchor:text-aureole-blue transition-colors uppercase tracking-[0.3em]">COLLAPSE</span>
+                                            <span className="text-[8px] font-black text-slate-400 group-hover/anchor:text-aureole-blue transition-colors">Collapse</span>
                                         </div>
 
                                         {/* Soft Progress Line */}
@@ -282,7 +282,7 @@ const TeamArchitecture: React.FC = () => {
                                     <div className="absolute right-[-15px] top-1/2 -translate-x-1/2 w-4 h-[1px] bg-slate-200 group-hover/anchor:w-8 group-hover/anchor:bg-aureole-blue/30 transition-all duration-700"></div>
                                 </div>
 
-                                <p className="mt-8 text-[7px] font-bold text-slate-300 uppercase tracking-[0.5em] group-hover/anchor:text-slate-400 transition-colors">
+                                <p className="mt-8 text-[7px] font-bold text-slate-300 group-hover/anchor:text-slate-400 transition-colors">
                                     Return to Overview
                                 </p>
                             </div>

@@ -39,7 +39,7 @@ const ProductMarquee = ({ pNames, animationClass, duration }: { pNames: string[]
                                 />
                             </div>
                             <div className="flex flex-col flex-grow min-w-0">
-                                <span className="text-[12px] sm:text-[14px] font-black tracking-[0.05em] text-slate-400 group-hover/card:text-aureole-blue uppercase transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
+                                <span className="text-[12px] sm:text-[14px] font-black text-slate-400 group-hover/card:text-aureole-blue transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
                                     {pName}
                                 </span>
                                 <div className="mt-4 flex items-center gap-2 opacity-100 transition-opacity">
@@ -99,8 +99,8 @@ const CategoryMarquees: React.FC = () => {
                                     <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_2s_infinite] pointer-events-none"></div>
 
                                     <div className="relative z-10 flex items-center gap-4">
-                                        <span className="text-[14px] font-black uppercase tracking-[0.3em] group-hover:tracking-[0.45em] transition-all duration-500">
-                                            VIEW ALL
+                                        <span className="text-[14px] font-black group-hover: transition-all duration-500">
+                                            View all
                                         </span>
                                         <div className="overflow-hidden w-6 h-6 flex items-center justify-center relative">
                                             <ArrowRight size={20} className="absolute group-hover:translate-x-8 transition-all duration-500" />

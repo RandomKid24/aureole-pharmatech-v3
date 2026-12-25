@@ -36,7 +36,7 @@ const DesktopNav: React.FC<Omit<DesktopNavProps, 'MegaMenu'>> = ({
                     <div key={link.name} className="relative group/link-container">
                         {link.name === 'Products' || link.name === 'About' ? (
                             <div
-                                className={`relative flex items-center gap-1.5 cursor-pointer text-[10px] font-extrabold uppercase tracking-[0.25em] transition-colors py-2 leading-none ${isActive ? 'text-aureole-cyan' : 'text-aureole-slate hover:text-aureole-cyan'}`}
+                                className={`relative flex items-center gap-1.5 cursor-pointer text-sm font-bold transition-colors py-2 leading-none ${isActive ? 'text-aureole-cyan' : 'text-aureole-slate hover:text-aureole-cyan'}`}
                                 onMouseEnter={() => handleMouseEnter(link.name === 'About' ? 'about' : 'products')}
                                 onMouseLeave={handleMouseLeave}
                             >
@@ -70,7 +70,7 @@ const DesktopNav: React.FC<Omit<DesktopNavProps, 'MegaMenu'>> = ({
                                                             <div className="text-slate-400 group-hover/item:text-aureole-blue transition-colors">
                                                                 {item.icon}
                                                             </div>
-                                                            <span className="text-[9px] font-black uppercase tracking-widest text-aureole-slate group-hover/item:text-aureole-blue">
+                                                            <span className="text-xs font-bold text-aureole-slate group-hover/item:text-aureole-blue">
                                                                 {item.name}
                                                             </span>
                                                         </Link>
@@ -99,7 +99,7 @@ const DesktopNav: React.FC<Omit<DesktopNavProps, 'MegaMenu'>> = ({
                                         handleNavClick(link.href);
                                     }
                                 }}
-                                className={`text-[10px] font-extrabold uppercase tracking-[0.25em] transition-colors relative group/link py-2 flex items-center leading-none ${isActive ? 'text-aureole-cyan' : 'text-aureole-slate hover:text-aureole-cyan'
+                                className={`text-sm font-bold transition-colors relative group/link py-2 flex items-center leading-none ${isActive ? 'text-aureole-cyan' : 'text-aureole-slate hover:text-aureole-cyan'
                                     }`}
                             >
                                 {link.name}

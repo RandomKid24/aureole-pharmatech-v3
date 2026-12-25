@@ -23,12 +23,12 @@ const EventsHero: React.FC = () => {
                 <div className="max-w-5xl mx-auto lg:mx-0">
                     <div className="flex items-center justify-center lg:justify-start gap-4 mb-8">
                         <span className="slant-mark" aria-hidden="true"></span>
-                        <h1 className="text-[11px] font-black font-heading uppercase tracking-[0.5em] text-aureole-blue">EVENTS & EXHIBITIONS Gallery</h1>
+                        <h1 className="font-sans text-base font-black text-aureole-blue">Events & exhibitions Gallery</h1>
                     </div>
 
-                    <h2 className="text-4xl lg:text-[85px] font-[950] font-heading text-[#001529] uppercase tracking-tighter leading-[0.95] mb-12">
+                    <h2 className="text-4xl lg:text-[85px] font-[950] font-heading text-[#001529] tracking-tighter leading-[0.95] mb-12">
                         CORPORATE <br />
-                        <span className="gt uppercase tracking-normal">Moments.</span>
+                        <span className="gt tracking-normal">Moments.</span>
                     </h2>
 
                     <div className="max-w-3xl g-left bg-slate-50/50 p-10 pl-12">

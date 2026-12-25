@@ -72,11 +72,11 @@ const Lightbox: React.FC<LightboxProps> = ({
 
             <div className="absolute bottom-12 left-0 w-full text-center flex flex-col gap-2">
                 {title && (
-                    <span className="text-white font-black uppercase tracking-widest text-[12px]">
+                    <span className="text-white font-black text-[12px]">
                         {title}
                     </span>
                 )}
-                <span className="text-white/40 text-[10px] font-black uppercase tracking-[0.3em]">
+                <span className="text-white/40 text-[10px] font-black">
                     Image {currentIndex + 1} of {images.length} • Navigation Enabled
                 </span>
             </div>

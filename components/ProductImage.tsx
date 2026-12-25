@@ -37,10 +37,10 @@ const ProductImage: React.FC<ProductImageProps> = ({
         <div className="text-6xl mb-6 transition-all duration-700 transform group-hover:scale-110">
           🔬
         </div>
-        <h3 className="text-[10px] font-black uppercase tracking-[0.3em] text-aureole-slate mb-2">
+        <h3 className="text-[10px] font-black text-aureole-slate mb-2">
           Image Arriving Soon
         </h3>
-        <p className="text-[14px] font-[950] text-[#001529] uppercase tracking-tighter leading-none">
+        <p className="text-[14px] font-[950] text-[#001529] tracking-tighter leading-none">
           {alt}
         </p>
         <div className="mt-8 w-12 h-[2px] bg-aureole-cyan/30 group-hover:w-24 transition-all duration-700"></div>
