@@ -104,9 +104,6 @@
     <loc>https://www.aureolepharmatech.com/vcards/ashwini-sangale/</loc>
   </url>
   <url>
-    <loc>https://www.aureolepharmatech.com/vcards/priyanka-mithe/</loc>
-  </url>
-  <url>
     <loc>https://www.aureolepharmatech.com/vcards/tejal-shinde/</loc>
   </url>
   <url>
@@ -114,9 +111,6 @@
   </url>
   <url>
     <loc>https://www.aureolepharmatech.com/vcards/sahil-rajguru/</loc>
-  </url>
-  <url>
-    <loc>https://www.aureolepharmatech.com/vcards/vishwanath-ghuge/</loc>
   </url>
 
   <url>
