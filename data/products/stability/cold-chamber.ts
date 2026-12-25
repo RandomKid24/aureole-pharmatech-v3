@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const coldChamber: ProductDetail = {
-    description: "Aureole Pharma Tech Cold Chambers are purpose-built for conducting tests, treatments, and storage of products and materials that require precise climate control. These cold chambers serve a multitude of applications across various industries, including Pharmaceutical, Chemical, Automobile, Biotechnology, Telecommunication, Electronics, Defense, Medical Equipment, Universities, Military, and Consumer Goods.\n\nOur Cold Chambers offer a reliable and technologically advanced solution for controlling temperature conditions in laboratory and industrial settings. They find extensive use in diverse industries where precise temperature control is essential for testing, treatment, and storage of products and materials.",
+    description: "Our Cold Chambers are purpose-built for conducting tests, treatments, and storage of products and materials that require precise climate control. These cold chambers serve a multitude of applications across various industries, including Pharmaceutical, Chemical, Automobile, Biotechnology, Telecommunication, Electronics, Defense, Medical Equipment, Universities, Military, and Consumer Goods.\n\nOur Cold Chambers offer a reliable and technologically advanced solution for controlling temperature conditions in laboratory and industrial settings. They find extensive use in diverse industries where precise temperature control is essential for testing, treatment, and storage of products and materials.",
     keyFeatures: [],
     specifications: [
         { parameter: "Temperature Range", details: "2°C to 8°C" },

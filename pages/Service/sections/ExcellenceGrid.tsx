@@ -16,7 +16,7 @@ const ExcellenceGrid: React.FC = () => {
                             </h3>
                         </div>
                         <p className="text-base font-sans font-medium text-slate-500 tracking-tight leading-relaxed text-left">
-                            Quality is uncompromising at Aureole PharmaTech. The company maintains stringent regulatory compliance and holds multiple certifications that reflect international quality benchmarks. Internally enforced quality control processes ensure that every product dispatched is safe, effective, and reliable.
+                            We never compromise on quality. We hold multiple certifications, follow strict regulatory requirements and check every product before dispatch.
                         </p>
                     </div>
 
@@ -29,7 +29,7 @@ const ExcellenceGrid: React.FC = () => {
                             </h3>
                         </div>
                         <p className="text-base font-sans font-medium text-slate-500 tracking-tight leading-relaxed text-left">
-                            Aureole PharmaTech leverages advanced manufacturing facilities equipped with state-of-the-art technology. Supported by a skilled workforce and continuous training programs, the manufacturing process ensures precision, consistency, and adherence to the highest quality standards.
+                            Our skilled, continuously trained team builds with modern equipment, so you get precise and consistent results.
                         </p>
                     </div>
                 </div>

@@ -18,7 +18,7 @@ const StabilityChambers: React.FC = () => {
         <div className="pt-24 min-h-screen bg-transparent">
             <SEO />
             <CategoryHero
-                title="precision ENVIRONMENTAL"
+                title="Precision Environmental"
                 subtitle={<span className="gt">Control</span>}
                 watermark="STABILITY"
                 image="/assets/sketches/stablitiy-chamber-hero-sketech.webp"

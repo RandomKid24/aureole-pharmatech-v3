@@ -22,7 +22,7 @@ const ServiceHero: React.FC = () => {
                                 <span className="gt">Optimizing Reliability.</span>
                             </h3>
                             <p className="text-base lg:text-lg text-slate-500 font-sans font-medium leading-relaxed max-w-2xl">
-                                We provide comprehensive technical ecosystems for Stability Chambers, Environmental Rooms, and Cold-Chain equipment. Aureole Pharmatech ensures your mission-critical systems remain audit-ready and operationally superior—aligned with global cGMP, USFDA, and EU-GMP expectations, with software support for 21 CFR Part 11 requirements.
+                                We support your Stability Chambers, Environmental Rooms and Cold-Chain equipment so they stay audit-ready. Our work aligns with global cGMP, USFDA and EU-GMP expectations, with software support for 21 CFR Part 11 requirements.
                             </p>
                         </div>
                     </div>

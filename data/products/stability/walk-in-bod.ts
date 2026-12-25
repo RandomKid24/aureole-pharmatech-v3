@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const walkInBodIncubator: ProductDetail = {
-    description: "Aureole Pharma Tech’s premium walk-in Incubators stand out as the preferred choice for maintaining precise and uniform temperature conditions within the chamber. These incubators are renowned for their exceptional accuracy, making them the top choice for applications that demand stringent temperature control.\n\nOur premium walk-in Incubators are engineered to meet the exacting requirements of laboratories and research facilities that rely on precise and uniform temperature control for their experiments and processes.",
+    description: "Our premium walk-in Incubators stand out as the preferred choice for maintaining precise and uniform temperature conditions within the chamber. These incubators are renowned for their exceptional accuracy, making them the top choice for applications that demand stringent temperature control.\n\nOur premium walk-in Incubators are engineered to meet the exacting requirements of laboratories and research facilities that rely on precise and uniform temperature control for their experiments and processes.",
     keyFeatures: [],
     specifications: [
         { parameter: "Temperature Range", details: "10°C to 60°C" },

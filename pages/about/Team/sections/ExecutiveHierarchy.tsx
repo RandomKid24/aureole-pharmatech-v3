@@ -50,8 +50,8 @@ const ExecutiveHierarchy: React.FC = () => {
             <div className="container mx-auto px-4 sm:px-8 lg:px-16 relative z-10">
                 <SectionHeading
                     label="Strategic hierarchy"
-                    title="EXECUTIVE"
-                    accentTitle="ARCHITECTURE"
+                    title="Executive"
+                    accentTitle="Architecture"
                     description="A tiered leadership structure driving global vision through specialized functional expertise."
                     className="mb-24"
                 />

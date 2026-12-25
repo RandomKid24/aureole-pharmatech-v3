@@ -6,7 +6,7 @@ const HomeFaq: React.FC = () => {
   const FAQ_DATA = [
     {
       question: "What is Aureole PharmaTech's engineering specialty?",
-      answer: `Aureole PharmaTech is a premier pharmaceutical engineering manufacturer specializing in environmental stability chambers, walk-in chambers, cleanroom equipment, and modular laboratory furniture, led by a founder with over ${founderYears()} years of pharmaceutical engineering experience.`
+      answer: `We make stability chambers, walk-in chambers, cleanroom equipment and modular lab furniture. Our founder brings over ${founderYears()} years of pharmaceutical engineering experience.`
     },
     {
       question: "What compliance standards does Aureole PharmaTech equipment meet?",

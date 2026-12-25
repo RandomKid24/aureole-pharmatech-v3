@@ -17,7 +17,7 @@ const LaboratoryFurniture: React.FC = () => {
         <div className="pt-24 min-h-screen bg-transparent">
             <SEO />
             <CategoryHero
-                title="LABORATORY"
+                title="Laboratory"
                 subtitle={<span className="gt">Furniture</span>}
                 description={furnitureCategory.description}
                 watermark="Furniture"

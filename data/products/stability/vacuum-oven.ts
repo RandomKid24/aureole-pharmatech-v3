@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const vacuumOven: ProductDetail = {
-    description: "Vacuum ovens are the perfect selection when rapid drying is needed without jeopardizing the integrity of the samples. These ovens feature a sturdy design, complete with a reinforced glass viewing window and a shatter-resistant safety screen. The interior is constructed from corrosion-resistant stainless steel, ensuring not only durability but also ease of maintenance.\n\nAureole Pharma Tech Vacuum ovens operate effectively within a temperature range of 50°C to 200°C, offering versatility for a broad spectrum of applications.",
+    description: "Vacuum ovens are the perfect selection when rapid drying is needed without jeopardizing the integrity of the samples. These ovens feature a sturdy design, complete with a reinforced glass viewing window and a shatter-resistant safety screen. The interior is constructed from corrosion-resistant stainless steel, ensuring not only durability but also ease of maintenance.\n\nOur Vacuum ovens operate effectively within a temperature range of 50°C to 200°C, offering versatility for a broad spectrum of applications.",
     keyFeatures: [],
     specifications: [
         { parameter: "Temperature Range", details: "60°C to 200°C" },

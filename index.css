@@ -19,19 +19,20 @@ body {
 .slant-mark {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: 0.15em;
+  margin-inline: 0.125em; /* room for the skew so edges are not clipped */
   flex-shrink: 0;
 }
 .slant-mark::before,
 .slant-mark::after {
   content: "";
   display: block;
-  height: 24px;
+  height: 1em;
   transform: skewX(-14deg);
   background: linear-gradient(135deg, #01c2fb, #1d69b0);
 }
-.slant-mark::before { width: 12px; }
-.slant-mark::after { width: 5px; opacity: 0.45; }
+.slant-mark::before { width: 0.45em; }
+.slant-mark::after { width: 0.18em; opacity: 0.45; }
 /* 3px gradient edge on top of a card */
 .g-top { position: relative; }
 .g-top::before {

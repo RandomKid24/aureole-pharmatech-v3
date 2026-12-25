@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const ultrasonicBath: ProductDetail = {
-    description: "Aureole Pharma Tech Ultrasonic Baths are designed to cover a wide spectrum of laboratory and industrial cleaning and processing applications. While all models share the same core ultrasonic technology and build quality, individual series differ in capacity, control level, temperature handling, and functional enhancements.",
+    description: "Our Ultrasonic Baths are designed to cover a wide spectrum of laboratory and industrial cleaning and processing applications. While all models share the same core ultrasonic technology and build quality, individual series differ in capacity, control level, temperature handling, and functional enhancements.",
     hideHeroImage: true,
     keyFeaturesHeading: "Construction & Tech",
     keyFeatures: [],

@@ -83,7 +83,7 @@ const CategoryProductList: React.FC<CategoryProductListProps> = ({ subTypes }) =
                     {subTypes.map((sub, sIdx) => (
                         <div key={sIdx} className="space-y-2">
                             <div className="flex items-center gap-4 pb-4 border-b-2 border-slate-100 mb-6 font-heading">
-                                <span className="slant-mark" aria-hidden="true"></span>
+                                <span className="slant-mark text-2xl lg:text-3xl" aria-hidden="true"></span>
                                 <h3 className="text-2xl lg:text-3xl font-bold text-[#001529] tracking-tight">
                                     {sub.name}
                                 </h3>

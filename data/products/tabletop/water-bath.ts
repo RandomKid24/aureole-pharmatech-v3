@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const waterBath: ProductDetail = {
-    description: "Aureole Pharma Tech Water Baths are precision-engineered heating cabinets designed for incubation and temperature-sensitive applications where samples cannot be kept in direct dry heat. Available in both Still (Constant) and Circulating variants, these units provide exceptional temperature uniformity and stability across laboratory and industrial workflows.",
+    description: "Our Water Baths are precision-engineered heating cabinets designed for incubation and temperature-sensitive applications where samples cannot be kept in direct dry heat. Available in both Still (Constant) and Circulating variants, these units provide exceptional temperature uniformity and stability across laboratory and industrial workflows.",
     hideHeroImage: true,
     keyFeaturesHeading: "Common Construction & Technology",
     keyFeatures: [],

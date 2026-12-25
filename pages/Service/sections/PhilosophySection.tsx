@@ -19,7 +19,7 @@ const PhilosophySection: React.FC = () => {
                             Customer-Centric <span className="text-aureole-blue">Philosophy</span>
                         </h3>
                         <p className="text-base font-sans font-medium text-slate-500 tracking-tight leading-relaxed text-left">
-                            Building long-term client relationships is central to Aureole PharmaTech’s strategy. Customer feedback is actively valued and used for continuous improvement. By proactively addressing requirements and consistently delivering on commitments, the company fosters trust and long-term loyalty.
+                            We build long-term relationships. We listen to your feedback, act early on your needs and deliver what we promise.
                         </p>
                     </div>
                 </div>

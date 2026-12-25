@@ -18,7 +18,7 @@ const CleanroomEquipment: React.FC = () => {
         <div className="pt-24 min-h-screen bg-transparent">
             <SEO />
             <CategoryHero
-                title="CLEANROOM"
+                title="Cleanroom"
                 subtitle={<span className="gt">Equipment</span>}
                 watermark="STERILITY"
                 image="/assets/sketches/cleanroom-sketch.webp"

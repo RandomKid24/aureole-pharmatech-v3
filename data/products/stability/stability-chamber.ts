@@ -1,7 +1,7 @@
 import { ProductDetail } from '../types';
 
 export const stabilityChamber: ProductDetail = {
-    description: "Aureole Pharma Tech Stability Chambers are specifically designed for long-term stability studies of pharmaceutical products and substances. These chambers provide a high degree of temperature and humidity control accuracy, ensuring compliance with ICH guidelines for stability testing. They are characterized by their superior uniformity and reliability for continuous 24/7 operation.",
+    description: "Our Stability Chambers are specifically designed for long-term stability studies of pharmaceutical products and substances. These chambers provide a high degree of temperature and humidity control accuracy, ensuring compliance with ICH guidelines for stability testing. They are characterized by their superior uniformity and reliability for continuous 24/7 operation.",
     keyFeatures: [],
     specifications: [
         { parameter: "Temperature Range", details: "20°C to 60°C" },

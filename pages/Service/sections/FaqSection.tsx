@@ -6,7 +6,7 @@ const FaqSection: React.FC = () => {
     const FAQ_DATA = [
         {
             question: "What services does Aureole PharmaTech provide?",
-            answer: "Aureole PharmaTech provides comprehensive services including product consultation, installation support, preventive maintenance, troubleshooting, warranty support, and post-sales technical assistance."
+            answer: "We help you choose, install and maintain your equipment, with troubleshooting, warranty and after-sales support."
         },
         {
             question: "How can I contact Aureole PharmaTech for service support?",
@@ -14,7 +14,7 @@ const FaqSection: React.FC = () => {
         },
         {
             question: "Does Aureole PharmaTech offer after-sales support?",
-            answer: "Yes. The company provides complete after-sales support, including warranty services, safety notifications, product updates, and customer training where required."
+            answer: "Yes. We provide warranty service, safety notifications, product updates and customer training where required."
         },
         {
             question: "How does Aureole PharmaTech ensure product quality?",
@@ -22,11 +22,11 @@ const FaqSection: React.FC = () => {
         },
         {
             question: "Does Aureole PharmaTech operate internationally?",
-            answer: "Yes. Aureole PharmaTech serves clients in both domestic and international markets and adapts to different regulatory environments."
+            answer: "Yes. We serve clients in India and abroad, and adapt to local regulations."
         },
         {
             question: "What sustainability practices does Aureole PharmaTech follow?",
-            answer: "The company follows ethical sourcing, environmentally responsible production, and community engagement initiatives to promote sustainability."
+            answer: "We source ethically, manufacture responsibly and take part in community initiatives."
         }
     ];
 
