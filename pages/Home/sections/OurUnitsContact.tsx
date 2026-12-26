@@ -3,6 +3,7 @@ import FormNotice from '../../../components/FormNotice';
 import { track } from '../../../utils/track';
 import { MapPin, ArrowRight, ChevronDown, Activity, CheckCircle2, AlertCircle, Loader2, Globe, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { cleanPhone } from '../../../utils/phone';
 
 const COUNTRY_CODES = [
   { code: '+91', label: 'India', flag: '🇮🇳' },
@@ -102,7 +103,7 @@ const OurUnitsContact: React.FC = () => {
     const phoneRegex = /^\d{7,15}$/;
     if (!formData.phone) {
       newErrors.phone = 'Phone number is required';
-    } else if (!phoneRegex.test(formData.phone)) {
+    } else if (!phoneRegex.test(cleanPhone(formData.phone, formData.countryCode))) {
       newErrors.phone = 'Invalid phone number';
     }
 
@@ -124,7 +125,7 @@ const OurUnitsContact: React.FC = () => {
         full_name_0: formData.fullName,
         company_name_1: formData.companyName,
         email_address_2: formData.email,
-        phone_number_3: `${formData.countryCode} ${formData.phone}`,
+        phone_number_3: `${formData.countryCode} ${cleanPhone(formData.phone, formData.countryCode)}`,
         address_4: formData.product, // Using address_4 for product interest as per common index usage
         message_5: formData.message
       }

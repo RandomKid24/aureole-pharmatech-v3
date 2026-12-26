@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import FormNotice from '../../../components/FormNotice';
 import { track } from '../../../utils/track';
 import { Mail, Phone, ArrowRight, CheckCircle2, AlertCircle, Loader2, ChevronDown, Search } from 'lucide-react';
+import { cleanPhone } from '../../../utils/phone';
 
 const COUNTRY_CODES = [
   { code: '+91', label: 'India', flag: '🇮🇳' },
@@ -103,7 +104,7 @@ const ProductEnquiry: React.FC = () => {
 
         if (!formData.phone) {
             newErrors.phone = 'Phone is required';
-        } else if (!phoneRegex.test(formData.phone)) {
+        } else if (!phoneRegex.test(cleanPhone(formData.phone, formData.countryCode))) {
             newErrors.phone = 'Invalid phone';
         }
 
@@ -121,7 +122,7 @@ const ProductEnquiry: React.FC = () => {
                 full_name_0: formData.fullName,
                 company_name_1: formData.companyName,
                 email_address_2: formData.email,
-                phone_number_3: `${formData.countryCode} ${formData.phone}`,
+                phone_number_3: `${formData.countryCode} ${cleanPhone(formData.phone, formData.countryCode)}`,
                 address_4: formData.address,
                 message_5: formData.message
             }

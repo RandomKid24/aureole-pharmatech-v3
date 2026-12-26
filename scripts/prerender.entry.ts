@@ -31,6 +31,9 @@ const nav = `<nav aria-label="Main"><ul>${[
   ["/service/", "Service"], ["/software/", "Software"], ["/about/", "About"], ["/careers/", "Careers"],
 ].map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("")}</ul></nav>`;
 
+const imgHtml = (imgs: string[], alt: string) =>
+  imgs.map((src) => `<img src="${esc(abs(src))}" alt="${esc(alt)}" width="600" style="max-width:100%;height:auto" loading="lazy">`).join("");
+
 const qaHtml = (da?: { heading: string; items: { q: string; a: string; link?: { href: string; label: string } }[] }) =>
   da ? `<h2>${esc(da.heading)}</h2>${da.items.map((i) => `<h3>${esc(i.q)}</h3><p>${esc(i.a)}${i.link ? ` <a href="${i.link.href}">${esc(i.link.label)}</a>` : ""}</p>`).join("")}` : "";
 
@@ -61,7 +64,7 @@ for (const [name, d] of Object.entries(PRODUCT_DETAILS)) {
     description: seo?.description || d.description.slice(0, 160),
     h1: name,
     image: imgs[0],
-    body: d.description.split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("") +
+    body: imgHtml(imgs, name) + d.description.split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("") +
       (d.keyFeatures?.length ? `<h2>Key features</h2><ul>${d.keyFeatures.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : "") +
       (specs ? `<h2>Specifications</h2><table>${specs}</table>` : "") +
       qaHtml(DIRECT_ANSWERS[`/products/${slug}`]) +
@@ -83,7 +86,8 @@ for (const prod of PRODUCTS) {
       description: c.description,
       h1: `${prod.name} in ${c.label}`,
       image: d?.images?.[0] || d?.image,
-      body: `<p><a href="/products/${slugify(prod.name)}/">${esc(prod.name)} specifications</a></p>` +
+      body: imgHtml(d?.images || (d?.image ? [d.image] : []), `${prod.name} in ${c.label}`) +
+        `<p><a href="/products/${slugify(prod.name)}/">${esc(prod.name)} specifications</a></p>` +
         (d ? d.description.split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("") +
           (d.keyFeatures?.length ? `<h2>Key features</h2><ul>${d.keyFeatures.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : "") +
           `<h2>Specifications</h2><table>${d.specifications.map((x) => `<tr><th>${esc(x.parameter)}</th><td>${esc(x.details)}</td></tr>`).join("")}</table>` : "") +

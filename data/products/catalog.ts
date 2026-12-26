@@ -10,6 +10,7 @@ export const PRODUCT_CATALOG: Category[] = [
                 id: "standalone",
                 name: "Stand Alone Chambers",
                 products: [
+                    "Stability Chamber",
                     "Humidity Chamber",
                     "BOD Incubator",
                     "Cold Chamber",

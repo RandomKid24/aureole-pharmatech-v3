@@ -5,8 +5,8 @@ This document tracks which products are currently live on the **Aureole Pharma T
 ---
 
 ## 📊 Quick Summary
-- **Live Products:** 22 (listed in `data/products/catalog.ts`)
-- **Removed / Hidden Products:** 19 (product data still exists in `data/products/`, but not listed)
+- **Live Products:** 23 (listed in `data/products/catalog.ts`)
+- **Removed / Hidden Products:** 18 (product data still exists in `data/products/`, but not listed)
 - **Total Defined Products:** 41
 - **Last Status Audit & Verification**: October 14, 2026 (counts re-checked against `catalog.ts`; sitemap and build now follow the catalog)
 
@@ -20,7 +20,7 @@ This document tracks which products are currently live on the **Aureole Pharma T
 | Status | Product Name | Notes |
 | :---: | :--- | :--- |
 | ✅ | Humidity Chamber | Live |
-| ❌ | **Stability Chamber** | **REMOVED** (not in sitemap, noindex; the no-slash URL redirects to the category page) |
+| ✅ | Stability Chamber | Live (uses Humidity Chamber photos) |
 | ✅ | BOD Incubator | Live |
 | ❌ | **Cooling Incubator** | **REMOVED** (not in sitemap, noindex) |
 | ✅ | Cold Chamber | Live |
