@@ -47,12 +47,42 @@ _Values mirror the product data shown on the website (`data/products/`); update 
   - *Humidity Range*: 40% to 95% RH
   - *Accuracy*: ± 0.3°C / ± 2.0% RH
 - **Walk In Cold Chamber**: Temperature-controlled cold room environments.
+  - *Temperature Range*: 2°C to 8°C
+  - *Accuracy*: ± 1°C
+  - *Uniformity*: ± 2°C
+- **Walk In Deep Freezer**: Walk-in sub-zero storage.
+  - *Temperature Range*: -5°C to -20°C / -25°C to -40°C
+  - *Accuracy*: ± 3°C
+  - *Uniformity*: ± 5°C
 
 ### Stability Chambers & Ovens
 - **Humidity / Stability Chamber**: Precise environmental control for long-term stability studies and ICH compliance.
   - *Temperature Range*: 20°C to 60°C
   - *Humidity Range*: 40% to 95% RH
   - *Accuracy*: ± 0.3°C / ± 2.0% RH
+- **BOD Incubator**: Precise temperature control for incubation and culture storage.
+  - *Temperature Range*: 10°C to 60°C
+  - *Accuracy*: ± 0.5°C
+  - *Uniformity*: ± 2.5°C
+- **Cold Chamber**: Controlled storage and testing.
+  - *Temperature Range*: 2°C to 8°C
+  - *Accuracy*: ± 1°C
+  - *Uniformity*: ± 2°C
+- **Deep Freezer (upto -20°C / upto -40°C)**: Sub-zero sample storage.
+  - *Temperature Range*: -5°C to -20°C / -25°C to -40°C
+  - *Accuracy*: ± 3°C
+  - *Uniformity*: ± 5°C
+- **Pharma Refrigerator / Dual Zone Chamber**: Upper deep freezer zone and lower cold zone.
+  - *Upper Zone*: -5°C to -20°C (accuracy ± 3°C, uniformity ± 5°C)
+  - *Lower Zone*: 2°C to 8°C (accuracy ± 1°C, uniformity ± 2°C)
+- **Hot Air Oven**: Curing, drying and high-temperature tests.
+  - *Temperature Range*: 10°C above ambient to 250°C
+  - *Accuracy*: ± 1°C
+  - *Uniformity*: ± 5°C
+- **Vacuum Oven**: Heating under vacuum.
+  - *Temperature Range*: 60°C to 200°C
+  - *Accuracy*: ± 1°C
+  - *Uniformity*: ± 5°C
 - **Photostability Chamber**: Designed in accordance with ICH Q1B guidelines.
 - **Ultra Low Deep Freezer**: Ultra-low temperature storage for biological samples and vaccines.
   - *Temperature Range*: Up to -80°C
@@ -88,6 +118,17 @@ _Values mirror the product data shown on the website (`data/products/`); update 
   - *Flow Rate*: 100 & 180 LPM
   - *Sampling Volume*: 25 to 2000 L
   - *Battery Life*: 10 hours active sampling
+
+### Cleanroom Equipment
+- **Biosafety Cabinet**: HEPA-filtered containment; Class 2 Type A2 and Type B2.
+  - *Cleanliness*: Class 100 (ISO Class 5 per ISO 14644-1 & 2)
+  - *Construction*: SS 304
+- **Laminar Air Flow**: Ceiling suspended, vertical table top and horizontal units.
+  - *Cleanliness*: Class 100
+  - *Airflow Velocity*: 90 FPM ± 20%
+  - *HEPA Filter Efficiency*: 99.999% for particles > 0.3 µm
+- **Sampling / Dispensing Booth**: Reverse laminar air flow with a negative pressure zone.
+- **Pass Box**: Dynamic and static types; SS 304 / SS 316; electromagnetic interlock.
 
 ### Laboratory Furniture
 - **Modular Laboratory Furniture**: Ergonomic, robust lab benches and workstations.
